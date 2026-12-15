@@ -262,12 +262,12 @@ h2{font-family:"Permanent Marker",Fredoka,sans-serif;font-weight:400;letter-spac
 <div class="kpis" id="kpis"></div>
 <div class="two">
 <div class="card"><div class="ch"><h2>Your balance</h2><small id="chs"></small></div><svg id="chart" role="img" aria-label="Your balance over time"></svg></div>
-<div class="card next"><div class="ch"><h2>Next kickoffs</h2><small>India time</small></div><ul id="next"></ul></div>
+<div class="card next"><div class="ch"><h2>Next kickoffs</h2><small id="nextz">Your time</small></div><ul id="next"></ul></div>
 </div>
 <div class="card"><div class="ch"><h2>Recent activity</h2><small>Your bets and my suggestions</small></div><div id="act"></div></div>
 </section>
 <section class="view" id="v-football" hidden>
-<h1>Football</h1><p class="lead">Odds are decimal, with each outcome's chance as the odds price it. Lineups show Probable until the official teams are out, about an hour before kickoff.</p>
+<h1>Football</h1><p class="lead">Odds are decimal, with each outcome's chance as the odds price it. Lineups show Probable until the official teams are out, about an hour before kickoff. Kickoff times are shown in your own time zone.</p>
 <div class="lg" id="leagues" role="group" aria-label="Pick a competition"></div><p class="note" id="fan"></p><div class="grid" id="mlist"></div>
 </section>
 <section class="view" id="v-suggestions" hidden>
@@ -379,7 +379,16 @@ const isoD=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+Str
 const today=()=>isoD(new Date());
 const okDate=s=>/^\d{4}-\d{2}-\d{2}$/.test(s||'');
 const dayLbl=s=>okDate(s)?new Date(s+'T00:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}):'';
-const tm=s=>{const [d,t]=String(s).split('T');return {t,day:dayLbl(d)}};
+/* ---------- times: data is in IST; show everything in the visitor's own time zone ---------- */
+const hm=d=>d.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});
+const zab=d=>{try{const p=new Intl.DateTimeFormat('en-GB',{timeZoneName:'short'}).formatToParts(d||new Date()).find(x=>x.type==='timeZoneName');return p?p.value:''}catch(e){return ''}};
+const istToday=()=>{try{return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date())}catch(e){return isoD(new Date(Date.now()+(330+new Date().getTimezoneOffset())*6e4))}};
+const istAt=(date,h,mi)=>new Date(`${date}T${String(h).padStart(2,'0')}:${String(mi).padStart(2,'0')}:00+05:30`);
+const istTxt=(s,ref)=>{s=String(s||'');let m=s.match(/^(\d{4}-\d{2}-\d{2})[ T](\d{1,2}):(\d{2})\s*IST$/);
+  if(m){const d=istAt(m[1],m[2],m[3]);return isNaN(d)?s:(isoD(d)===today()?'':dayLbl(isoD(d))+', ')+hm(d)}
+  m=s.match(/^(\d{1,2}):(\d{2})\s*IST$/);if(m){const d=istAt(okDate(ref)?ref:istToday(),m[1],m[2]);return isNaN(d)?s:hm(d)}return s};
+const tm=s=>{const d=new Date(String(s||'')+':00+05:30');if(isNaN(d)){const [a,t]=String(s).split('T');return {t,day:dayLbl(a),date:a}}const ds=isoD(d);return {t:hm(d),day:dayLbl(ds),date:ds}};
+const ZL=()=>'Your time'+(zab()?' ('+zab()+')':'');
 const kind=p=>p.kind||(p.status==='suggested'?'suggestion':'bet');
 const st=p=>p.status==='suggested'||p.status==='placed'?'pending':(['pending','won','lost','void','cashed'].includes(p.status)?p.status:'pending');
 const pnl=p=>st(p)==='won'?p.stake*(p.odds-1):st(p)==='lost'?-p.stake:st(p)==='cashed'?Number(p.pnl||0):0;
@@ -466,11 +475,11 @@ function half(t,c,top,cred){
 }
 function lineup(m){
   const l=m.lineups;
-  if(!l||(!l.home?.rows?.length&&!l.away?.rows?.length))return `<div class="nolu">No lineups yet. I add them about an hour before kickoff.</div><p class="where">Last checked ${esc(m.lineups_checked||'')}</p>`;
+  if(!l||(!l.home?.rows?.length&&!l.away?.rows?.length))return `<div class="nolu">No lineups yet. I add them about an hour before kickoff.</div><p class="where">Last checked ${esc(istTxt(m.lineups_checked))}</p>`;
   const conf=l.status==='confirmed',cred=[];
   const pitch=`<div class="pitch"><div class="box t"></div><div class="box b"></div>${half(l.away,m.colors?.away,true,cred)}${half(l.home,m.colors?.home,false,cred)}</div>`;
   return `<div class="lst"><span>${esc(m.away)} top, ${esc(m.home)} bottom</span><span class="tag ${conf?'ok':''}">${conf?'Confirmed':'Probable'}</span></div>${pitch}
-  <p class="where">${esc(l.source||'')}${l.source?'. ':''}Last checked ${esc(m.lineups_checked||'')}</p>${cred.length?`<p class="where">Photos from Wikimedia Commons: ${cred.map(esc).join('; ')}</p>`:''}`;
+  <p class="where">${esc(l.source||'')}${l.source?'. ':''}Last checked ${esc(istTxt(m.lineups_checked))}</p>${cred.length?`<p class="where">Photos from Wikimedia Commons: ${cred.map(esc).join('; ')}</p>`:''}`;
 }
 function info(m){const row=(lab,h,a)=>`<dt>${lab}</dt><dd><p><em>${esc(m.home)}:</em> ${esc(h)}</p><p><em>${esc(m.away)}:</em> ${esc(a)}</p></dd>`;return `<dl>${row('Form',m.form?.home,m.form?.away)}${row('Injuries and suspensions',m.injuries?.home,m.injuries?.away)}${row('Style',m.style?.home,m.style?.away)}<dt>Who attacks more</dt><dd>${esc(m.attack)}</dd></dl>`}
 function crowd(m){return `<dl><dt>Pundits, tipsters and markets</dt><dd>${esc(m.crowd)}</dd></dl><div class="src">Sources: ${(m.sources||[]).map(s=>`<a href="${safe(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('')}</div>`}
@@ -583,7 +592,7 @@ function paint(){
   }
   const runs=M.runs.slice().sort((a,b)=>N(b.created)-N(a.created));
   $('runs').innerHTML=runs.length?`<h3 style="margin:0 0 8px;font:600 17px Fredoka,sans-serif">Past runs</h3><div class="scroll"><table class="stack"><thead><tr><th>From</th><th>To</th><th class="n">Start</th><th class="n">End</th><th class="n">P/L</th><th class="n">Bets</th><th class="n">Win rate</th><th></th></tr></thead><tbody>${runs.map(r=>`<tr><td>${esc(dayLbl(r.from))}</td><td>${esc(dayLbl(r.to))}</td><td class="n">${usd(N(r.start))}</td><td class="n">${usd(N(r.end))}</td><td class="n ${N(r.pnl)>0?'pos':N(r.pnl)<0?'neg':''}">${sgn(N(r.pnl))}</td><td class="n">${N(r.bets)}</td><td class="n">${N(r.dec)?Math.round(N(r.won)/N(r.dec)*100)+'%':'–'}</td><td><button class="btn sm wht" data-rdel="${esc(r.id)}" aria-label="Delete this past run">Delete</button></td></tr>`).join('')}</tbody></table></div>`:'';
-  $('kv').innerHTML=[['Daily update','9:00 AM India time: new matches, odds, research and my suggestions'],['Before kickoff','Lineups checked every hour from 4 PM to 1 AM India time, confirmed about an hour before each game'],['Live scores',"Scores for games you have bets on show in the bar at the bottom, from my checks during the evening. They're not second by second."],['Board last updated',D.updated],['Lineups last checked',D.prematch_updated||'Not yet today'],['Your data','Private to you. Signed-in Claude users with Contributor access save to their own account; anyone else keeps their bets in their own browser.'],['Currency','US dollars']].map(([a,v])=>`<dt>${esc(a)}</dt><dd>${esc(v)}</dd>`).join('');
+  $('kv').innerHTML=[['Daily update',`${hm(istAt(istToday(),9,0))} ${zab()}: new matches, odds, research and my suggestions`],['Before kickoff',`Lineups checked every hour from ${hm(istAt(istToday(),16,0))} to ${hm(istAt(istToday(),1,0))} ${zab()}, confirmed about an hour before each game`],['Live scores',"Scores for games you have bets on show in the bar at the bottom, from my checks during the evening. They're not second by second."],['Board last updated',istTxt(D.updated)],['Lineups last checked',D.prematch_updated?istTxt(D.prematch_updated):'Not yet today'],['Times shown in',ZL()],['Your data','Private to you. Signed-in Claude users with Contributor access save to their own account; anyone else keeps their bets in their own browser.'],['Currency','US dollars']].map(([a,v])=>`<dt>${esc(a)}</dt><dd>${esc(v)}</dd>`).join('');
   fillSettings(false);
   draws();live();
   if(!$('v-stats').hidden)pcard();
@@ -591,9 +600,9 @@ function paint(){
 const _paint=paint;paint=function(){_paint();setTimeout(autoSettle,0)};
 function render(){
   const d=D,q=$('q').value.trim().toLowerCase();
-  $('title').textContent=d.day_title||'Overview';$('note').textContent=d.day_note||'';
+  $('title').textContent=d.day_title||'Overview';$('note').textContent=String(d.day_note||'').replace(/\s*Times are (in )?India time\.?/gi,'').trim()+' Times are shown in your time zone'+(zab()?' ('+zab()+')':'')+'.';try{$('nextz').textContent=ZL()}catch(e){}
   $('fan').textContent=d.fan_note||'';$('fan').hidden=!d.fan_note;
-  $('upd').textContent='Updated '+(d.updated||'');
+  $('upd').textContent='Updated '+istTxt(d.updated);
   leagues();const ms=(d.matches||[]).slice().sort((a,b)=>a.kickoff_ist<b.kickoff_ist?-1:1).filter(m=>(LGSEL==='all'||lgKey(m)===LGSEL)&&(!q||(m.home+' '+m.away+' '+m.comp).toLowerCase().includes(q)));
   $('mlist').innerHTML=ms.map(card).join('')||`<div class="empty">${q?'No games match your search.':'No games today.'}</div>`;
   paint();
@@ -644,9 +653,9 @@ function live(){
   $('ldot').className='dot'+(liveN?'':' idle');
   $('livet').innerHTML=liveN?`<em>LIVE</em> ${liveN} of your game${liveN>1?'s':''}`:`Your games today: ${items.length}`;
   $('livep').innerHTML=items.map(({e,m,lv,ko})=>{
-    const [c,t]=lv?verdict(e,m,lv):['',`Kicks off at ${tm(m.kickoff_ist).t} India time`];
+    const [c,t]=lv?verdict(e,m,lv):['',`Kicks off at ${tm(m.kickoff_ist).t}${tm(m.kickoff_ist).date!==today()?', '+tm(m.kickoff_ist).day:''}`];
     const sc=lv?`${esc(lv.score)} <small>${esc(lv.status==='live'?(lv.minute?lv.minute+"'":'Live'):lv.status||'')}</small>`:esc(tm(m.kickoff_ist).t);
-    return `<div class="lm"><div class="sc"><span>${esc(m.home)} v ${esc(m.away)}</span><b>${sc}</b></div><p class="${c}">${esc(t)}</p><p style="font-weight:700;font-size:12.5px">Your pick: ${esc(e.pick)}, ${usd(e.stake)} at ${num(e.odds)}${lv?.updated?` · score checked ${esc(lv.updated)}`:''}</p></div>`}).join('')+`<p class="where" style="margin-top:8px">Scores come from my checks during the evening, so they can be a few minutes to an hour behind.</p>`;
+    return `<div class="lm"><div class="sc"><span>${esc(m.home)} v ${esc(m.away)}</span><b>${sc}</b></div><p class="${c}">${esc(t)}</p><p style="font-weight:700;font-size:12.5px">Your pick: ${esc(e.pick)}, ${usd(e.stake)} at ${num(e.odds)}${lv?.updated?` · score checked ${esc(istTxt(lv.updated,String(m.kickoff_ist||'').slice(0,10)))}`:''}</p></div>`}).join('')+`<p class="where" style="margin-top:8px">Scores come from my checks during the evening, so they can be a few minutes to an hour behind.</p>`;
 }
 $('liveb').addEventListener('click',()=>{const o=$('livep').hidden;$('livep').hidden=!o;$('liveb').setAttribute('aria-expanded',o)});
 
@@ -740,7 +749,7 @@ let MLIST={},EXTRA=null;
 function curMatch(){const v=$('f-mid').value;return v&&v!=='__other'?MLIST[v]||null:null}
 function fillMid(ms){
   const sel=$('f-mid'),cur=sel.value;MLIST={};
-  const opts=ms.map(m=>{MLIST[m.id]={id:m.id,home:m.home,away:m.away,odds:m.odds||{},date:String(m.kickoff_ist||'').slice(0,10)};return `<option value="${esc(m.id)}">${esc(m.home+' v '+m.away+' · '+tm(m.kickoff_ist).t)}</option>`});
+  const opts=ms.map(m=>{MLIST[m.id]={id:m.id,home:m.home,away:m.away,odds:m.odds||{},date:tm(m.kickoff_ist).date};return `<option value="${esc(m.id)}">${esc(m.home+' v '+m.away+' · '+tm(m.kickoff_ist).t)}</option>`});
   if(EXTRA&&!MLIST[EXTRA.id]){MLIST[EXTRA.id]=EXTRA;opts.unshift(`<option value="${esc(EXTRA.id)}">${esc(EXTRA.home+' v '+EXTRA.away+' (earlier)')}</option>`)}
   sel.innerHTML='<option value="">Choose a match</option>'+opts.join('')+'<option value="__other">Other match (type it)</option>';
   if(cur&&[...sel.options].some(o=>o.value===cur))sel.value=cur;
