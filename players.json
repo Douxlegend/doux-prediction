@@ -1,0 +1,4 @@
+{
+ "_about": "Optional player photos for the lineup view. Key = player name exactly as in data.json lineups. Only freely licensed photos (e.g. Wikimedia Commons), saved as artifact files under img/players/. credit = author and licence.",
+ "players": {}
+}

@@ -1,0 +1,719 @@
+{
+ "schema": 1,
+ "updated": "2026-12-15 13:20 IST",
+ "date": "2026-12-15",
+ "day_title": "Tuesday 15 Dec: a cup night, no league games",
+ "day_note": "There are no Premier League, La Liga, Serie A, Bundesliga, Ligue 1 or European games today. These are domestic cup ties involving big-league clubs, so expect heavy rotation from the favourites. Odds are pre-match prices from the sources listed and were read on 14 to 15 Dec; check them again before you bet. Times are India time.",
+ "matches": [
+  {
+   "id": "2026-12-15-europa-malaga",
+   "comp": "Copa del Rey, round of 32",
+   "kickoff_ist": "2026-12-15T23:30",
+   "home": "CE Europa",
+   "away": "Malaga",
+   "odds": {
+    "home": 3.25,
+    "draw": 3.6,
+    "away": 2.2,
+    "where": "Oddspedia (bet365, BetMGM, FanDuel), 14 Dec"
+   },
+   "form": {
+    "home": "Third tier (Primera Federacion). WLDWD overall, LLWLD at home.",
+    "away": "La Liga, bottom of the table; lost 6-0 to Barcelona last weekend."
+   },
+   "injuries": {
+    "home": "None reported.",
+    "away": "None reported."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "Neither side stands out; the Oddspedia model expects goals (tip: over 3.5 total goals).",
+   "crowd": "Oddspedia model: Europa 27%, draw 24%, Malaga 49%. Most likely score 1-1. Closest tie of the night on the odds.",
+   "sources": [
+    {
+     "name": "Oddspedia",
+     "url": "https://oddspedia.com/football/malaga-ce-europa-2210112"
+    }
+   ],
+   "lineups": null,
+   "colors": {
+    "home": null,
+    "away": "#2f6db5"
+   },
+   "lineups_checked": "2026-12-15 13:10 IST",
+   "score": null,
+   "league": "cups"
+  },
+  {
+   "id": "2026-12-15-zamora-betis",
+   "comp": "Copa del Rey, round of 32",
+   "kickoff_ist": "2026-12-15T23:30",
+   "home": "Zamora",
+   "away": "Real Betis",
+   "odds": {
+    "home": 7.5,
+    "draw": 5.0,
+    "away": 1.4,
+    "where": "Oddspedia (bet365, BetMGM), 15 Dec"
+   },
+   "form": {
+    "home": "Third tier (Primera Federacion). LWDWW overall, LDLDW at home.",
+    "away": "WWLWW overall."
+   },
+   "injuries": {
+    "home": "None reported.",
+    "away": "None reported."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "Betis are the stronger attacking side on paper; the model expects a low-scoring game (tip: under 3.5 goals).",
+   "crowd": "Oddspedia model: Zamora 23%, draw 22%, Betis 56%. Most likely score 1-2.",
+   "sources": [
+    {
+     "name": "Oddspedia",
+     "url": "https://oddspedia.com/football/real-betis-zamora-cf-2210113"
+    }
+   ],
+   "lineups": null,
+   "colors": {
+    "home": null,
+    "away": "#0b8a42"
+   },
+   "lineups_checked": "2026-12-15 13:10 IST",
+   "score": null,
+   "league": "cups"
+  },
+  {
+   "id": "2026-12-16-mancity-bradford",
+   "comp": "EFL Cup, quarter-final",
+   "kickoff_ist": "2026-12-16T01:30",
+   "home": "Man City",
+   "away": "Bradford City",
+   "odds": {
+    "home": 1.11,
+    "draw": 9.5,
+    "away": 17.0,
+    "where": "bet365 via MightyTips, 15 Dec"
+   },
+   "form": {
+    "home": "1 win in their last 5 before the weekend: L 1-2 at Barcelona, D 1-1 Brentford, W 2-0 Leeds, D 2-2 Napoli, D 1-1 Fulham. Drew 3-3 with Chelsea on 12 Dec.",
+    "away": "League One. Unbeaten in 9; W4 D1 in their last 5."
+   },
+   "injuries": {
+    "home": "Kovacic doubtful (muscle). Heavy rotation expected; Haaland not expected to start, Foden and Cherki likely to play.",
+    "away": "Captain Sarcevic was sent off in their last league game; ban not confirmed."
+   },
+   "style": {
+    "home": "Attacking but leaky: one clean sheet in their last 15 games.",
+    "away": "Compact low block, presses and counters; scored 2+ in 8 of their last 9."
+   },
+   "attack": "City create far more, but both teams scored in 8 of City's last 9 games.",
+   "crowd": "Betfair's tipster: City to win to nil. MightyTips: both teams to score. City have beaten lower-league sides in their last 19 League Cup meetings.",
+   "sources": [
+    {
+     "name": "MightyTips",
+     "url": "https://www.mightytips.com/football-predictions/manchester-city-vs-bradford-city-prediction-15-12-2026/"
+    },
+    {
+     "name": "Betfair",
+     "url": "https://betting.betfair.com/football/efl-cup/carabao-cup-quarter-final-betting-tips-predictions-match-previews-best-bets-131226-1063.html"
+    }
+   ],
+   "lineups": {
+    "status": "probable",
+    "source": "Khel Now preview, 15 Dec",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Rulli"
+       }
+      ],
+      [
+       {
+        "name": "Nunes"
+       },
+       {
+        "name": "Reis"
+       },
+       {
+        "name": "Gvardiol"
+       },
+       {
+        "name": "Ait-Nouri"
+       }
+      ],
+      [
+       {
+        "name": "Bouaddi"
+       },
+       {
+        "name": "Anderson"
+       }
+      ],
+      [
+       {
+        "name": "Foden"
+       },
+       {
+        "name": "Cherki"
+       },
+       {
+        "name": "Allan"
+       }
+      ],
+      [
+       {
+        "name": "Samba"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "3-4-2-1",
+     "rows": [
+      [
+       {
+        "name": "McCracken"
+       }
+      ],
+      [
+       {
+        "name": "Pennington"
+       },
+       {
+        "name": "Baldwin"
+       },
+       {
+        "name": "Gillesphey"
+       }
+      ],
+      [
+       {
+        "name": "Neufville"
+       },
+       {
+        "name": "Phillips"
+       },
+       {
+        "name": "Connolly"
+       },
+       {
+        "name": "Touray"
+       }
+      ],
+      [
+       {
+        "name": "Swan"
+       },
+       {
+        "name": "Humphrys"
+       }
+      ],
+      [
+       {
+        "name": "Powell"
+       }
+      ]
+     ]
+    }
+   },
+   "colors": {
+    "home": "#6cabdd",
+    "away": "#7a1f3d"
+   },
+   "lineups_checked": "2026-12-15 13:10 IST",
+   "score": null,
+   "league": "cups"
+  },
+  {
+   "id": "2026-12-16-zaragoza-barcelona",
+   "comp": "Copa del Rey, round of 32",
+   "kickoff_ist": "2026-12-16T01:30",
+   "home": "Real Zaragoza",
+   "away": "Barcelona",
+   "odds": {
+    "home": 14.0,
+    "draw": 9.5,
+    "away": 1.16,
+    "where": "Oddspedia (BetMGM, bet365), 14 Dec"
+   },
+   "form": {
+    "home": "Third tier, top of their group. Unbeaten in 16 to 17; beat Burgos 5-0 in the last round.",
+    "away": "Top of La Liga, 8 points clear. Won 10 in a row, last out 6-0 v Malaga."
+   },
+   "injuries": {
+    "home": "Barrachina out (arm), Tachi doubtful (ankle), Escudero playing with a finger injury.",
+    "away": "Out: Yamal (hamstring), Pedri (groin), De Jong (calf), Christensen, Bardghji, Espart. Flick will rotate; young players may debut."
+   },
+   "style": {
+    "home": "Compact at home, 4-2-3-1, scored in each of their last 10.",
+    "away": "Possession and tempo through midfield, attacking 4-3-3."
+   },
+   "attack": "Barcelona by a distance. Both teams scored in 16 of Barcelona's last 19.",
+   "crowd": "Pundits all back Barcelona: The Hard Tackle 0-5, Football Whispers 1-3 (tip: Barcelona to score in both halves). Oddspedia model tip: under 4.5 goals.",
+   "sources": [
+    {
+     "name": "The Hard Tackle",
+     "url": "https://thehardtackle.com/round-up/2026/12/14/real-zaragoza-vs-barcelona-preview-prediction-probable-lineups-tactics-team-news-key-stats"
+    },
+    {
+     "name": "Football Whispers",
+     "url": "https://footballwhispers.com/blog/real-zaragoza-vs-barcelona-prediction-15-12-2026/"
+    },
+    {
+     "name": "Oddspedia",
+     "url": "https://oddspedia.com/football/barcelona-real-zaragoza-251"
+    }
+   ],
+   "lineups": {
+    "status": "probable",
+    "source": "The Hard Tackle preview, 14 Dec",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Westerveld"
+       }
+      ],
+      [
+       {
+        "name": "Sangalli"
+       },
+       {
+        "name": "Iranzo"
+       },
+       {
+        "name": "Gonzalez"
+       },
+       {
+        "name": "Escudero"
+       }
+      ],
+      [
+       {
+        "name": "Terrer"
+       },
+       {
+        "name": "Ademo"
+       }
+      ],
+      [
+       {
+        "name": "Jardi"
+       },
+       {
+        "name": "Diez"
+       },
+       {
+        "name": "Urena"
+       }
+      ],
+      [
+       {
+        "name": "Sans"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-3-3",
+     "rows": [
+      [
+       {
+        "name": "Szczesny"
+       }
+      ],
+      [
+       {
+        "name": "Cancelo"
+       },
+       {
+        "name": "Cubarsi"
+       },
+       {
+        "name": "Garcia"
+       },
+       {
+        "name": "Balde"
+       }
+      ],
+      [
+       {
+        "name": "Bernal"
+       },
+       {
+        "name": "Gavi"
+       },
+       {
+        "name": "Lopez"
+       }
+      ],
+      [
+       {
+        "name": "Adeyemi"
+       },
+       {
+        "name": "Jesus"
+       },
+       {
+        "name": "Gordon"
+       }
+      ]
+     ]
+    }
+   },
+   "colors": {
+    "home": "#1d4f9c",
+    "away": "#a50044"
+   },
+   "lineups_checked": "2026-12-15 13:10 IST",
+   "score": null,
+   "league": "cups"
+  },
+  {
+   "id": "2026-12-16-cartagena-sevilla",
+   "comp": "Copa del Rey, round of 32",
+   "kickoff_ist": "2026-12-16T01:30",
+   "home": "Cartagena",
+   "away": "Sevilla",
+   "odds": {
+    "home": 7.5,
+    "draw": 4.75,
+    "away": 1.47,
+    "where": "Oddspedia (bet365, BetMGM), 14 Dec"
+   },
+   "form": {
+    "home": "Third tier. Won 7 in a row; came from 3-0 down to beat Elche 4-3 after extra time last round.",
+    "away": "Mixed in La Liga, last out 0-0 at Elche. Scored 18 in their last 3 wins, incl. 8-1 in the last cup round."
+   },
+   "injuries": {
+    "home": "Toni Villa and Abdel Lah doubtful.",
+    "away": "Out: Carmona (broken leg), Alfon Gonzalez (knee ligament). Sierra and Marcao doubtful. Rotation likely before Racing Santander."
+   },
+   "style": {
+    "home": "Dangerous going forward but a shaky defence.",
+    "away": "Extra midfielder to control counters; more quality and depth."
+   },
+   "attack": "Both sides attack; Sevilla have the sharper finishing.",
+   "crowd": "Kalshi (prediction market): Sevilla 77% to go through, Cartagena 23%; over 2.5 goals 60%. Sports Mole and Goal.mu both say Cartagena 1-2 Sevilla.",
+   "sources": [
+    {
+     "name": "Kalshi",
+     "url": "https://kalshi.com/markets/kxcopadelreyadvance/copa-del-rey-to-advance/kxcopadelreyadvance-26dec15carsev"
+    },
+    {
+     "name": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/sevilla/copa-del-rey/preview/cartagena-vs-sevilla-prediction-team-news-lineups_611136.html"
+    },
+    {
+     "name": "Oddspedia",
+     "url": "https://oddspedia.com/football/sevilla-cartagena-76100"
+    }
+   ],
+   "lineups": {
+    "status": "probable",
+    "source": "Sports Mole preview, 14 Dec",
+    "home": {
+     "formation": "4-3-3",
+     "rows": [
+      [
+       {
+        "name": "Reyes"
+       }
+      ],
+      [
+       {
+        "name": "Jurado"
+       },
+       {
+        "name": "Serrano"
+       },
+       {
+        "name": "Baz"
+       },
+       {
+        "name": "Corral"
+       }
+      ],
+      [
+       {
+        "name": "De Blasis"
+       },
+       {
+        "name": "Claveria"
+       },
+       {
+        "name": "Jules"
+       }
+      ],
+      [
+       {
+        "name": "Ramirez"
+       },
+       {
+        "name": "Moreno"
+       },
+       {
+        "name": "Dacosta"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-4-2",
+     "rows": [
+      [
+       {
+        "name": "Vlachodimos"
+       }
+      ],
+      [
+       {
+        "name": "Suazo"
+       },
+       {
+        "name": "Salas"
+       },
+       {
+        "name": "Castrin"
+       },
+       {
+        "name": "Iglesias"
+       }
+      ],
+      [
+       {
+        "name": "Ejuke"
+       },
+       {
+        "name": "Agoume"
+       },
+       {
+        "name": "Kochorashvili"
+       },
+       {
+        "name": "Peque"
+       }
+      ],
+      [
+       {
+        "name": "Romero"
+       },
+       {
+        "name": "Ure"
+       }
+      ]
+     ]
+    }
+   },
+   "colors": {
+    "home": "#1a1a1a",
+    "away": "#d81f26"
+   },
+   "lineups_checked": "2026-12-15 13:10 IST",
+   "score": null,
+   "league": "cups"
+  },
+  {
+   "id": "2026-12-16-antequera-villarreal",
+   "comp": "Copa del Rey, round of 32",
+   "kickoff_ist": "2026-12-16T01:30",
+   "home": "Antequera",
+   "away": "Villarreal",
+   "odds": {
+    "home": 7.0,
+    "draw": 4.75,
+    "away": 1.46,
+    "where": "Oddspedia (bet365, BetMGM), 14 Dec"
+   },
+   "form": {
+    "home": "Third tier (Primera Federacion). Recent form listed as mostly wins, but sources disagree.",
+    "away": "Mostly wins recently; sources disagree on the exact run."
+   },
+   "injuries": {
+    "home": "None reported.",
+    "away": "Out: Saliba, Diatta, Buchanan."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "Not enough data found to call it.",
+   "crowd": "Oddspedia model is cautious: Antequera 31%, draw 24%, Villarreal 45%. Most likely score 1-1.",
+   "sources": [
+    {
+     "name": "Oddspedia",
+     "url": "https://oddspedia.com/football/villarreal-antequera-2210111"
+    }
+   ],
+   "lineups": null,
+   "colors": {
+    "home": null,
+    "away": "#f5d10a"
+   },
+   "lineups_checked": "2026-12-15 13:10 IST",
+   "score": null,
+   "league": "cups"
+  },
+  {
+   "id": "2026-12-16-bologna-palermo",
+   "comp": "Coppa Italia, last 16",
+   "kickoff_ist": "2026-12-16T01:30",
+   "home": "Bologna",
+   "away": "Palermo",
+   "odds": {
+    "home": 1.64,
+    "draw": 3.7,
+    "away": 5.25,
+    "where": "BetMGM via SportsGambler, 13 Dec"
+   },
+   "form": {
+    "home": "8th in Serie A. W6 D2 L2 in last 10; lost 2-1 at Como last out, ending a 7-game unbeaten run.",
+    "away": "Top of Serie B, lost once all season. W5 D4 L1 in last 10; won 1-0 at Cesena last out."
+   },
+   "injuries": {
+    "home": "Out: Ferguson, Holm, Enem. Vitik back in training.",
+    "away": "Out: Joronen, Bani, Pierozzi, Strefezza, Estevez, Mazzitelli. Inzaghi may rotate."
+   },
+   "style": {
+    "home": "Balanced: 1.6 scored, 1.1 conceded per game; faded badly after half-time at Como.",
+    "away": "More attacking: 2.2 scored, 1.4 conceded per game; over 2.5 goals in 8 of last 10. Built around Pohjanpalo."
+   },
+   "attack": "Palermo have been the more attacking side recently, against weaker opposition.",
+   "crowd": "Sports Mole: 1-1, Bologna through on penalties. SportsGambler: Palermo +1 handicap. Winner plays Inter.",
+   "sources": [
+    {
+     "name": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/bologna/coppa-italia/preview/bologna-vs-palermo-prediction-team-news-lineups_611114.html"
+    },
+    {
+     "name": "SportsGambler",
+     "url": "https://www.sportsgambler.com/betting-tips/football/bologna-vs-palermo-prediction-lineups-odds-2026-12-15/"
+    }
+   ],
+   "lineups": {
+    "status": "probable",
+    "source": "Sports Mole preview, 14 Dec",
+    "home": {
+     "formation": "3-4-2-1",
+     "rows": [
+      [
+       {
+        "name": "Pessina"
+       }
+      ],
+      [
+       {
+        "name": "Helland"
+       },
+       {
+        "name": "Heggem"
+       },
+       {
+        "name": "Theate"
+       }
+      ],
+      [
+       {
+        "name": "Zortea"
+       },
+       {
+        "name": "Moro"
+       },
+       {
+        "name": "Pobega"
+       },
+       {
+        "name": "Alhassane"
+       }
+      ],
+      [
+       {
+        "name": "Orsolini"
+       },
+       {
+        "name": "Mbangula"
+       }
+      ],
+      [
+       {
+        "name": "Piccoli"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Perin"
+       }
+      ],
+      [
+       {
+        "name": "Magnani"
+       },
+       {
+        "name": "Barba"
+       },
+       {
+        "name": "Ceccaroni"
+       },
+       {
+        "name": "Bozzolan"
+       }
+      ],
+      [
+       {
+        "name": "Segre"
+       },
+       {
+        "name": "Gomes"
+       }
+      ],
+      [
+       {
+        "name": "Gyasi"
+       },
+       {
+        "name": "Palumbo"
+       },
+       {
+        "name": "Johnsen"
+       }
+      ],
+      [
+       {
+        "name": "Pohjanpalo"
+       }
+      ]
+     ]
+    }
+   },
+   "colors": {
+    "home": "#9b1b30",
+    "away": "#e88db4"
+   },
+   "lineups_checked": "2026-12-15 13:10 IST",
+   "score": null,
+   "league": "cups"
+  }
+ ],
+ "fan_note": "Fan views from Reddit, X and YouTube could not be read today, so the crowd line uses tipsters, pundit previews and prediction markets. Lineups marked Probable are pundits' predictions; they switch to Confirmed about an hour before kickoff.",
+ "picks": [],
+ "log": {
+  "start": 25000,
+  "start_date": "2026-12-15"
+ },
+ "rules": "Straight team wins only, never draws or draw-no-bet. Odds at least 1.5, underdogs up to about 5.0 if they have a real chance. At most 2 picks a day. Team goals over/under allowed for La Liga and Premier League.",
+ "how_to_update": "Change only this file, on the main branch of the doux-prediction repository; the site picks it up within a few minutes. Format: DATA-FORMAT.md. This file is public: suggestions only, never Doux's own bets or old_log. Never delete suggestions or results.",
+ "prematch_updated": null
+}
