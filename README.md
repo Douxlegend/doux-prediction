@@ -2,6 +2,8 @@
 
 Daily football previews, odds, lineups and suggestions, plus a personal bet tracker with stats and a shareable P&L card. Made by Doux (X @0xdoux, Telegram douxlegend).
 
+Live at https://douxlegend.github.io/doux-prediction/
+
 A static site: plain HTML, CSS and JavaScript, no server. Hosted on GitHub Pages from the root of the `main` branch.
 
 ## Files
