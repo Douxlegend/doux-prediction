@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-15 13:20 IST",
+ "updated": "2026-12-16 02:25 IST",
  "date": "2026-12-15",
  "day_title": "Tuesday 15 Dec: a cup night, no league games",
  "day_note": "There are no Premier League, La Liga, Serie A, Bundesliga, Ligue 1 or European games today. These are domestic cup ties involving big-league clubs, so expect heavy rotation from the favourites. Odds are pre-match prices from the sources listed and were read on 14 to 15 Dec; check them again before you bet. Times are India time.",
@@ -22,8 +22,8 @@
     "away": "La Liga, bottom of the table; lost 6-0 to Barcelona last weekend."
    },
    "injuries": {
-    "home": "None reported.",
-    "away": "None reported."
+    "home": "None reported (FotMob, 15 Dec).",
+    "away": "Out (FotMob, 15 Dec): Dani Lorenzo, Diego Murillo, Carlos Dotor, Rafita, Julen Lobete, Aaron Ochoa."
    },
    "style": {
     "home": "Not found.",
@@ -42,7 +42,14 @@
     "home": null,
     "away": "#2f6db5"
    },
-   "lineups_checked": "2026-12-15 13:10 IST",
+   "lineups_checked": "2026-12-15 23:25 IST (sources disagree on the starting XIs; not confirmed)",
+   "prematch_refreshed": "2026-12-15 23:25 IST",
+   "live": {
+    "status": "FT",
+    "minute": "FT",
+    "score": "1-0",
+    "updated": "2026-12-16 02:25 IST"
+   },
    "score": null,
    "league": "cups"
   },
@@ -63,8 +70,8 @@
     "away": "WWLWW overall."
    },
    "injuries": {
-    "home": "None reported.",
-    "away": "None reported."
+    "home": "None reported; coach Oscar Cano says the whole squad is available (ElDesmarque, 15 Dec).",
+    "away": "Out (ElDesmarque, 15 Dec): Fornals, Antony, Lo Celso, Ceballos, Valentin Gomez. Isco and Ez Abde rested; Diego Conde expected in goal. Heavy rotation."
    },
    "style": {
     "home": "Not found.",
@@ -83,7 +90,14 @@
     "home": null,
     "away": "#0b8a42"
    },
-   "lineups_checked": "2026-12-15 13:10 IST",
+   "lineups_checked": "2026-12-15 23:25 IST (sources disagree on the starting XIs; not confirmed)",
+   "prematch_refreshed": "2026-12-15 23:25 IST",
+   "live": {
+    "status": "FT",
+    "minute": "FT",
+    "score": "0-3",
+    "updated": "2026-12-16 02:25 IST"
+   },
    "score": null,
    "league": "cups"
   },
@@ -104,8 +118,8 @@
     "away": "League One. Unbeaten in 9; W4 D1 in their last 5."
    },
    "injuries": {
-    "home": "Kovacic doubtful (muscle). Heavy rotation expected; Haaland not expected to start, Foden and Cherki likely to play.",
-    "away": "Captain Sarcevic was sent off in their last league game; ban not confirmed."
+    "home": "Kovacic out after another setback (Yahoo Sports, 15 Dec). Heavy rotation: Haaland not in the squad (Hayters, 15 Dec); Foden, Cherki and Semenyo start.",
+    "away": "Captain Sarcevic suspended; Pointon out (The72, 14 Dec)."
    },
    "style": {
     "home": "Attacking but leaky: one clean sheet in their last 15 games.",
@@ -124,8 +138,8 @@
     }
    ],
    "lineups": {
-    "status": "probable",
-    "source": "Khel Now preview, 15 Dec",
+    "status": "confirmed",
+    "source": "CityXtra and Hayters, 15 Dec",
     "home": {
      "formation": "4-2-3-1",
      "rows": [
@@ -139,26 +153,26 @@
         "name": "Nunes"
        },
        {
+        "name": "Dias"
+       },
+       {
         "name": "Reis"
        },
        {
-        "name": "Gvardiol"
-       },
-       {
-        "name": "Ait-Nouri"
+        "name": "O'Reilly"
        }
       ],
       [
+       {
+        "name": "Lewis"
+       },
        {
         "name": "Bouaddi"
-       },
-       {
-        "name": "Anderson"
        }
       ],
       [
        {
-        "name": "Foden"
+        "name": "Semenyo"
        },
        {
         "name": "Cherki"
@@ -169,13 +183,13 @@
       ],
       [
        {
-        "name": "Samba"
+        "name": "Foden"
        }
       ]
      ]
     },
     "away": {
-     "formation": "3-4-2-1",
+     "formation": "5-4-1",
      "rows": [
       [
        {
@@ -184,6 +198,9 @@
       ],
       [
        {
+        "name": "Neufville"
+       },
+       {
         "name": "Pennington"
        },
        {
@@ -191,17 +208,6 @@
        },
        {
         "name": "Gillesphey"
-       }
-      ],
-      [
-       {
-        "name": "Neufville"
-       },
-       {
-        "name": "Phillips"
-       },
-       {
-        "name": "Connolly"
        },
        {
         "name": "Touray"
@@ -212,12 +218,18 @@
         "name": "Swan"
        },
        {
-        "name": "Humphrys"
+        "name": "Phillips"
+       },
+       {
+        "name": "Connolly"
+       },
+       {
+        "name": "Jackson"
        }
       ],
       [
        {
-        "name": "Powell"
+        "name": "Beesley"
        }
       ]
      ]
@@ -227,7 +239,14 @@
     "home": "#6cabdd",
     "away": "#7a1f3d"
    },
-   "lineups_checked": "2026-12-15 13:10 IST",
+   "lineups_checked": "2026-12-16 01:35 IST (XIs confirmed by two sources; formations and positions not published, shown from listing order. Haaland not in City's squad. Bradford also without Wright, Humphreys, Pointon, Hadi.)",
+   "prematch_refreshed": "2026-12-16 01:35 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": "in play",
+    "score": "2-0",
+    "updated": "2026-12-16 02:25 IST"
+   },
    "score": null,
    "league": "cups"
   },
@@ -272,52 +291,52 @@
     }
    ],
    "lineups": {
-    "status": "probable",
-    "source": "The Hard Tackle preview, 14 Dec",
+    "status": "confirmed",
+    "source": "World Soccer Talk, 15 Dec",
     "home": {
      "formation": "4-2-3-1",
      "rows": [
       [
        {
-        "name": "Westerveld"
+        "name": "Pena"
        }
       ],
       [
        {
-        "name": "Sangalli"
+        "name": "Gabilondo"
        },
        {
-        "name": "Iranzo"
+        "name": "Pereira"
+       },
+       {
+        "name": "Rubo"
        },
        {
         "name": "Gonzalez"
-       },
-       {
-        "name": "Escudero"
        }
       ],
       [
-       {
-        "name": "Terrer"
-       },
        {
         "name": "Ademo"
+       },
+       {
+        "name": "Cuenca"
        }
       ],
       [
        {
-        "name": "Jardi"
+        "name": "Saidu"
        },
        {
-        "name": "Diez"
+        "name": "Tobajas"
        },
-       {
-        "name": "Urena"
-       }
-      ],
-      [
        {
         "name": "Sans"
+       }
+      ],
+      [
+       {
+        "name": "Pinilla"
        }
       ]
      ]
@@ -327,7 +346,7 @@
      "rows": [
       [
        {
-        "name": "Szczesny"
+        "name": "Joan Garcia"
        }
       ],
       [
@@ -335,10 +354,10 @@
         "name": "Cancelo"
        },
        {
-        "name": "Cubarsi"
+        "name": "Kounde"
        },
        {
-        "name": "Garcia"
+        "name": "Eric Garcia"
        },
        {
         "name": "Balde"
@@ -349,10 +368,10 @@
         "name": "Bernal"
        },
        {
-        "name": "Gavi"
+        "name": "Farinas"
        },
        {
-        "name": "Lopez"
+        "name": "Gavi"
        }
       ],
       [
@@ -363,7 +382,7 @@
         "name": "Jesus"
        },
        {
-        "name": "Gordon"
+        "name": "Olmo"
        }
       ]
      ]
@@ -373,9 +392,16 @@
     "home": "#1d4f9c",
     "away": "#a50044"
    },
-   "lineups_checked": "2026-12-15 13:10 IST",
+   "lineups_checked": "2026-12-16 01:35 IST (one source; it is unsure on some positions. Raphinha not starting; Barcelona have ten players out.)",
+   "live": {
+    "status": "HT",
+    "minute": "HT",
+    "score": "0-3",
+    "updated": "2026-12-16 02:25 IST"
+   },
    "score": null,
-   "league": "cups"
+   "league": "cups",
+   "prematch_refreshed": "2026-12-16 01:35 IST"
   },
   {
    "id": "2026-12-16-cartagena-sevilla",
@@ -418,22 +444,22 @@
     }
    ],
    "lineups": {
-    "status": "probable",
-    "source": "Sports Mole preview, 14 Dec",
+    "status": "confirmed",
+    "source": "ElDesmarque, 15 Dec",
     "home": {
      "formation": "4-3-3",
      "rows": [
       [
        {
-        "name": "Reyes"
+        "name": "Jhafets"
        }
       ],
       [
        {
-        "name": "Jurado"
+        "name": "Perejon"
        },
        {
-        "name": "Serrano"
+        "name": "Lohr"
        },
        {
         "name": "Baz"
@@ -444,67 +470,67 @@
       ],
       [
        {
-        "name": "De Blasis"
+        "name": "Jules"
        },
        {
         "name": "Claveria"
        },
        {
-        "name": "Jules"
+        "name": "Ajnjo"
        }
       ],
       [
        {
-        "name": "Ramirez"
-       },
-       {
-        "name": "Moreno"
-       },
-       {
         "name": "Dacosta"
+       },
+       {
+        "name": "Richarte"
+       },
+       {
+        "name": "Marcelo"
        }
       ]
      ]
     },
     "away": {
-     "formation": "4-4-2",
+     "formation": "4-3-3",
      "rows": [
       [
        {
-        "name": "Vlachodimos"
+        "name": "Fran Gonzalez"
        }
       ],
       [
        {
-        "name": "Suazo"
+        "name": "Adrian"
        },
        {
-        "name": "Salas"
+        "name": "Sangante"
        },
        {
-        "name": "Castrin"
+        "name": "Iker Munoz"
        },
        {
-        "name": "Iglesias"
+        "name": "Julio Diaz"
        }
       ],
       [
        {
-        "name": "Ejuke"
+        "name": "Manu Bueno"
        },
        {
-        "name": "Agoume"
+        "name": "Nico Guillen"
        },
        {
-        "name": "Kochorashvili"
-       },
+        "name": "Guridi"
+       }
+      ],
+      [
        {
         "name": "Peque"
-       }
-      ],
-      [
+       },
        {
-        "name": "Romero"
+        "name": "Ejuke"
        },
        {
         "name": "Ure"
@@ -517,9 +543,16 @@
     "home": "#1a1a1a",
     "away": "#d81f26"
    },
-   "lineups_checked": "2026-12-15 13:10 IST",
+   "lineups_checked": "2026-12-16 01:35 IST (one source; Cartagena's positions not given, shown from listing order. Heavy Sevilla rotation.)",
+   "live": {
+    "status": "LIVE",
+    "minute": "in play",
+    "score": "0-1",
+    "updated": "2026-12-16 02:25 IST"
+   },
    "score": null,
-   "league": "cups"
+   "league": "cups",
+   "prematch_refreshed": "2026-12-16 01:35 IST"
   },
   {
    "id": "2026-12-16-antequera-villarreal",
@@ -558,9 +591,16 @@
     "home": null,
     "away": "#f5d10a"
    },
-   "lineups_checked": "2026-12-15 13:10 IST",
+   "lineups_checked": "2026-12-16 01:35 IST (no confirmed XIs found)",
+   "live": {
+    "status": "LIVE",
+    "minute": "in play",
+    "score": "0-1",
+    "updated": "2026-12-16 02:25 IST"
+   },
    "score": null,
-   "league": "cups"
+   "league": "cups",
+   "prematch_refreshed": "2026-12-16 01:35 IST"
   },
   {
    "id": "2026-12-16-bologna-palermo",
@@ -599,22 +639,36 @@
     }
    ],
    "lineups": {
-    "status": "probable",
-    "source": "Sports Mole preview, 14 Dec",
+    "status": "confirmed",
+    "source": "Football Italia, 15 Dec",
     "home": {
      "formation": "3-4-2-1",
      "rows": [
       [
        {
-        "name": "Pessina"
+        "name": "Skorupski"
        }
       ],
       [
        {
-        "name": "Helland"
+        "name": "Darmian"
+       },
+       {
+        "name": "Casale"
        },
        {
         "name": "Heggem"
+       }
+      ],
+      [
+       {
+        "name": "Amondarain"
+       },
+       {
+        "name": "Pobega"
+       },
+       {
+        "name": "Moro"
        },
        {
         "name": "Theate"
@@ -622,21 +676,7 @@
       ],
       [
        {
-        "name": "Zortea"
-       },
-       {
-        "name": "Moro"
-       },
-       {
-        "name": "Pobega"
-       },
-       {
-        "name": "Alhassane"
-       }
-      ],
-      [
-       {
-        "name": "Orsolini"
+        "name": "Bernardeschi"
        },
        {
         "name": "Mbangula"
@@ -654,21 +694,21 @@
      "rows": [
       [
        {
-        "name": "Perin"
+        "name": "Fortin"
        }
       ],
       [
        {
-        "name": "Magnani"
+        "name": "Cassandro"
+       },
+       {
+        "name": "Peda"
        },
        {
         "name": "Barba"
        },
        {
         "name": "Ceccaroni"
-       },
-       {
-        "name": "Bozzolan"
        }
       ],
       [
@@ -684,15 +724,15 @@
         "name": "Gyasi"
        },
        {
-        "name": "Palumbo"
+        "name": "Hernani"
        },
        {
-        "name": "Johnsen"
+        "name": "Bozzolan"
        }
       ],
       [
        {
-        "name": "Pohjanpalo"
+        "name": "Gabrielloni"
        }
       ]
      ]
@@ -702,9 +742,16 @@
     "home": "#9b1b30",
     "away": "#e88db4"
    },
-   "lineups_checked": "2026-12-15 13:10 IST",
+   "lineups_checked": "2026-12-16 01:35 IST (Calcio Bologna lists Zortea in place of Amondarain. Palermo start Gabrielloni, not Pohjanpalo. Bologna coach Palladino suspended.)",
+   "live": {
+    "status": "LIVE",
+    "minute": "in play",
+    "score": "1-0",
+    "updated": "2026-12-16 02:25 IST"
+   },
    "score": null,
-   "league": "cups"
+   "league": "cups",
+   "prematch_refreshed": "2026-12-16 01:35 IST"
   }
  ],
  "fan_note": "Fan views from Reddit, X and YouTube could not be read today, so the crowd line uses tipsters, pundit previews and prediction markets. Lineups marked Probable are pundits' predictions; they switch to Confirmed about an hour before kickoff.",
@@ -715,5 +762,5 @@
  },
  "rules": "Straight team wins only, never draws or draw-no-bet. Odds at least 1.5, underdogs up to about 5.0 if they have a real chance. At most 2 picks a day. Team goals over/under allowed for La Liga and Premier League.",
  "how_to_update": "Change only this file, on the main branch of the doux-prediction repository; the site picks it up within a few minutes. Format: DATA-FORMAT.md. This file is public: suggestions only, never Doux's own bets or old_log. Never delete suggestions or results.",
- "prematch_updated": null
+ "prematch_updated": "2026-12-16 01:35 IST"
 }
