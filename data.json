@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-18 01:32 IST",
+ "updated": "2026-12-18 02:27 IST",
  "prematch_updated": "2026-12-18 01:32 IST",
  "date": "2026-12-17",
  "day_title": "Thursday 17 Dec: Conference League matchday 6, plus Madrid and Everton in the cups",
@@ -48,7 +48,13 @@
     "away": "#febe10"
    },
    "lineups_checked": "2026-12-18 01:32 IST (XIs published; formation layout not confirmed, so names are in team news)",
-   "live": null,
+   "live": {
+    "status": "HT",
+    "minute": "45+1",
+    "score": "0-1",
+    "updated": "2026-12-18 02:27 IST",
+    "note": "Dumfries 5' (Record, VAVEL)"
+   },
    "score": null,
    "league": "cups"
   },
@@ -94,7 +100,13 @@
     "away": "#ee2523"
    },
    "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "",
+    "score": "0-3",
+    "updated": "2026-12-18 02:27 IST",
+    "note": "Gerenabarrena 9', Navarro 29', Nico Williams 34' (FutbolFantasy, VAVEL)"
+   },
    "score": null,
    "league": "cups"
   },
@@ -136,7 +148,13 @@
     "away": "#003399"
    },
    "lineups_checked": "2026-12-18 01:32 IST (XIs published; formations not given, so names are in team news)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "",
+    "score": "0-1",
+    "updated": "2026-12-18 02:27 IST",
+    "note": "Tarkowski 26' (ToffeeWeb, VAVEL)"
+   },
    "score": null,
    "league": "cups"
   },
@@ -303,7 +321,13 @@
     "away": "#0057b8"
    },
    "lineups_checked": "2026-12-18 01:32 IST (Brighton XI confirmed by bet365 News; Panathinaikos XI from VAVEL only, positions approximate)",
-   "live": null,
+   "live": {
+    "status": "HT",
+    "minute": "45",
+    "score": "0-1",
+    "updated": "2026-12-18 02:27 IST",
+    "note": "Kostoulas 32' (Sporting Life, VAVEL)"
+   },
    "score": null,
    "league": "uecl"
   },
