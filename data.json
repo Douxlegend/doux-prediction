@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-18 02:27 IST",
+ "updated": "2026-12-18 03:25 IST",
  "prematch_updated": "2026-12-18 01:32 IST",
  "date": "2026-12-17",
  "day_title": "Thursday 17 Dec: Conference League matchday 6, plus Madrid and Everton in the cups",
@@ -102,10 +102,10 @@
    "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
    "live": {
     "status": "live",
-    "minute": "",
-    "score": "0-3",
-    "updated": "2026-12-18 02:27 IST",
-    "note": "Gerenabarrena 9', Navarro 29', Nico Williams 34' (FutbolFantasy, VAVEL)"
+    "minute": "64",
+    "score": "0-5",
+    "updated": "2026-12-18 03:25 IST",
+    "note": "Gerenabarrena 8', Navarro 28' 57', Nico Williams 33', Areso 50' (ESPN at 64'); VAVEL headline shows 0-6 later"
    },
    "score": null,
    "league": "cups"
@@ -150,10 +150,10 @@
    "lineups_checked": "2026-12-18 01:32 IST (XIs published; formations not given, so names are in team news)",
    "live": {
     "status": "live",
-    "minute": "",
-    "score": "0-1",
-    "updated": "2026-12-18 02:27 IST",
-    "note": "Tarkowski 26' (ToffeeWeb, VAVEL)"
+    "minute": "61",
+    "score": "0-3",
+    "updated": "2026-12-18 03:25 IST",
+    "note": "Tarkowski 26' (ESPN lists Dibling), Barry 49' 55' (ESPN at 61', VAVEL, TNT Sports)"
    },
    "score": null,
    "league": "cups"
@@ -322,11 +322,11 @@
    },
    "lineups_checked": "2026-12-18 01:32 IST (Brighton XI confirmed by bet365 News; Panathinaikos XI from VAVEL only, positions approximate)",
    "live": {
-    "status": "HT",
-    "minute": "45",
-    "score": "0-1",
-    "updated": "2026-12-18 02:27 IST",
-    "note": "Kostoulas 32' (Sporting Life, VAVEL)"
+    "status": "live",
+    "minute": "76",
+    "score": "1-1",
+    "updated": "2026-12-18 03:25 IST",
+    "note": "Kostoulas 32'; Pellistri 62' (ESPN at 76', RTBF, TNT Sports)"
    },
    "score": null,
    "league": "uecl"
@@ -373,7 +373,13 @@
     "away": "#005999"
    },
    "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "64",
+    "score": "1-0",
+    "updated": "2026-12-18 03:25 IST",
+    "note": "RTBF live scores ~66'; ESPN scoreboard earlier"
+   },
    "score": null,
    "league": "uecl"
   },
@@ -415,7 +421,13 @@
     "away": null
    },
    "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "68",
+    "score": "5-0",
+    "updated": "2026-12-18 03:25 IST",
+    "note": "RTBF live scores ~66'; ESPN scoreboard earlier"
+   },
    "score": null,
    "league": "uecl"
   },
@@ -457,7 +469,13 @@
     "away": null
    },
    "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "65",
+    "score": "3-0",
+    "updated": "2026-12-18 03:25 IST",
+    "note": "RTBF live scores ~66'; ESPN scoreboard earlier"
+   },
    "score": null,
    "league": "uecl"
   },
@@ -499,7 +517,13 @@
     "away": "#d40e1e"
    },
    "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "62",
+    "score": "0-2",
+    "updated": "2026-12-18 03:25 IST",
+    "note": "RTBF live scores ~66'; ESPN scoreboard earlier"
+   },
    "score": null,
    "league": "uecl"
   },
@@ -541,7 +565,13 @@
     "away": null
    },
    "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "67",
+    "score": "1-0",
+    "updated": "2026-12-18 03:25 IST",
+    "note": "RTBF live scores ~66'; ESPN scoreboard earlier"
+   },
    "score": null,
    "league": "uecl"
   },
@@ -583,7 +613,13 @@
     "away": null
    },
    "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "68",
+    "score": "1-1",
+    "updated": "2026-12-18 03:25 IST",
+    "note": "RTBF live scores ~66'; ESPN scoreboard earlier"
+   },
    "score": null,
    "league": "uecl"
   },
@@ -625,7 +661,13 @@
     "away": null
    },
    "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "66",
+    "score": "2-0",
+    "updated": "2026-12-18 03:25 IST",
+    "note": "RTBF live scores ~66'; ESPN scoreboard earlier"
+   },
    "score": null,
    "league": "uecl"
   },
@@ -667,7 +709,13 @@
     "away": null
    },
    "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "66",
+    "score": "0-2",
+    "updated": "2026-12-18 03:25 IST",
+    "note": "RTBF live scores ~66'; ESPN scoreboard earlier"
+   },
    "score": null,
    "league": "uecl"
   },
@@ -709,7 +757,13 @@
     "away": null
    },
    "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "64",
+    "score": "2-0",
+    "updated": "2026-12-18 03:25 IST",
+    "note": "RTBF live scores ~66'; ESPN scoreboard earlier"
+   },
    "score": null,
    "league": "uecl"
   },
@@ -751,7 +805,13 @@
     "away": null
    },
    "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "67",
+    "score": "0-1",
+    "updated": "2026-12-18 03:25 IST",
+    "note": "RTBF live scores ~66'; ESPN scoreboard earlier"
+   },
    "score": null,
    "league": "uecl"
   },
@@ -793,7 +853,13 @@
     "away": null
    },
    "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "66",
+    "score": "0-0",
+    "updated": "2026-12-18 03:25 IST",
+    "note": "RTBF live scores ~66'; ESPN scoreboard earlier"
+   },
    "score": null,
    "league": "uecl"
   },
@@ -835,7 +901,13 @@
     "away": null
    },
    "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "66",
+    "score": "0-0",
+    "updated": "2026-12-18 03:25 IST",
+    "note": "RTBF live scores ~66'; ESPN scoreboard earlier"
+   },
    "score": null,
    "league": "uecl"
   },
@@ -877,7 +949,13 @@
     "away": null
    },
    "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "66",
+    "score": "3-0",
+    "updated": "2026-12-18 03:25 IST",
+    "note": "RTBF live scores ~66'; ESPN scoreboard earlier"
+   },
    "score": null,
    "league": "uecl"
   },
@@ -919,7 +997,13 @@
     "away": null
    },
    "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "67",
+    "score": "0-4",
+    "updated": "2026-12-18 03:25 IST",
+    "note": "RTBF live scores ~66'; ESPN scoreboard earlier"
+   },
    "score": null,
    "league": "uecl"
   },
@@ -961,7 +1045,13 @@
     "away": null
    },
    "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "65",
+    "score": "0-0",
+    "updated": "2026-12-18 03:25 IST",
+    "note": "RTBF ~65'; ESPN showed 1-1 earlier, so unclear"
+   },
    "score": null,
    "league": "uecl"
   },
@@ -1003,7 +1093,13 @@
     "away": null
    },
    "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "68",
+    "score": "3-0",
+    "updated": "2026-12-18 03:25 IST",
+    "note": "RTBF live scores ~66'; ESPN scoreboard earlier"
+   },
    "score": null,
    "league": "uecl"
   },
@@ -1045,7 +1141,13 @@
     "away": null
    },
    "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "68",
+    "score": "3-2",
+    "updated": "2026-12-18 03:25 IST",
+    "note": "RTBF live scores ~66'; ESPN scoreboard earlier"
+   },
    "score": null,
    "league": "uecl"
   }
