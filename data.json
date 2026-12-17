@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-18 00:25 IST",
- "prematch_updated": "2026-12-18 00:25 IST",
+ "updated": "2026-12-18 01:32 IST",
+ "prematch_updated": "2026-12-18 01:32 IST",
  "date": "2026-12-17",
  "day_title": "Thursday 17 Dec: Conference League matchday 6, plus Madrid and Everton in the cups",
  "day_note": "All of tonight's games kick off at 1:30 AM India time (Friday). 18 Conference League games, Fleetwood v Everton in the EFL Cup, and Real Avila v Real Madrid and Granada v Athletic in the Copa del Rey. Odds were read on 15-16 Dec; check them again before you bet. No Coppa Italia, Dutch or Portuguese cup games for top-league clubs were found for tonight. Yesterday's final scores are in the results list.",
@@ -23,8 +23,8 @@
     "away": "Won 3 of last 5 incl. 5-0 v Osasuna; 8 points behind Barcelona in La Liga."
    },
    "injuries": {
-    "home": "Out: Sarmiento, Nico Toca, Babacar Fall (knees). Probable 3-4-3: Cortes; Diallo, De Frutos, Del Amo; Luengo, De la Pena, Gonzalez, Muniz; Molina, Ndiaye, Sarr.",
-    "away": "Out: Rodrygo, Asencio. Rotation expected. Probable 4-2-3-1: Lunin; Alexander-Arnold, Rudiger, Militao, Carreras; Pitarch, Silva; Endrick, Brahim, Diomande; Espi."
+    "home": "Out: Sarmiento, Nico Toca, Babacar Fall (knees). Starting XI (World Soccer Talk): Cortes; Del Amo, Diallo, De Frutos; Grande, Muniz, Dieguito, De la Pena; Ndiaye, Molina, Sarr.",
+    "away": "Out: Rodrygo, Asencio. Starting XI (World Soccer Talk; positions unclear): Lunin; Dumfries, Militao, Alexander-Arnold, Carreras; Tchouameni, Pitarch; Brahim, Endrick, Vinicius Jr; Espi. Vinicius and Tchouameni start despite rotation."
    },
    "style": {
     "home": "Back three with wing-backs.",
@@ -47,7 +47,7 @@
     "home": null,
     "away": "#febe10"
    },
-   "lineups_checked": "2026-12-18 00:25 IST (official lineups not out yet; usually about an hour before kickoff)",
+   "lineups_checked": "2026-12-18 01:32 IST (XIs published; formation layout not confirmed, so names are in team news)",
    "live": null,
    "score": null,
    "league": "cups"
@@ -93,7 +93,7 @@
     "home": null,
     "away": "#ee2523"
    },
-   "lineups_checked": "2026-12-18 00:25 IST (official lineups not out yet; usually about an hour before kickoff)",
+   "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
    "live": null,
    "score": null,
    "league": "cups"
@@ -115,8 +115,8 @@
     "away": "LDLDL in last 5; 1.0 scored, 2.2 conceded a game."
    },
    "injuries": {
-    "home": "Not found.",
-    "away": "Not found."
+    "home": "Starting XI (dave.sport): Lynch; Rooney, Bennett, Haughey, McCann, McLean, Batty, Helm, Murphy, Coughlan, Loupalo-Bi.",
+    "away": "Out: Norgaard. Moyes serves a touchline ban. Starting XI (dave.sport): Pickford; Rohl, Tarkowski, Keane, Mykolenko; Garner, Dewsbury-Hall, Armstrong, Dibling, George; Barry."
    },
    "style": {
     "home": "League Two side, solid at the back.",
@@ -135,7 +135,7 @@
     "home": "#e2231a",
     "away": "#003399"
    },
-   "lineups_checked": "2026-12-18 00:25 IST (official lineups not out yet; usually about an hour before kickoff)",
+   "lineups_checked": "2026-12-18 01:32 IST (XIs published; formations not given, so names are in team news)",
    "live": null,
    "score": null,
    "league": "cups"
@@ -157,8 +157,8 @@
     "away": "5th, 11 pts, unbeaten (3W 2D, 11-2); 2 conceded in 5."
    },
    "injuries": {
-    "home": "Out: Van Drongelen, Pantelidis, Andino, Ounahi, Ingason. Probable 4-4-2: Pena; Calabria, De Vrij, Palmer-Brown, Kyriakopoulos; Garcia, Camara, Kangwa, Taborda; Tetteh, Dessers.",
-    "away": "Out: Dunk, Yohanna, Tzimas, Mitoma, Yalcouye, Ferguson. Probable 4-2-3-1: Verbruggen; Kadioglu, Vuskovic, Struijk, Boscagli; Wieffer, Gross; Gomez, Ayari, De Cuyper; Kostoulas. Sussex Express (17 Dec) predicts six changes from the Everton game; Chema Andres back from suspension. Not confirmed."
+    "home": "Out: Van Drongelen, Pantelidis, Andino, Ounahi, Ingason. Rastoder leads the line; Dessers and Tetteh not in the XI on VAVEL's sheet.",
+    "away": "Out: Dunk, Yohanna, Tzimas, Mitoma, Yalcouye, Ferguson. Starting XI: five changes from the predicted side (Costinha, Hadjam, Chema Andres, Osman, Rutter in; Kadioglu, Struijk, De Cuyper, Gomez, Wieffer out). Gross, Ayari, Vuskovic and Kostoulas start."
    },
    "style": {
     "home": "Direct, two strikers.",
@@ -176,12 +176,133 @@
      "url": "https://khelnow.com/football/panathinaikos-vs-brighton-preview-conference-league-202612"
     }
    ],
-   "lineups": null,
+   "lineups": {
+    "status": "confirmed",
+    "source": "bet365 News (Brighton XI, confirmed); VAVEL live page (both XIs)",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Inaki Pena",
+        "n": 1
+       }
+      ],
+      [
+       {
+        "name": "Davide Calabria",
+        "n": 2
+       },
+       {
+        "name": "Stefan de Vrij",
+        "n": 6
+       },
+       {
+        "name": "Erik Palmer-Brown",
+        "n": 14
+       },
+       {
+        "name": "Victor Kristiansen",
+        "n": 34
+       }
+      ],
+      [
+       {
+        "name": "Imran Louza",
+        "n": 26
+       },
+       {
+        "name": "Kings Kangwa",
+        "n": 42
+       }
+      ],
+      [
+       {
+        "name": "Facundo Pellistri",
+        "n": 28
+       },
+       {
+        "name": "Vicente Taborda",
+        "n": 20
+       },
+       {
+        "name": "Adriano Jagusic",
+        "n": 8
+       }
+      ],
+      [
+       {
+        "name": "Elmin Rastoder",
+        "n": 74
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Bart Verbruggen",
+        "n": 1
+       }
+      ],
+      [
+       {
+        "name": "Costinha",
+        "n": 20
+       },
+       {
+        "name": "Luka Vuskovic",
+        "n": 44
+       },
+       {
+        "name": "Olivier Boscagli",
+        "n": 21
+       },
+       {
+        "name": "Jaouen Hadjam",
+        "n": 3
+       }
+      ],
+      [
+       {
+        "name": "Pascal Gross",
+        "n": 13
+       },
+       {
+        "name": "Chema Andres",
+        "n": 14
+       }
+      ],
+      [
+       {
+        "name": "Ibrahim Osman",
+        "n": 15
+       },
+       {
+        "name": "Yasin Ayari",
+        "n": 26
+       },
+       {
+        "name": "Georginio Rutter",
+        "n": 10
+       }
+      ],
+      [
+       {
+        "name": "Charalampos Kostoulas",
+        "n": 19
+       }
+      ]
+     ]
+    }
+   },
    "colors": {
     "home": "#007a33",
     "away": "#0057b8"
    },
-   "lineups_checked": "2026-12-18 00:25 IST (official lineups not out yet; usually about an hour before kickoff)",
+   "lineups_checked": "2026-12-18 01:32 IST (Brighton XI confirmed by bet365 News; Panathinaikos XI from VAVEL only, positions approximate)",
    "live": null,
    "score": null,
    "league": "uecl"
@@ -227,7 +348,7 @@
     "home": "#d2122e",
     "away": "#005999"
    },
-   "lineups_checked": "2026-12-18 00:25 IST (official lineups not out yet; usually about an hour before kickoff)",
+   "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
    "live": null,
    "score": null,
    "league": "uecl"
@@ -269,7 +390,7 @@
     "home": "#e7001d",
     "away": null
    },
-   "lineups_checked": "2026-12-18 00:25 IST (official lineups not out yet; usually about an hour before kickoff)",
+   "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
    "live": null,
    "score": null,
    "league": "uecl"
@@ -311,7 +432,7 @@
     "home": "#1e71b8",
     "away": null
    },
-   "lineups_checked": "2026-12-18 00:25 IST (official lineups not out yet; usually about an hour before kickoff)",
+   "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
    "live": null,
    "score": null,
    "league": "uecl"
@@ -353,7 +474,7 @@
     "home": null,
     "away": "#d40e1e"
    },
-   "lineups_checked": "2026-12-18 00:25 IST (official lineups not out yet; usually about an hour before kickoff)",
+   "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
    "live": null,
    "score": null,
    "league": "uecl"
@@ -395,7 +516,7 @@
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-18 00:25 IST (official lineups not out yet; usually about an hour before kickoff)",
+   "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
    "live": null,
    "score": null,
    "league": "uecl"
@@ -437,7 +558,7 @@
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-18 00:25 IST (official lineups not out yet; usually about an hour before kickoff)",
+   "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
    "live": null,
    "score": null,
    "league": "uecl"
@@ -479,7 +600,7 @@
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-18 00:25 IST (official lineups not out yet; usually about an hour before kickoff)",
+   "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
    "live": null,
    "score": null,
    "league": "uecl"
@@ -521,7 +642,7 @@
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-18 00:25 IST (official lineups not out yet; usually about an hour before kickoff)",
+   "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
    "live": null,
    "score": null,
    "league": "uecl"
@@ -563,7 +684,7 @@
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-18 00:25 IST (official lineups not out yet; usually about an hour before kickoff)",
+   "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
    "live": null,
    "score": null,
    "league": "uecl"
@@ -605,7 +726,7 @@
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-18 00:25 IST (official lineups not out yet; usually about an hour before kickoff)",
+   "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
    "live": null,
    "score": null,
    "league": "uecl"
@@ -647,7 +768,7 @@
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-18 00:25 IST (official lineups not out yet; usually about an hour before kickoff)",
+   "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
    "live": null,
    "score": null,
    "league": "uecl"
@@ -689,7 +810,7 @@
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-18 00:25 IST (official lineups not out yet; usually about an hour before kickoff)",
+   "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
    "live": null,
    "score": null,
    "league": "uecl"
@@ -731,7 +852,7 @@
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-18 00:25 IST (official lineups not out yet; usually about an hour before kickoff)",
+   "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
    "live": null,
    "score": null,
    "league": "uecl"
@@ -773,7 +894,7 @@
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-18 00:25 IST (official lineups not out yet; usually about an hour before kickoff)",
+   "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
    "live": null,
    "score": null,
    "league": "uecl"
@@ -815,7 +936,7 @@
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-18 00:25 IST (official lineups not out yet; usually about an hour before kickoff)",
+   "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
    "live": null,
    "score": null,
    "league": "uecl"
@@ -857,7 +978,7 @@
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-18 00:25 IST (official lineups not out yet; usually about an hour before kickoff)",
+   "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
    "live": null,
    "score": null,
    "league": "uecl"
@@ -899,7 +1020,7 @@
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-18 00:25 IST (official lineups not out yet; usually about an hour before kickoff)",
+   "lineups_checked": "2026-12-18 01:32 IST (not checked in this run; all games kicked off at 1:30 AM)",
    "live": null,
    "score": null,
    "league": "uecl"
