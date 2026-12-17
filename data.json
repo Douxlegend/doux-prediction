@@ -1,128 +1,41 @@
 {
  "schema": 1,
- "updated": "2026-12-16 09:15 IST",
- "date": "2026-12-16",
- "day_title": "Wednesday 16 Dec: cup night across Europe, plus PSG in Doha",
- "day_note": "No league games today. PSG play Mamelodi Sundowns in the Intercontinental Cup final in the evening; overnight there are two EFL Cup quarter-finals (Liverpool, Palace), Napoli v Fiorentina in the Coppa Italia, seven Copa del Rey ties and Dutch and Portuguese cup games. Expect rotation. Odds were read on 15 Dec; check them again before you bet. Yesterday's final scores are in the results list. Times are India time.",
+ "updated": "2026-12-17 09:10 IST",
+ "prematch_updated": "2026-12-17 09:10 IST",
+ "date": "2026-12-17",
+ "day_title": "Thursday 17 Dec: Conference League matchday 6, plus Madrid and Everton in the cups",
+ "day_note": "All of tonight's games kick off at 1:30 AM India time (Friday). 18 Conference League games, Fleetwood v Everton in the EFL Cup, and Real Avila v Real Madrid and Granada v Athletic in the Copa del Rey. Odds were read on 15-16 Dec; check them again before you bet. No Coppa Italia, Dutch or Portuguese cup games for top-league clubs were found for tonight. Yesterday's final scores are in the results list.",
  "matches": [
   {
-   "id": "2026-12-16-psg-sundowns",
-   "comp": "FIFA Intercontinental Cup, final",
-   "kickoff_ist": "2026-12-16T21:30",
-   "home": "Paris Saint-Germain",
-   "away": "Mamelodi Sundowns",
-   "odds": {
-    "home": 1.15,
-    "draw": 9.7,
-    "away": 20.0,
-    "where": "Best prices via Oddspedia, 15 Dec"
-   },
-   "form": {
-    "home": "European champions, unbeaten in 17 and scored in 20 straight (Oddspedia). Went straight to the final.",
-    "away": "Won the African-Asian-Pacific Cup, then beat Palmeiras on penalties after 0-0 in the Challenger Cup (Al Jazeera). Recent run LLWWD."
-   },
-   "injuries": {
-    "home": "Mayulu suspended; Kvaratskhelia and Doue injured (Oddspedia, 15 Dec).",
-    "away": "None reported."
-   },
-   "style": {
-    "home": "Possession and pressing, scores in nearly every game.",
-    "away": "Compact; kept Palmeiras out for 120 minutes."
-   },
-   "attack": "PSG by a distance on quality; Sundowns showed they can defend deep.",
-   "crowd": "Oddspedia model tip: under 2.5 goals (65.6%). Markets make PSG heavy favourites. In Doha, 7 pm local.",
-   "sources": [
-    {
-     "name": "Oddspedia",
-     "url": "https://oddspedia.com/football/paris-saint-germain-mamelodi-sundowns-2213268"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final"
-    }
-   ],
-   "lineups": null,
-   "colors": {
-    "home": "#004170",
-    "away": "#f2c500"
-   },
-   "lineups_checked": "2026-12-16 08:50 IST (not yet; added about an hour before kickoff)",
-   "live": null,
-   "score": null,
-   "league": "cwc"
-  },
-  {
-   "id": "2026-12-16-gvvv-feyenoord",
-   "comp": "KNVB Beker (Dutch Cup)",
-   "kickoff_ist": "2026-12-16T23:15",
-   "home": "GVVV",
-   "away": "Feyenoord",
-   "odds": {
-    "home": null,
-    "draw": null,
-    "away": null,
-    "where": "Prices not found in this run; check a bookmaker before you bet."
-   },
-   "form": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "injuries": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "style": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "attack": "Not enough data found to call it.",
-   "crowd": "Amateur side at home to an Eredivisie club; no previews read.",
-   "sources": [
-    {
-     "name": "FIFA World Cup News fixture list",
-     "url": "https://www.fifaworldcupnews.com/soccer-match-fixtures-16-december-2026/"
-    }
-   ],
-   "lineups": null,
-   "colors": {
-    "home": null,
-    "away": "#e30613"
-   },
-   "lineups_checked": "2026-12-16 08:50 IST (not yet; added about an hour before kickoff)",
-   "live": null,
-   "score": null,
-   "league": "cups"
-  },
-  {
-   "id": "2026-12-16-castellon-albacete",
+   "id": "2026-12-18-avila-realmadrid",
    "comp": "Copa del Rey, round of 32",
-   "kickoff_ist": "2026-12-16T23:30",
-   "home": "Castellon",
-   "away": "Albacete",
+   "kickoff_ist": "2026-12-18T01:30",
+   "home": "Real Avila",
+   "away": "Real Madrid",
    "odds": {
-    "home": 1.55,
+    "home": null,
     "draw": null,
     "away": null,
-    "where": "BetMGM via Oddspedia, 15 Dec (home price only)"
+    "where": "Prices not read in this run; Madrid are huge favourites."
    },
    "form": {
-    "home": "Not found.",
-    "away": "Not found."
+    "home": "Fourth tier, 17th; unbeaten in 3 (3-3 v Guadalajara). Knocked out Getafe.",
+    "away": "Won 3 of last 5 incl. 5-0 v Osasuna; 8 points behind Barcelona in La Liga."
    },
    "injuries": {
-    "home": "Not found.",
-    "away": "Not found."
+    "home": "Out: Sarmiento, Nico Toca, Babacar Fall (knees). Probable 3-4-3: Cortes; Diallo, De Frutos, Del Amo; Luengo, De la Pena, Gonzalez, Muniz; Molina, Ndiaye, Sarr.",
+    "away": "Out: Rodrygo, Asencio. Rotation expected. Probable 4-2-3-1: Lunin; Alexander-Arnold, Rudiger, Militao, Carreras; Pitarch, Silva; Endrick, Brahim, Diomande; Espi."
    },
    "style": {
-    "home": "Not found.",
-    "away": "Not found."
+    "home": "Back three with wing-backs.",
+    "away": "4-2-3-1, heavy rotation."
    },
-   "attack": "Not enough data found to call it.",
-   "crowd": "Oddspedia model: Castellon 62%, draw 21%, Albacete 18%. 7 of 9 community tips back Castellon. Model tip: under 3.5 goals.",
+   "attack": "Madrid by a distance on quality, even rotated.",
+   "crowd": "The Hard Tackle: Avila 0-6 Madrid. Previews all back Madrid. Level after 90 goes to extra time.",
    "sources": [
     {
-     "name": "Oddspedia Copa tips",
-     "url": "https://oddspedia.com/football/spain/copa-del-rey/tips"
+     "name": "The Hard Tackle",
+     "url": "https://thehardtackle.com/round-up/2026/12/16/real-avila-vs-real-madrid-preview-prediction-probable-lineups-tactics-team-news-key-stats/"
     },
     {
      "name": "Futbol por la Tele",
@@ -132,453 +45,349 @@
    "lineups": null,
    "colors": {
     "home": null,
-    "away": null
+    "away": "#febe10"
    },
-   "lineups_checked": "2026-12-16 08:50 IST (not yet; added about an hour before kickoff)",
+   "lineups_checked": "2026-12-17 08:50 IST (not yet; added about an hour before kickoff)",
    "live": null,
    "score": null,
    "league": "cups"
   },
   {
-   "id": "2026-12-16-girona-alaves",
+   "id": "2026-12-18-granada-athletic",
    "comp": "Copa del Rey, round of 32",
-   "kickoff_ist": "2026-12-16T23:30",
-   "home": "Girona",
-   "away": "Alaves",
+   "kickoff_ist": "2026-12-18T01:30",
+   "home": "Granada",
+   "away": "Athletic Club",
    "odds": {
-    "home": 2.82,
-    "draw": null,
-    "away": null,
-    "where": "bet365 via Oddspedia, 15 Dec (home price only)"
+    "home": 5.0,
+    "draw": 3.6,
+    "away": 1.72,
+    "where": "Forebet listed prices (American odds converted), 17 Dec; DailySports has Athletic 1.80"
    },
    "form": {
-    "home": "Not found.",
-    "away": "Not found."
+    "home": "3rd in Segunda but winless in 3 league games; 4W 1D 1L in last 6 at home. Clean sheets in both cup rounds.",
+    "away": "7th in La Liga; 3W 2D in last 5 incl. 5-0 v Rayo; unbeaten in last 6 away."
    },
    "injuries": {
-    "home": "Not found.",
-    "away": "Not found."
+    "home": "Out: Unai Eguiluz (knee).",
+    "away": "Out: Guruzeta (knee). Nico and Inaki Williams and Sancet may be rested; Canales, Navarro, Djalo could start."
    },
    "style": {
-    "home": "Not found.",
-    "away": "Not found."
+    "home": "1.5 scored, 0.9 conceded a game.",
+    "away": "1.89 scored, 1.0 conceded a game."
    },
-   "attack": "Not enough data found to call it.",
-   "crowd": "Oddspedia model: Girona 49%, draw 23%, Alaves 28%. Model tip: over 2.5 goals. All-La Liga tie, so a close one.",
+   "attack": "Athletic create more on paper, but rotation narrows the gap.",
+   "crowd": "Forebet: Granada 29%, draw 34%, Athletic 37%, tip 1-2. DailySports: Athletic edge it. Level after 90 goes to extra time.",
    "sources": [
     {
-     "name": "Oddspedia Copa tips",
-     "url": "https://oddspedia.com/football/spain/copa-del-rey/tips"
-    },
-    {
-     "name": "Futbol por la Tele",
-     "url": "https://futbolporlatele.com/dieciseisavos-de-la-copa-del-rey-2026-2027-partidos-horarios-y-donde-ver-por-tv/"
-    }
-   ],
-   "lineups": null,
-   "colors": {
-    "home": null,
-    "away": null
-   },
-   "lineups_checked": "2026-12-16 08:50 IST (not yet; added about an hour before kickoff)",
-   "live": null,
-   "score": null,
-   "league": "cups"
-  },
-  {
-   "id": "2026-12-16-reus-realsociedad",
-   "comp": "Copa del Rey, round of 32",
-   "kickoff_ist": "2026-12-16T23:30",
-   "home": "Reus FC Reddis",
-   "away": "Real Sociedad",
-   "odds": {
-    "home": null,
-    "draw": null,
-    "away": 1.29,
-    "where": "BetMGM via Oddspedia, 15 Dec (away price only)"
-   },
-   "form": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "injuries": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "style": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "attack": "Not enough data found to call it.",
-   "crowd": "Oddspedia model is cautious: Reus 28%, draw 22%, Real Sociedad 50%. Model tip: both teams to score.",
-   "sources": [
-    {
-     "name": "Oddspedia Copa tips",
-     "url": "https://oddspedia.com/football/spain/copa-del-rey/tips"
-    },
-    {
-     "name": "Futbol por la Tele",
-     "url": "https://futbolporlatele.com/dieciseisavos-de-la-copa-del-rey-2026-2027-partidos-horarios-y-donde-ver-por-tv/"
-    }
-   ],
-   "lineups": null,
-   "colors": {
-    "home": null,
-    "away": null
-   },
-   "lineups_checked": "2026-12-16 08:50 IST (not yet; added about an hour before kickoff)",
-   "live": null,
-   "score": null,
-   "league": "cups"
-  },
-  {
-   "id": "2026-12-16-maritimo-lusitania",
-   "comp": "Taca de Portugal",
-   "kickoff_ist": "2026-12-16T23:30",
-   "home": "Maritimo",
-   "away": "Lusitania",
-   "odds": {
-    "home": null,
-    "draw": null,
-    "away": null,
-    "where": "Prices not found in this run; check a bookmaker before you bet."
-   },
-   "form": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "injuries": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "style": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "attack": "Not enough data found to call it.",
-   "crowd": "No previews found.",
-   "sources": [
-    {
-     "name": "FIFA World Cup News fixture list",
-     "url": "https://www.fifaworldcupnews.com/soccer-match-fixtures-16-december-2026/"
-    }
-   ],
-   "lineups": null,
-   "colors": {
-    "home": null,
-    "away": null
-   },
-   "lineups_checked": "2026-12-16 08:50 IST (not yet; added about an hour before kickoff)",
-   "live": null,
-   "score": null,
-   "league": "cups"
-  },
-  {
-   "id": "2026-12-17-hoek-az",
-   "comp": "KNVB Beker (Dutch Cup)",
-   "kickoff_ist": "2026-12-17T00:30",
-   "home": "HSV Hoek",
-   "away": "AZ Alkmaar",
-   "odds": {
-    "home": null,
-    "draw": null,
-    "away": null,
-    "where": "Prices not found in this run; check a bookmaker before you bet."
-   },
-   "form": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "injuries": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "style": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "attack": "Not enough data found to call it.",
-   "crowd": "Amateur side at home to an Eredivisie club; no previews read.",
-   "sources": [
-    {
-     "name": "FIFA World Cup News fixture list",
-     "url": "https://www.fifaworldcupnews.com/soccer-match-fixtures-16-december-2026/"
-    }
-   ],
-   "lineups": null,
-   "colors": {
-    "home": null,
-    "away": "#d6001c"
-   },
-   "lineups_checked": "2026-12-16 08:50 IST (not yet; added about an hour before kickoff)",
-   "live": null,
-   "score": null,
-   "league": "cups"
-  },
-  {
-   "id": "2026-12-17-palace-sunderland",
-   "comp": "EFL Cup, quarter-final",
-   "kickoff_ist": "2026-12-17T01:00",
-   "home": "Crystal Palace",
-   "away": "Sunderland",
-   "odds": {
-    "home": 2.05,
-    "draw": 3.5,
-    "away": 3.5,
-    "where": "Coral / Ladbrokes via The Football Faithful, 15 Dec"
-   },
-   "form": {
-    "home": "LLDDW in last 5; 2.0 scored, 2.2 conceded per game.",
-    "away": "LLWLD in last 5; 0.8 scored, 1.8 conceded per game."
-   },
-   "injuries": {
-    "home": "Chadi Riad out (sources disagree on others).",
-    "away": "Out: Brobbey, Ballard, Xhaka, Mundle."
-   },
-   "style": {
-    "home": "Open games at both ends lately.",
-    "away": "Struggling to create; few goals."
-   },
-   "attack": "Palace create more; Sunderland are short in attack without Brobbey and Xhaka.",
-   "crowd": "The Football Faithful: Palace to win, 2-1. Level after 90 minutes goes straight to penalties.",
-   "sources": [
-    {
-     "name": "The Football Faithful",
-     "url": "https://thefootballfaithful.com/crystal-palace-vs-sunderland-prediction-odds-16-12-2026/"
-    },
-    {
-     "name": "VAVEL",
-     "url": "https://www.vavel.com/en/football/2026/12/15/sunderland/1283932-crystal-palace-vs-sunderland-carabao-cup-quarter-final-preview.html"
-    }
-   ],
-   "lineups": null,
-   "colors": {
-    "home": "#1b458f",
-    "away": "#eb172b"
-   },
-   "lineups_checked": "2026-12-16 08:50 IST (not yet; added about an hour before kickoff)",
-   "live": null,
-   "score": null,
-   "league": "cups"
-  },
-  {
-   "id": "2026-12-17-liverpool-bournemouth",
-   "comp": "EFL Cup, quarter-final",
-   "kickoff_ist": "2026-12-17T01:30",
-   "home": "Liverpool",
-   "away": "Bournemouth",
-   "odds": {
-    "home": 1.83,
-    "draw": 3.8,
-    "away": 4.0,
-    "where": "BetMGM (home), Ladbrokes via The Football Faithful, 15 Dec"
-   },
-   "form": {
-    "home": "DWLLD in last 5, winless in 3; drew 0-0 with Leeds on 12 Dec.",
-    "away": "WDLLL in last 5, lost 3 in a row incl. 4-1 at Arsenal on 13 Dec; conceding 2.0 a game."
-   },
-   "injuries": {
-    "home": "Out: Gravenberch, Ekitike, Leoni. Van Dijk and Bradley not confirmed (Khel Now).",
-    "away": "Out: Toth, Juanlu Sanchez, Julian Araujo; reports say up to 9 missing."
-   },
-   "style": {
-    "home": "Possession side at Anfield, but only 0.8 goals a game lately.",
-    "away": "Leaky: 2.0 conceded a game over the last 5."
-   },
-   "attack": "Liverpool should create more at home against a side shipping two a game; their finishing is the worry.",
-   "crowd": "The Football Faithful and Khel Now both say Liverpool 2-1. Liverpool have won 21 of 27 meetings; none of the last 5 were drawn. Level after 90 minutes goes straight to penalties.",
-   "sources": [
-    {
-     "name": "The Football Faithful",
-     "url": "https://thefootballfaithful.com/liverpool-vs-afc-bournemouth-prediction-odds-16-12-2026/"
-    },
-    {
-     "name": "Khel Now",
-     "url": "https://khelnow.com/football/liverpool-vs-bournemouth-preview-carabao-cup-202612"
-    }
-   ],
-   "lineups": null,
-   "colors": {
-    "home": "#c8102e",
-    "away": "#da291c"
-   },
-   "lineups_checked": "2026-12-16 08:50 IST (not yet; added about an hour before kickoff)",
-   "live": null,
-   "score": null,
-   "league": "cups"
-  },
-  {
-   "id": "2026-12-17-napoli-fiorentina",
-   "comp": "Coppa Italia, last 16",
-   "kickoff_ist": "2026-12-17T01:30",
-   "home": "Napoli",
-   "away": "Fiorentina",
-   "odds": {
-    "home": null,
-    "draw": null,
-    "away": null,
-    "where": "Prices not found in this run; check a bookmaker before you bet."
-   },
-   "form": {
-    "home": "DWLDDW in last 6; 1.6 points a game at home.",
-    "away": "LWLLDW in last 6; 0.6 points a game away."
-   },
-   "injuries": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "style": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "attack": "Napoli at home against a side in poor away form; Napoli 4 wins, 2 draws in the last 6 meetings.",
-   "crowd": "Sports Mole model: Napoli 49%, draw 23%, Fiorentina 29%; likeliest scores 1-1 and 2-1. Both teams to score 58%. No extra time in this round: level goes straight to penalties.",
-   "sources": [
-    {
-     "name": "Sports Mole",
-     "url": "https://www.sportsmole.co.uk/football/coppa-italia/napoli-vs-fiorentina_game_264518.html"
-    },
-    {
-     "name": "22Bet news (form)",
-     "url": "https://news.22bet.com/predictions/napoli-vs-fiorentina-prediction-booking-code-16-12-2026/"
-    }
-   ],
-   "lineups": null,
-   "colors": {
-    "home": "#12a0d7",
-    "away": "#5b2b82"
-   },
-   "lineups_checked": "2026-12-16 08:50 IST (not yet; added about an hour before kickoff)",
-   "live": null,
-   "score": null,
-   "league": "cups"
-  },
-  {
-   "id": "2026-12-17-arosa-atletico",
-   "comp": "Copa del Rey, round of 32",
-   "kickoff_ist": "2026-12-17T01:30",
-   "home": "Arosa",
-   "away": "Atletico Madrid",
-   "odds": {
-    "home": null,
-    "draw": null,
-    "away": 1.16,
-    "where": "BetMGM via Oddspedia, 15 Dec (away price only)"
-   },
-   "form": {
-    "home": "Fourth tier, 15th; knocked out Pontevedra and Celta in this cup.",
-    "away": "3rd in La Liga but winless in 4 (L 1-2 Barcelona, L 5-6 Betis, D PSV, D Valencia)."
-   },
-   "injuries": {
-    "home": "Remeseiro expected back.",
-    "away": "Out: Baena, Lookman, Julian Alvarez, Sorloth. Rotation likely, Musso may start."
-   },
-   "style": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "attack": "Atletico on quality; their defence has been shaky.",
-   "crowd": "All 14 Oddspedia community tips: Atletico -2 handicap. DailySports tip: Atletico -2.",
-   "sources": [
-    {
-     "name": "Oddspedia Copa tips",
-     "url": "https://oddspedia.com/football/spain/copa-del-rey/tips"
+     "name": "Forebet",
+     "url": "https://www.forebet.com/en/football/matches/granada-athletic-bilbao-2567764"
     },
     {
      "name": "DailySports",
-     "url": "https://dailysports.net/predictions/arosa-have-already-knocked-out-celta-and-are-gearing-up-for-another-upset-arosa-vs-atletico-madrid-prediction/"
+     "url": "https://dailysports.net/predictions/granada-are-plotting-a-cup-upset-granada-vs-athletic-bilbao-prediction/"
     }
    ],
    "lineups": null,
    "colors": {
     "home": null,
-    "away": "#cb3524"
+    "away": "#ee2523"
    },
-   "lineups_checked": "2026-12-16 08:50 IST (not yet; added about an hour before kickoff)",
+   "lineups_checked": "2026-12-17 08:50 IST (not yet; added about an hour before kickoff)",
    "live": null,
    "score": null,
    "league": "cups"
   },
   {
-   "id": "2026-12-17-mirandes-deportivo",
-   "comp": "Copa del Rey, round of 32",
-   "kickoff_ist": "2026-12-17T01:30",
-   "home": "Mirandes",
-   "away": "Deportivo La Coruna",
+   "id": "2026-12-18-fleetwood-everton",
+   "comp": "EFL Cup, quarter-final",
+   "kickoff_ist": "2026-12-18T01:30",
+   "home": "Fleetwood Town",
+   "away": "Everton",
    "odds": {
-    "home": null,
-    "draw": null,
-    "away": 1.98,
-    "where": "BetMGM via Oddspedia, 15 Dec (away price only)"
+    "home": 10.5,
+    "draw": 6.0,
+    "away": 1.29,
+    "where": "Grosvenor / BetMGM via The Football Faithful, 16 Dec"
    },
    "form": {
-    "home": "Not found.",
-    "away": "Not found."
+    "home": "WLDWW in last 5; 1.2 scored, 0.6 conceded a game. No goals conceded in 3 cup games.",
+    "away": "LDLDL in last 5; 1.0 scored, 2.2 conceded a game."
    },
    "injuries": {
     "home": "Not found.",
     "away": "Not found."
    },
    "style": {
-    "home": "Not found.",
-    "away": "Not found."
+    "home": "League Two side, solid at the back.",
+    "away": "Leaky lately."
    },
-   "attack": "Not enough data found to call it.",
-   "crowd": "Oddspedia model: Mirandes 34%, draw 24%, Deportivo 42%. Model tip: under 3.5 goals.",
+   "attack": "Everton on quality, but in poor form.",
+   "crowd": "The Football Faithful: Everton 2-0. Level after 90 minutes goes straight to penalties.",
    "sources": [
     {
-     "name": "Oddspedia Copa tips",
-     "url": "https://oddspedia.com/football/spain/copa-del-rey/tips"
+     "name": "The Football Faithful",
+     "url": "https://thefootballfaithful.com/fleetwood-town-vs-everton-prediction-odds-17-12-2026/"
+    }
+   ],
+   "lineups": null,
+   "colors": {
+    "home": "#e2231a",
+    "away": "#003399"
+   },
+   "lineups_checked": "2026-12-17 08:50 IST (not yet; added about an hour before kickoff)",
+   "live": null,
+   "score": null,
+   "league": "cups"
+  },
+  {
+   "id": "2026-12-18-panathinaikos-brighton",
+   "comp": "UEFA Conference League, matchday 6",
+   "kickoff_ist": "2026-12-18T01:30",
+   "home": "Panathinaikos",
+   "away": "Brighton",
+   "odds": {
+    "home": 4.1,
+    "draw": 3.75,
+    "away": 1.83,
+    "where": "DraftKings via RG.org, 15 Dec; Unibet has Brighton 1.88"
+   },
+   "form": {
+    "home": "11th, 9 pts (3W 2L, 12-8); lost the last two in Europe, incl. 2-1 at Freiburg.",
+    "away": "5th, 11 pts, unbeaten (3W 2D, 11-2); 2 conceded in 5."
+   },
+   "injuries": {
+    "home": "Out: Van Drongelen, Pantelidis, Andino, Ounahi, Ingason. Probable 4-4-2: Pena; Calabria, De Vrij, Palmer-Brown, Kyriakopoulos; Garcia, Camara, Kangwa, Taborda; Tetteh, Dessers.",
+    "away": "Out: Dunk, Yohanna, Tzimas, Mitoma, Yalcouye, Ferguson. Probable 4-2-3-1: Verbruggen; Kadioglu, Vuskovic, Struijk, Boscagli; Wieffer, Gross; Gomez, Ayari, De Cuyper; Kostoulas."
+   },
+   "style": {
+    "home": "Direct, two strikers.",
+    "away": "Possession; best defence in the league phase."
+   },
+   "attack": "Brighton better at both ends in this competition (11-2 goals).",
+   "crowd": "RG.org pick: Brighton. Khel Now: 1-2 Brighton. OnlineGaming4u leans Brighton, under goals.",
+   "sources": [
+    {
+     "name": "RG.org (UECL odds, table)",
+     "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
     },
     {
-     "name": "Futbol por la Tele",
-     "url": "https://futbolporlatele.com/dieciseisavos-de-la-copa-del-rey-2026-2027-partidos-horarios-y-donde-ver-por-tv/"
+     "name": "Khel Now",
+     "url": "https://khelnow.com/football/panathinaikos-vs-brighton-preview-conference-league-202612"
     }
    ],
    "lineups": null,
    "colors": {
-    "home": null,
-    "away": null
+    "home": "#007a33",
+    "away": "#0057b8"
    },
-   "lineups_checked": "2026-12-16 08:50 IST (not yet; added about an hour before kickoff)",
+   "lineups_checked": "2026-12-17 08:50 IST (not yet; added about an hour before kickoff)",
    "live": null,
    "score": null,
-   "league": "cups"
+   "league": "uecl"
   },
   {
-   "id": "2026-12-17-majadahonda-osasuna",
-   "comp": "Copa del Rey, round of 32",
-   "kickoff_ist": "2026-12-17T01:30",
-   "home": "Rayo Majadahonda",
-   "away": "Osasuna",
+   "id": "2026-12-18-ajax-getafe",
+   "comp": "UEFA Conference League, matchday 6",
+   "kickoff_ist": "2026-12-18T01:30",
+   "home": "Ajax",
+   "away": "Getafe",
    "odds": {
-    "home": null,
-    "draw": null,
-    "away": 1.8,
-    "where": "BetMGM via Oddspedia, 15 Dec (away price only)"
+    "home": 1.48,
+    "draw": 4.8,
+    "away": 6.5,
+    "where": "Coral / Virgin Bet via The Football Faithful, 16 Dec"
    },
    "form": {
-    "home": "Not found.",
-    "away": "Not found."
+    "home": "10th, 9 pts; DWWLW, 2.4 scored a game; lost 2-0 at Sint-Truiden.",
+    "away": "25th, 4 pts; DLLWL, 0.8 scored a game."
    },
    "injuries": {
-    "home": "Not found.",
-    "away": "Not found."
+    "home": "Out: Caio Henrique, Mokio, Dolberg, Ter Stegen, Wijndal, Adingra; Bissouma suspended.",
+    "away": "Out: Uche, Carvajal."
    },
    "style": {
-    "home": "Not found.",
-    "away": "Not found."
+    "home": "Attacking.",
+    "away": "Low-scoring."
    },
-   "attack": "Not enough data found to call it.",
-   "crowd": "8 of 10 Oddspedia community tips back Osasuna to win.",
+   "attack": "Ajax create far more.",
+   "crowd": "The Football Faithful: Ajax 2-1. RG.org: no pick.",
    "sources": [
     {
-     "name": "Oddspedia Copa tips",
-     "url": "https://oddspedia.com/football/spain/copa-del-rey/tips"
+     "name": "The Football Faithful",
+     "url": "https://thefootballfaithful.com/ajax-vs-getafe-prediction-odds-17-12-2026/"
     },
     {
-     "name": "Futbol por la Tele",
-     "url": "https://futbolporlatele.com/dieciseisavos-de-la-copa-del-rey-2026-2027-partidos-horarios-y-donde-ver-por-tv/"
+     "name": "RG.org (UECL odds, table)",
+     "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+    }
+   ],
+   "lineups": null,
+   "colors": {
+    "home": "#d2122e",
+    "away": "#005999"
+   },
+   "lineups_checked": "2026-12-17 08:50 IST (not yet; added about an hour before kickoff)",
+   "live": null,
+   "score": null,
+   "league": "uecl"
+  },
+  {
+   "id": "2026-12-18-monaco-lincoln",
+   "comp": "UEFA Conference League, matchday 6",
+   "kickoff_ist": "2026-12-18T01:30",
+   "home": "Monaco",
+   "away": "Lincoln Red Imps",
+   "odds": {
+    "home": 1.04,
+    "draw": 19.0,
+    "away": 31.0,
+    "where": "DraftKings via RG.org, 15 Dec"
+   },
+   "form": {
+    "home": "1st, 13 pts (12-5).",
+    "away": "34th, 3 pts; conceded 12."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "Monaco by a distance.",
+   "crowd": "No value in the win price (RG.org).",
+   "sources": [
+    {
+     "name": "RG.org (UECL odds, table)",
+     "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+    }
+   ],
+   "lineups": null,
+   "colors": {
+    "home": "#e7001d",
+    "away": null
+   },
+   "lineups_checked": "2026-12-17 08:50 IST (not yet; added about an hour before kickoff)",
+   "live": null,
+   "score": null,
+   "league": "uecl"
+  },
+  {
+   "id": "2026-12-18-atalanta-mjallby",
+   "comp": "UEFA Conference League, matchday 6",
+   "kickoff_ist": "2026-12-18T01:30",
+   "home": "Atalanta",
+   "away": "Mjallby",
+   "odds": {
+    "home": 1.2,
+    "draw": 7.5,
+    "away": 13.0,
+    "where": "DraftKings via RG.org, 15 Dec"
+   },
+   "form": {
+    "home": "6th, 10 pts; 13 goals, joint most; beat Riga 6-1.",
+    "away": "20th, 7 pts; only 3 conceded."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "Atalanta attack v a tight defence.",
+   "crowd": "Heavy Atalanta favourites; OnlineGaming4u leans over goals.",
+   "sources": [
+    {
+     "name": "RG.org (UECL odds, table)",
+     "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+    }
+   ],
+   "lineups": null,
+   "colors": {
+    "home": "#1e71b8",
+    "away": null
+   },
+   "lineups_checked": "2026-12-17 08:50 IST (not yet; added about an hour before kickoff)",
+   "live": null,
+   "score": null,
+   "league": "uecl"
+  },
+  {
+   "id": "2026-12-18-kauno-freiburg",
+   "comp": "UEFA Conference League, matchday 6",
+   "kickoff_ist": "2026-12-18T01:30",
+   "home": "Kauno Zalgiris",
+   "away": "Freiburg",
+   "odds": {
+    "home": 11.0,
+    "draw": 6.5,
+    "away": 1.24,
+    "where": "DraftKings via RG.org, 15 Dec"
+   },
+   "form": {
+    "home": "35th, 3 pts; 14 conceded, most in the league.",
+    "away": "4th, 12 pts; beat Panathinaikos 2-1."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "Freiburg on quality.",
+   "crowd": "Freiburg win expected; price very short.",
+   "sources": [
+    {
+     "name": "RG.org (UECL odds, table)",
+     "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+    }
+   ],
+   "lineups": null,
+   "colors": {
+    "home": null,
+    "away": "#d40e1e"
+   },
+   "lineups_checked": "2026-12-17 08:50 IST (not yet; added about an hour before kickoff)",
+   "live": null,
+   "score": null,
+   "league": "uecl"
+  },
+  {
+   "id": "2026-12-18-twente-kairat",
+   "comp": "UEFA Conference League, matchday 6",
+   "kickoff_ist": "2026-12-18T01:30",
+   "home": "Twente",
+   "away": "Kairat Almaty",
+   "odds": {
+    "home": 1.18,
+    "draw": 8.0,
+    "away": 13.0,
+    "where": "DraftKings via RG.org, 15 Dec"
+   },
+   "form": {
+    "home": "12th, 9 pts.",
+    "away": "24th, 5 pts; 10 conceded."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "Twente expected to control.",
+   "crowd": "Twente win expected.",
+   "sources": [
+    {
+     "name": "RG.org (UECL odds, table)",
+     "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
     }
    ],
    "lineups": null,
@@ -586,26 +395,26 @@
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-16 08:50 IST (not yet; added about an hour before kickoff)",
+   "lineups_checked": "2026-12-17 08:50 IST (not yet; added about an hour before kickoff)",
    "live": null,
    "score": null,
-   "league": "cups"
+   "league": "uecl"
   },
   {
-   "id": "2026-12-17-santandreu-valencia",
-   "comp": "Copa del Rey, round of 32",
-   "kickoff_ist": "2026-12-17T01:30",
-   "home": "UE Sant Andreu",
-   "away": "Valencia",
+   "id": "2026-12-18-zvezda-trabzonspor",
+   "comp": "UEFA Conference League, matchday 6",
+   "kickoff_ist": "2026-12-18T01:30",
+   "home": "Crvena Zvezda",
+   "away": "Trabzonspor",
    "odds": {
-    "home": null,
-    "draw": null,
-    "away": null,
-    "where": "Prices not found in this run; check a bookmaker before you bet."
+    "home": 2.4,
+    "draw": 3.7,
+    "away": 2.8,
+    "where": "DraftKings via RG.org, 15 Dec"
    },
    "form": {
-    "home": "Not found.",
-    "away": "Not found."
+    "home": "16th, 8 pts.",
+    "away": "3rd, 12 pts; can top the table."
    },
    "injuries": {
     "home": "Not found.",
@@ -615,110 +424,488 @@
     "home": "Not found.",
     "away": "Not found."
    },
-   "attack": "Not enough data found to call it.",
-   "crowd": "No previews found.",
+   "attack": "Even on paper.",
+   "crowd": "RG.org pick: Trabzonspor.",
    "sources": [
     {
-     "name": "Futbol por la Tele",
-     "url": "https://futbolporlatele.com/dieciseisavos-de-la-copa-del-rey-2026-2027-partidos-horarios-y-donde-ver-por-tv/"
+     "name": "RG.org (UECL odds, table)",
+     "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
     }
    ],
    "lineups": null,
    "colors": {
     "home": null,
-    "away": "#f18e00"
-   },
-   "lineups_checked": "2026-12-16 08:50 IST (not yet; added about an hour before kickoff)",
-   "live": null,
-   "score": null,
-   "league": "cups"
-  },
-  {
-   "id": "2026-12-17-psv-vitesse",
-   "comp": "KNVB Beker (Dutch Cup)",
-   "kickoff_ist": "2026-12-17T01:30",
-   "home": "PSV Eindhoven",
-   "away": "Vitesse",
-   "odds": {
-    "home": null,
-    "draw": null,
-    "away": null,
-    "where": "Prices not found in this run; check a bookmaker before you bet."
-   },
-   "form": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "injuries": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "style": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "attack": "Not enough data found to call it.",
-   "crowd": "No previews found.",
-   "sources": [
-    {
-     "name": "FIFA World Cup News fixture list",
-     "url": "https://www.fifaworldcupnews.com/soccer-match-fixtures-16-december-2026/"
-    }
-   ],
-   "lineups": null,
-   "colors": {
-    "home": "#ed1c24",
-    "away": "#fcd116"
-   },
-   "lineups_checked": "2026-12-16 08:50 IST (not yet; added about an hour before kickoff)",
-   "live": null,
-   "score": null,
-   "league": "cups"
-  },
-  {
-   "id": "2026-12-17-sporting-atleticocp",
-   "comp": "Taca de Portugal",
-   "kickoff_ist": "2026-12-17T02:15",
-   "home": "Sporting CP",
-   "away": "Atletico CP",
-   "odds": {
-    "home": null,
-    "draw": null,
-    "away": null,
-    "where": "Prices not found in this run; check a bookmaker before you bet."
-   },
-   "form": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "injuries": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "style": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "attack": "Not enough data found to call it.",
-   "crowd": "No previews found.",
-   "sources": [
-    {
-     "name": "FIFA World Cup News fixture list",
-     "url": "https://www.fifaworldcupnews.com/soccer-match-fixtures-16-december-2026/"
-    }
-   ],
-   "lineups": null,
-   "colors": {
-    "home": "#008057",
     "away": null
    },
-   "lineups_checked": "2026-12-16 08:50 IST (not yet; added about an hour before kickoff)",
+   "lineups_checked": "2026-12-17 08:50 IST (not yet; added about an hour before kickoff)",
    "live": null,
    "score": null,
-   "league": "cups"
+   "league": "uecl"
+  },
+  {
+   "id": "2026-12-18-lugano-stvv",
+   "comp": "UEFA Conference League, matchday 6",
+   "kickoff_ist": "2026-12-18T01:30",
+   "home": "Lugano",
+   "away": "Sint-Truidense",
+   "odds": {
+    "home": 2.1,
+    "draw": 3.7,
+    "away": 3.15,
+    "where": "DraftKings via RG.org, 15 Dec"
+   },
+   "form": {
+    "home": "7th, 10 pts (12-7).",
+    "away": "2nd, 13 pts; 1 conceded in 5; beat Ajax 2-0."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "Tight.",
+   "crowd": "RG.org small-stake pick: Sint-Truiden. Draw called live elsewhere.",
+   "sources": [
+    {
+     "name": "RG.org (UECL odds, table)",
+     "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+    }
+   ],
+   "lineups": null,
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "lineups_checked": "2026-12-17 08:50 IST (not yet; added about an hour before kickoff)",
+   "live": null,
+   "score": null,
+   "league": "uecl"
+  },
+  {
+   "id": "2026-12-18-craiova-copenhagen",
+   "comp": "UEFA Conference League, matchday 6",
+   "kickoff_ist": "2026-12-18T01:30",
+   "home": "Universitatea Craiova",
+   "away": "FC Copenhagen",
+   "odds": {
+    "home": 2.5,
+    "draw": 3.45,
+    "away": 2.8,
+    "where": "DraftKings via RG.org, 15 Dec"
+   },
+   "form": {
+    "home": "8th, 10 pts.",
+    "away": "15th, 8 pts."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "Even.",
+   "crowd": "No pick; low-scoring draw seen as plausible.",
+   "sources": [
+    {
+     "name": "RG.org (UECL odds, table)",
+     "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+    }
+   ],
+   "lineups": null,
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "lineups_checked": "2026-12-17 08:50 IST (not yet; added about an hour before kickoff)",
+   "live": null,
+   "score": null,
+   "league": "uecl"
+  },
+  {
+   "id": "2026-12-18-gent-brann",
+   "comp": "UEFA Conference League, matchday 6",
+   "kickoff_ist": "2026-12-18T01:30",
+   "home": "KAA Gent",
+   "away": "SK Brann",
+   "odds": {
+    "home": 1.67,
+    "draw": 4.3,
+    "away": 4.7,
+    "where": "DraftKings via RG.org, 15 Dec"
+   },
+   "form": {
+    "home": "18th, 8 pts; 5 scored in 5.",
+    "away": "9th, 10 pts; Castro top scorer of the league phase."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "Brann more dangerous up front.",
+   "crowd": "No pick; double chance Brann suggested by OnlineGaming4u.",
+   "sources": [
+    {
+     "name": "RG.org (UECL odds, table)",
+     "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+    }
+   ],
+   "lineups": null,
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "lineups_checked": "2026-12-17 08:50 IST (not yet; added about an hour before kickoff)",
+   "live": null,
+   "score": null,
+   "league": "uecl"
+  },
+  {
+   "id": "2026-12-18-pafos-hearts",
+   "comp": "UEFA Conference League, matchday 6",
+   "kickoff_ist": "2026-12-18T01:30",
+   "home": "Pafos",
+   "away": "Heart of Midlothian",
+   "odds": {
+    "home": 2.3,
+    "draw": 3.8,
+    "away": 2.8,
+    "where": "DraftKings via RG.org, 15 Dec"
+   },
+   "form": {
+    "home": "29th, 4 pts.",
+    "away": "28th, 4 pts."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "Even.",
+   "crowd": "No edge; draw seen as underrated.",
+   "sources": [
+    {
+     "name": "RG.org (UECL odds, table)",
+     "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+    }
+   ],
+   "lineups": null,
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "lineups_checked": "2026-12-17 08:50 IST (not yet; added about an hour before kickoff)",
+   "live": null,
+   "score": null,
+   "league": "uecl"
+  },
+  {
+   "id": "2026-12-18-midtjylland-hajduk",
+   "comp": "UEFA Conference League, matchday 6",
+   "kickoff_ist": "2026-12-18T01:30",
+   "home": "FC Midtjylland",
+   "away": "Hajduk Split",
+   "odds": {
+    "home": 1.61,
+    "draw": 4.3,
+    "away": 5.25,
+    "where": "DraftKings via RG.org, 15 Dec"
+   },
+   "form": {
+    "home": "21st, 7 pts (8-8).",
+    "away": "22nd, 6 pts; 3 scored in 5."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "Midtjylland create more.",
+   "crowd": "RG.org lean: Midtjylland.",
+   "sources": [
+    {
+     "name": "RG.org (UECL odds, table)",
+     "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+    }
+   ],
+   "lineups": null,
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "lineups_checked": "2026-12-17 08:50 IST (not yet; added about an hour before kickoff)",
+   "live": null,
+   "score": null,
+   "league": "uecl"
+  },
+  {
+   "id": "2026-12-18-escaldes-agf",
+   "comp": "UEFA Conference League, matchday 6",
+   "kickoff_ist": "2026-12-18T01:30",
+   "home": "Atletic Club d'Escaldes",
+   "away": "AGF",
+   "odds": {
+    "home": 5.5,
+    "draw": 4.6,
+    "away": 1.54,
+    "where": "DraftKings via RG.org, 15 Dec"
+   },
+   "form": {
+    "home": "32nd, 3 pts (5-11).",
+    "away": "14th, 8 pts; 3 conceded in 5."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "AGF stronger.",
+   "crowd": "RG.org lean: AGF.",
+   "sources": [
+    {
+     "name": "RG.org (UECL odds, table)",
+     "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+    }
+   ],
+   "lineups": null,
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "lineups_checked": "2026-12-17 08:50 IST (not yet; added about an hour before kickoff)",
+   "live": null,
+   "score": null,
+   "league": "uecl"
+  },
+  {
+   "id": "2026-12-18-cska-thun",
+   "comp": "UEFA Conference League, matchday 6",
+   "kickoff_ist": "2026-12-18T01:30",
+   "home": "CSKA Sofia",
+   "away": "FC Thun",
+   "odds": {
+    "home": 1.67,
+    "draw": 4.2,
+    "away": 4.7,
+    "where": "DraftKings via RG.org, 15 Dec"
+   },
+   "form": {
+    "home": "26th, 4 pts.",
+    "away": "31st, 3 pts; 10 conceded."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "Slight CSKA edge.",
+   "crowd": "RG.org lean: CSKA, low conviction.",
+   "sources": [
+    {
+     "name": "RG.org (UECL odds, table)",
+     "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+    }
+   ],
+   "lineups": null,
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "lineups_checked": "2026-12-17 08:50 IST (not yet; added about an hour before kickoff)",
+   "live": null,
+   "score": null,
+   "league": "uecl"
+  },
+  {
+   "id": "2026-12-18-borac-riga",
+   "comp": "UEFA Conference League, matchday 6",
+   "kickoff_ist": "2026-12-18T01:30",
+   "home": "Borac Banja Luka",
+   "away": "Riga",
+   "odds": {
+    "home": 2.05,
+    "draw": 3.7,
+    "away": 3.4,
+    "where": "DraftKings via RG.org, 15 Dec"
+   },
+   "form": {
+    "home": "30th, 3 pts.",
+    "away": "33rd, 3 pts; winless, 11 conceded."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "Coin flip.",
+   "crowd": "RG.org lean: Borac.",
+   "sources": [
+    {
+     "name": "RG.org (UECL odds, table)",
+     "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+    }
+   ],
+   "lineups": null,
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "lineups_checked": "2026-12-17 08:50 IST (not yet; added about an hour before kickoff)",
+   "live": null,
+   "score": null,
+   "league": "uecl"
+  },
+  {
+   "id": "2026-12-18-jablonec-iberia",
+   "comp": "UEFA Conference League, matchday 6",
+   "kickoff_ist": "2026-12-18T01:30",
+   "home": "Jablonec",
+   "away": "Iberia 1999",
+   "odds": {
+    "home": 1.43,
+    "draw": 4.8,
+    "away": 7.0,
+    "where": "DraftKings via RG.org, 15 Dec"
+   },
+   "form": {
+    "home": "23rd, 5 pts.",
+    "away": "27th, 4 pts; 3 scored in 5."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "Jablonec favoured.",
+   "crowd": "No pick.",
+   "sources": [
+    {
+     "name": "RG.org (UECL odds, table)",
+     "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+    }
+   ],
+   "lineups": null,
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "lineups_checked": "2026-12-17 08:50 IST (not yet; added about an hour before kickoff)",
+   "live": null,
+   "score": null,
+   "league": "uecl"
+  },
+  {
+   "id": "2026-12-18-nordsjaelland-kups",
+   "comp": "UEFA Conference League, matchday 6",
+   "kickoff_ist": "2026-12-18T01:30",
+   "home": "FC Nordsjaelland",
+   "away": "KuPS",
+   "odds": {
+    "home": 1.14,
+    "draw": 9.5,
+    "away": 16.0,
+    "where": "DraftKings via RG.org, 15 Dec"
+   },
+   "form": {
+    "home": "13th, 8 pts (10-7).",
+    "away": "36th, 1 pt; 2 scored."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "Nordsjaelland by a distance.",
+   "crowd": "No value in the price.",
+   "sources": [
+    {
+     "name": "RG.org (UECL odds, table)",
+     "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+    }
+   ],
+   "lineups": null,
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "lineups_checked": "2026-12-17 08:50 IST (not yet; added about an hour before kickoff)",
+   "live": null,
+   "score": null,
+   "league": "uecl"
+  },
+  {
+   "id": "2026-12-18-braga-egnatia",
+   "comp": "UEFA Conference League, matchday 6",
+   "kickoff_ist": "2026-12-18T01:30",
+   "home": "Sporting Braga",
+   "away": "Egnatia",
+   "odds": {
+    "home": 1.24,
+    "draw": 6.5,
+    "away": 12.0,
+    "where": "DraftKings via RG.org, 15 Dec"
+   },
+   "form": {
+    "home": "19th, 7 pts.",
+    "away": "17th, 8 pts; already through to the knockouts."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "Braga favoured.",
+   "crowd": "No pick.",
+   "sources": [
+    {
+     "name": "RG.org (UECL odds, table)",
+     "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+    }
+   ],
+   "lineups": null,
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "lineups_checked": "2026-12-17 08:50 IST (not yet; added about an hour before kickoff)",
+   "live": null,
+   "score": null,
+   "league": "uecl"
   }
  ],
- "fan_note": "Fan views from Reddit, X and YouTube could not be read today, so the crowd line uses tipsters, pundit previews and betting-model numbers. Smaller cup ties (Dutch, Portuguese, some Copa games) have short entries because no previews or prices were found.",
+ "fan_note": "Fan views from Reddit, X and YouTube could not be read today, so the crowd line uses tipsters, previews and betting-model numbers. Smaller Conference League games have short entries.",
  "picks": [
   {
    "id": "s-2026-12-16-liverpool",
@@ -729,8 +916,21 @@
    "pick": "Liverpool to win",
    "odds": 1.83,
    "stake": 100,
+   "status": "won",
+   "note": "Liverpool at home should create more against a side conceding 2 a game and on a 3-game losing run. Win in 90 minutes needed; level goes to penalties. Odds BetMGM, 15 Dec.",
+   "result": "Liverpool won 4-2 (ESPN, TNT Sports)"
+  },
+  {
+   "id": "s-2026-12-17-brighton",
+   "kind": "suggestion",
+   "date": "2026-12-17",
+   "match": "Panathinaikos v Brighton",
+   "match_id": "2026-12-18-panathinaikos-brighton",
+   "pick": "Brighton to win",
+   "odds": 1.83,
+   "stake": 100,
    "status": "pending",
-   "note": "Liverpool at home should create more against a side conceding 2 a game and on a 3-game losing run. Win in 90 minutes needed; level goes to penalties. Odds BetMGM, 15 Dec."
+   "note": "Brighton are unbeaten with 11 scored and 2 conceded in 5; Panathinaikos have lost two in a row. Missing Dunk and Mitoma. Odds DraftKings 1.83, 15 Dec."
   }
  ],
  "log": {
@@ -740,6 +940,86 @@
  "rules": "Straight team wins only, never draws or draw-no-bet. Odds at least 1.5, underdogs up to about 5.0 if they have a real chance. At most 2 picks a day. Team goals over/under allowed for La Liga and Premier League.",
  "how_to_update": "Change only this file, on the main branch of the doux-prediction repository; the site picks it up within a few minutes. Format: DATA-FORMAT.md. This file is public: suggestions only, never Doux's own bets or old_log. Never delete suggestions or results.",
  "results": {
+  "2026-12-17-hoek-az": {
+   "home": "HSV Hoek",
+   "away": "AZ Alkmaar",
+   "comp": "KNVB Beker (Dutch Cup)",
+   "date": "2026-12-16",
+   "score": "1-3",
+   "status": "FT"
+  },
+  "2026-12-17-palace-sunderland": {
+   "home": "Crystal Palace",
+   "away": "Sunderland",
+   "comp": "EFL Cup, quarter-final",
+   "date": "2026-12-16",
+   "score": "1-0",
+   "status": "FT"
+  },
+  "2026-12-17-arosa-atletico": {
+   "home": "Arosa",
+   "away": "Atletico Madrid",
+   "comp": "Copa del Rey, round of 32",
+   "date": "2026-12-16",
+   "score": "0-5",
+   "status": "FT"
+  },
+  "2026-12-17-psv-vitesse": {
+   "home": "PSV Eindhoven",
+   "away": "Vitesse",
+   "comp": "KNVB Beker (Dutch Cup)",
+   "date": "2026-12-16",
+   "score": "3-0",
+   "status": "FT"
+  },
+  "2026-12-16-gvvv-feyenoord": {
+   "home": "GVVV",
+   "away": "Feyenoord",
+   "comp": "KNVB Beker (Dutch Cup)",
+   "date": "2026-12-16",
+   "score": "0-3",
+   "status": "FT"
+  },
+  "2026-12-16-castellon-albacete": {
+   "home": "Castellon",
+   "away": "Albacete",
+   "comp": "Copa del Rey, round of 32",
+   "date": "2026-12-16",
+   "score": "3-1",
+   "status": "FT"
+  },
+  "2026-12-16-girona-alaves": {
+   "home": "Girona",
+   "away": "Alaves",
+   "comp": "Copa del Rey, round of 32",
+   "date": "2026-12-16",
+   "score": "0-3",
+   "status": "FT"
+  },
+  "2026-12-16-reus-realsociedad": {
+   "home": "Reus FC Reddis",
+   "away": "Real Sociedad",
+   "comp": "Copa del Rey, round of 32",
+   "date": "2026-12-16",
+   "score": "1-2",
+   "status": "FT"
+  },
+  "2026-12-16-maritimo-lusitania": {
+   "home": "Maritimo",
+   "away": "Lusitania",
+   "comp": "Taca de Portugal",
+   "date": "2026-12-16",
+   "score": "4-1",
+   "status": "FT"
+  },
+  "2026-12-16-psg-sundowns": {
+   "home": "Paris Saint-Germain",
+   "away": "Mamelodi Sundowns",
+   "comp": "FIFA Intercontinental Cup, final",
+   "date": "2026-12-16",
+   "score": "2-0",
+   "status": "FT"
+  },
   "2026-12-15-europa-malaga": {
    "home": "CE Europa",
    "away": "Malaga",
@@ -801,6 +1081,56 @@
    "status": "PEN",
    "score90": "1-1",
    "note": "No extra time; Bologna won 2-1 on penalties"
+  },
+  "2026-12-17-liverpool-bournemouth": {
+   "home": "Liverpool",
+   "away": "Bournemouth",
+   "comp": "EFL Cup, quarter-final",
+   "date": "2026-12-16",
+   "score": "4-2",
+   "status": "FT"
+  },
+  "2026-12-17-napoli-fiorentina": {
+   "home": "Napoli",
+   "away": "Fiorentina",
+   "comp": "Coppa Italia, last 16",
+   "date": "2026-12-16",
+   "score": "1-1",
+   "status": "PEN",
+   "score90": "1-1",
+   "note": "No extra time; Fiorentina won on penalties"
+  },
+  "2026-12-17-mirandes-deportivo": {
+   "home": "Mirandes",
+   "away": "Deportivo La Coruna",
+   "comp": "Copa del Rey, round of 32",
+   "date": "2026-12-16",
+   "score": "1-2",
+   "status": "FT"
+  },
+  "2026-12-17-majadahonda-osasuna": {
+   "home": "Rayo Majadahonda",
+   "away": "Osasuna",
+   "comp": "Copa del Rey, round of 32",
+   "date": "2026-12-16",
+   "score": "2-1",
+   "status": "FT"
+  },
+  "2026-12-17-santandreu-valencia": {
+   "home": "UE Sant Andreu",
+   "away": "Valencia",
+   "comp": "Copa del Rey, round of 32",
+   "date": "2026-12-16",
+   "score": "1-2",
+   "status": "FT"
+  },
+  "2026-12-17-sporting-atleticocp": {
+   "home": "Sporting CP",
+   "away": "Atletico CP",
+   "comp": "Taca de Portugal",
+   "date": "2026-12-16",
+   "score": "7-1",
+   "status": "FT"
   }
  }
 }
