@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-19 00:35 IST",
+ "updated": "2026-12-19 01:30 IST",
  "prematch_updated": "2026-12-19 00:35 IST",
  "date": "2026-12-18",
  "day_title": "Friday 18 Dec: Frosinone v Lazio, Bayern v Bremen, Lecce v Inter, plus French Cup ties",
@@ -150,11 +150,11 @@
    },
    "lineups_checked": "2026-12-18 22:30 IST (team sheets from Maxifoot; second source not yet published)",
    "live": {
-    "status": "live",
+    "status": "FT",
     "minute": "",
     "score": "3-1",
-    "updated": "2026-12-19 00:35 IST",
-    "note": "Nice 2-1 at 19:34 CET (FFF: Diop 41', Oppong 69', Abdi 71'); Flashscore shows 3-1. Full time not yet confirmed by two sources."
+    "updated": "2026-12-19 01:30 IST",
+    "note": "Nice won in 90 minutes: Diop 41', Oppong 69' (Toulouse), Abdi 71', Ngoumou 90+3' (Maxifoot, Footix)."
    },
    "score": null,
    "league": "cups"
@@ -303,11 +303,11 @@
    },
    "lineups_checked": "2026-12-18 22:30 IST (official XIs)",
    "live": {
-    "status": "live",
+    "status": "FT",
     "minute": "",
-    "score": "0-4",
-    "updated": "2026-12-19 00:35 IST",
-    "note": "Second half. Lazio goals: Dele-Bashiru 29', Isaksen 44', Rovella 46' and 55' (ANSA, Fanpage)."
+    "score": "2-6",
+    "updated": "2026-12-19 01:30 IST",
+    "note": "Lazio won 6-2, Rovella scored twice (Sky Sport, Fanpage, VAVEL)."
    },
    "score": null,
    "league": "seriea"
@@ -396,7 +396,13 @@
     "away": null
    },
    "lineups_checked": "2026-12-19 00:35 IST (confirmed XIs not found)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "HT",
+    "score": "2-0",
+    "updated": "2026-12-19 01:30 IST",
+    "note": "Half-time. Telstar goals: Rui Mendes 21', Peersman 23' (NOS; one source)."
+   },
    "score": null,
    "league": "eredivisie"
   },
@@ -545,7 +551,13 @@
     "away": "#1d9053"
    },
    "lineups_checked": "2026-12-19 00:35 IST (official XIs, Sportschau)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "17",
+    "score": "1-0",
+    "updated": "2026-12-19 01:30 IST",
+    "note": "Luis Diaz 13' (ZDF live ticker; one source)."
+   },
    "score": null,
    "league": "bundesliga"
   },
@@ -712,7 +724,13 @@
     "away": "#0068a8"
    },
    "lineups_checked": "2026-12-19 00:35 IST (official XIs)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "",
+    "score": "0-0",
+    "updated": "2026-12-19 01:30 IST",
+    "note": "Early first half (Fanpage, Eurosport)."
+   },
    "score": null,
    "league": "seriea"
   },
@@ -964,7 +982,8 @@
    "pick": "Frosinone to win",
    "odds": 2.8,
    "stake": 100,
-   "status": "pending",
+   "status": "lost",
+   "result": "Lazio won 6-2 (Sky Sport, Fanpage)",
    "note": "Frosinone create far more (21.4 attempts and 8.2 on target a game v Lazio 14.3 and 5.1) and are 6W 1D 1L at home. Lazio are unbeaten with the best defence, so this is a value underdog. Odds BetMGM +180, 16-17 Dec."
   }
  ],
@@ -975,6 +994,24 @@
  "rules": "Straight team wins only, never draws or draw-no-bet. Odds at least 1.5, underdogs up to about 5.0 if they have a real chance. At most 2 picks a day. Team goals over/under allowed for La Liga and Premier League.",
  "how_to_update": "Change only this file, on the main branch of the doux-prediction repository; the site picks it up within a few minutes. Format: DATA-FORMAT.md. This file is public: suggestions only, never Doux's own bets or old_log. Never delete suggestions or results.",
  "results": {
+  "2026-12-18-nice-toulouse": {
+   "home": "Nice",
+   "away": "Toulouse",
+   "comp": "Coupe de France, round of 64",
+   "date": "2026-12-18",
+   "score": "3-1",
+   "status": "FT",
+   "note": "Sources: Maxifoot, Footix"
+  },
+  "2026-12-18-frosinone-lazio": {
+   "home": "Frosinone",
+   "away": "Lazio",
+   "comp": "Serie A, matchday 16",
+   "date": "2026-12-18",
+   "score": "2-6",
+   "status": "FT",
+   "note": "Sources: Sky Sport Italia, Fanpage, VAVEL"
+  },
   "2026-12-17-hoek-az": {
    "home": "HSV Hoek",
    "away": "AZ Alkmaar",
