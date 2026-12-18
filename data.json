@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-18 09:00 IST",
+ "updated": "2026-12-18 21:35 IST",
  "prematch_updated": "2026-12-18 09:00 IST",
  "date": "2026-12-18",
  "day_title": "Friday 18 Dec: Frosinone v Lazio, Bayern v Bremen, Lecce v Inter, plus French Cup ties",
@@ -13,18 +13,18 @@
    "home": "Nice",
    "away": "Toulouse",
    "odds": {
-    "home": 2.25,
-    "draw": 3.9,
-    "away": 3.25,
-    "where": "Best prices via Oddspedia, 17 Dec (figures on the page disagree)"
+    "home": 2.1,
+    "draw": 3.6,
+    "away": 2.8,
+    "where": "bet365 via voetbalwedden.net, 18 Dec (BetMGM 2.15 / 3.40 / 2.90; Unibet 2.20 / 3.60 / 3.00)"
    },
    "form": {
     "home": "Mixed recent form.",
     "away": "Mixed recent form."
    },
    "injuries": {
-    "home": "Out: Mendy, Bombito, Abergel.",
-    "away": "Out: Nicolaisen."
+    "home": "Out: Mendy, Bombito, Abergel. Diouf rested, Boulhendi expected in goal; Wahi may be rested; Diop back in the squad (Nice Premium, 17 Dec). Predicted: Boulhendi; Seidu, Ndayishimiye, Mandza; Clauss, Coulibaly, Sanson, Abdi; Diop, Ngoumou, Hein.",
+    "away": "Out: Nicolaisen. Predicted (Nice Premium): Niflore; Messali, Koumbassa, McKenzie, Tape; Casseres, Jorgensen; Azizi, Donnum, Hidalgo; Russell-Rowe."
    },
    "style": {
     "home": "Not found.",
@@ -36,6 +36,14 @@
     {
      "name": "Oddspedia",
      "url": "https://oddspedia.com/football/nice-toulouse-67349"
+    },
+    {
+     "name": "Nice Premium",
+     "url": "https://www.nicepremium.fr/sports/ogcn-football/cdf-face-a-toulouse-logc-nice-veut-boucler-2026-sur-une-note-positive/"
+    },
+    {
+     "name": "voetbalwedden.net (odds)",
+     "url": "https://www.voetbalwedden.net/wedstrijden/nice-toulouse/opstellingen"
     }
    ],
    "lineups": null,
@@ -43,7 +51,7 @@
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-18 09:00 IST (predicted XIs only; not confirmed yet)",
+   "lineups_checked": "2026-12-18 21:35 IST (news and odds refreshed; official XIs not yet published, predicted only)",
    "live": null,
    "score": null,
    "league": "cups"
