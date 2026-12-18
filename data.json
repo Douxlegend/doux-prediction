@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-18 22:30 IST",
- "prematch_updated": "2026-12-18 22:30 IST",
+ "updated": "2026-12-19 00:35 IST",
+ "prematch_updated": "2026-12-19 00:35 IST",
  "date": "2026-12-18",
  "day_title": "Friday 18 Dec: Frosinone v Lazio, Bayern v Bremen, Lecce v Inter, plus French Cup ties",
  "day_note": "Tonight runs from 10:30 PM to 1:30 AM India time. Serie A has two games, Bayern host Bremen, Telstar v Willem II in the Eredivisie, Antwerp v Leuven in Belgium, and Coupe de France round-of-64 ties. No Premier League, La Liga, Ligue 1 or Portuguese league games tonight. Odds were read on 16-17 Dec; check them again before you bet. Yesterday's final scores are in the results list.",
@@ -149,7 +149,13 @@
     "away": null
    },
    "lineups_checked": "2026-12-18 22:30 IST (team sheets from Maxifoot; second source not yet published)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "",
+    "score": "3-1",
+    "updated": "2026-12-19 00:35 IST",
+    "note": "Nice 2-1 at 19:34 CET (FFF: Diop 41', Oppong 69', Abdi 71'); Flashscore shows 3-1. Full time not yet confirmed by two sources."
+   },
    "score": null,
    "league": "cups"
   },
@@ -296,7 +302,13 @@
     "away": "#87d8f7"
    },
    "lineups_checked": "2026-12-18 22:30 IST (official XIs)",
-   "live": null,
+   "live": {
+    "status": "live",
+    "minute": "",
+    "score": "0-4",
+    "updated": "2026-12-19 00:35 IST",
+    "note": "Second half. Lazio goals: Dele-Bashiru 29', Isaksen 44', Rovella 46' and 55' (ANSA, Fanpage)."
+   },
    "score": null,
    "league": "seriea"
   },
@@ -337,7 +349,7 @@
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-18 09:00 IST (predicted XIs only; not confirmed yet)",
+   "lineups_checked": "2026-12-19 00:35 IST (confirmed XIs and live score not found)",
    "live": null,
    "score": null,
    "league": "belgian"
@@ -349,10 +361,10 @@
    "home": "Telstar",
    "away": "Willem II",
    "odds": {
-    "home": 1.75,
-    "draw": 3.9,
-    "away": 4.33,
-    "where": "bet365 via MightyTips, 16 Dec"
+    "home": 1.8,
+    "draw": 3.8,
+    "away": 4.2,
+    "where": "bet365 via voetbalwedden.net, 18 Dec (BetMGM 1.78 / 3.90 / 4.20)"
    },
    "form": {
     "home": "16th, 11 pts (2W 5D 9L, 21-34). Home record 1W 3D 4L (Footy Amigo).",
@@ -383,7 +395,7 @@
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-18 09:00 IST (predicted XIs only; not confirmed yet)",
+   "lineups_checked": "2026-12-19 00:35 IST (confirmed XIs not found)",
    "live": null,
    "score": null,
    "league": "eredivisie"
@@ -405,8 +417,8 @@
     "away": "7th, 19 pts (5W 4D 4L). Winless in 3, conceded 8. No away clean sheet."
    },
    "injuries": {
-    "home": "Out: Kane, Saibari (ankles); Kimmich suspended; Olise doubt; Musiala, Laimer, Neuer, Urbig fitness issues (DailySports). Predicted: Ulreich; Stanisic, Upamecano, Tah, Davies; Pavlovic, Bischof, Brown; Karl, Gnabry, Diaz.",
-    "away": "Friedl suspended; Regeer, Weiser, Deman injured. Predicted: Hein; Arthur, Pieper, Wojcik, Schmetgens; Lynen, Reis, Chuki; Dinkci, Fullkrug, Grull."
+    "home": "Official XI: Pavlovic ruled out on the day; Olise starts; Gnabry leads the line with no recognised striker. Out: Kane, Saibari, Neuer, Laimer, Musiala; Kimmich suspended.",
+    "away": "Official XI: Wojcik starts for suspended Friedl; Njinmah starts in place of Chuki from the predicted side."
    },
    "style": {
     "home": "Possession, heavy home pressure; defence leaking lately.",
@@ -428,12 +440,111 @@
      "url": "https://footyamigo.com/weekend-football-stats-preview-18-21-december-2026/"
     }
    ],
-   "lineups": null,
+   "lineups": {
+    "status": "confirmed",
+    "source": "Official XIs as reported by Sportschau, 18 Dec (no shirt numbers; formations read from the lineups)",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Urbig"
+       }
+      ],
+      [
+       {
+        "name": "Stanisic"
+       },
+       {
+        "name": "Upamecano"
+       },
+       {
+        "name": "Kim Min-jae"
+       },
+       {
+        "name": "Davies"
+       }
+      ],
+      [
+       {
+        "name": "Bischof"
+       },
+       {
+        "name": "Brown"
+       }
+      ],
+      [
+       {
+        "name": "Olise"
+       },
+       {
+        "name": "Karl"
+       },
+       {
+        "name": "Diaz"
+       }
+      ],
+      [
+       {
+        "name": "Gnabry"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Hein"
+       }
+      ],
+      [
+       {
+        "name": "Arthur"
+       },
+       {
+        "name": "Pieper"
+       },
+       {
+        "name": "Wojcik"
+       },
+       {
+        "name": "Schmetgens"
+       }
+      ],
+      [
+       {
+        "name": "Reis"
+       },
+       {
+        "name": "Lynen"
+       }
+      ],
+      [
+       {
+        "name": "Njinmah"
+       },
+       {
+        "name": "Dinkci"
+       },
+       {
+        "name": "Grull"
+       }
+      ],
+      [
+       {
+        "name": "Fullkrug"
+       }
+      ]
+     ]
+    }
+   },
    "colors": {
     "home": "#dc052d",
     "away": "#1d9053"
    },
-   "lineups_checked": "2026-12-18 09:00 IST (predicted XIs only; not confirmed yet)",
+   "lineups_checked": "2026-12-19 00:35 IST (official XIs, Sportschau)",
    "live": null,
    "score": null,
    "league": "bundesliga"
@@ -455,8 +566,8 @@
     "away": "2nd, 34 pts (10W 4D 1L, 43-24). Last five W W D L D."
    },
    "injuries": {
-    "home": "Out: Ilic, Berisha, Pierotti. Predicted 4-3-3: Falcone; Veiga, Siebert, Gabriel, Gallo; Coulibaly, Ngom, Maleh; N'Dri, Geubbels, Monteiro.",
-    "away": "Out (Football Faithful): Bastoni, Carlos Augusto, Calhanoglu, Zielinski injured; Akanji suspended. Barella reported suspended but sources disagree. Lautaro and Pio Esposito up front."
+    "home": "Official XI: Tiago Gabriel on the bench; 3-5-2 with Geubbels and Fatah up front.",
+    "away": "Official XI: Barella and Akanji both start; Provedel in goal; Lautaro and Pio Esposito up front."
    },
    "style": {
     "home": "14.6 attempts a game, 5.1 on target (last 10).",
@@ -478,12 +589,129 @@
      "url": "https://footyamigo.com/weekend-football-stats-preview-18-21-december-2026/"
     }
    ],
-   "lineups": null,
+   "lineups": {
+    "status": "confirmed",
+    "source": "Official XIs: FC Inter 1908, CalcioLecce, 18 Dec",
+    "home": {
+     "formation": "3-5-2",
+     "rows": [
+      [
+       {
+        "name": "Falcone",
+        "n": 30
+       }
+      ],
+      [
+       {
+        "name": "Dembele",
+        "n": 2
+       },
+       {
+        "name": "Siebert",
+        "n": 5
+       },
+       {
+        "name": "Gaspar",
+        "n": 4
+       }
+      ],
+      [
+       {
+        "name": "Danilo Veiga",
+        "n": 17
+       },
+       {
+        "name": "Coulibaly",
+        "n": 29
+       },
+       {
+        "name": "Ngom",
+        "n": 79
+       },
+       {
+        "name": "Maleh",
+        "n": 14
+       },
+       {
+        "name": "Gallo",
+        "n": 25
+       }
+      ],
+      [
+       {
+        "name": "Geubbels",
+        "n": 69
+       },
+       {
+        "name": "Fatah",
+        "n": 7
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "3-5-2",
+     "rows": [
+      [
+       {
+        "name": "Provedel",
+        "n": 49
+       }
+      ],
+      [
+       {
+        "name": "Pavard",
+        "n": 28
+       },
+       {
+        "name": "Akanji",
+        "n": 25
+       },
+       {
+        "name": "Bisseck",
+        "n": 31
+       }
+      ],
+      [
+       {
+        "name": "Spence",
+        "n": 99
+       },
+       {
+        "name": "Barella",
+        "n": 23
+       },
+       {
+        "name": "Stankovic",
+        "n": 5
+       },
+       {
+        "name": "Mkhitaryan",
+        "n": 22
+       },
+       {
+        "name": "Dimarco",
+        "n": 32
+       }
+      ],
+      [
+       {
+        "name": "Esposito",
+        "n": 94
+       },
+       {
+        "name": "Lautaro",
+        "n": 10
+       }
+      ]
+     ]
+    }
+   },
    "colors": {
     "home": "#ffd700",
     "away": "#0068a8"
    },
-   "lineups_checked": "2026-12-18 09:00 IST (predicted XIs only; not confirmed yet)",
+   "lineups_checked": "2026-12-19 00:35 IST (official XIs)",
    "live": null,
    "score": null,
    "league": "seriea"
