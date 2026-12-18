@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-19 02:24 IST",
+ "updated": "2026-12-19 03:30 IST",
  "prematch_updated": "2026-12-19 00:35 IST",
  "date": "2026-12-18",
  "day_title": "Friday 18 Dec: Frosinone v Lazio, Bayern v Bremen, Lecce v Inter, plus French Cup ties",
@@ -351,11 +351,11 @@
    },
    "lineups_checked": "2026-12-19 00:35 IST (confirmed XIs and live score not found)",
    "live": {
-    "status": "live",
+    "status": "FT",
     "minute": "",
     "score": "1-0",
-    "updated": "2026-12-19 02:24 IST",
-    "note": "Narh 40' for Antwerp; 1-0 early in the second half (Voetbalkrant, Sporza). Later updates could not be read."
+    "updated": "2026-12-19 03:30 IST",
+    "note": "Antwerp won 1-0: Narh 40' (Voetbalfocus, OH Leuven club site)."
    },
    "score": null,
    "league": "belgian"
@@ -558,11 +558,11 @@
    },
    "lineups_checked": "2026-12-19 00:35 IST (official XIs, Sportschau)",
    "live": {
-    "status": "live",
+    "status": "FT",
     "minute": "",
-    "score": "1-0",
-    "updated": "2026-12-19 02:24 IST",
-    "note": "Luis Diaz 13'. Latest score found was from the first half (ZDF, Deichstube); later updates could not be read."
+    "score": "2-0",
+    "updated": "2026-12-19 03:30 IST",
+    "note": "Bayern won 2-0: Luis Diaz 14', Upamecano 66' (VAVEL, fussballnationalmannschaft.net)."
    },
    "score": null,
    "league": "bundesliga"
@@ -731,11 +731,11 @@
    },
    "lineups_checked": "2026-12-19 00:35 IST (official XIs)",
    "live": {
-    "status": "live",
-    "minute": "HT",
-    "score": "0-3",
-    "updated": "2026-12-19 02:24 IST",
-    "note": "Half-time. Inter goals: Pio Esposito 15', Barella 17' and 43' (ANSA, Diretta.it)."
+    "status": "FT",
+    "minute": "",
+    "score": "1-5",
+    "updated": "2026-12-19 03:30 IST",
+    "note": "Inter won 5-1: Pio Esposito 15', Barella 17' and 43', Thuram 64', Bonny 83'; Geubbels 55' for Lecce (Sky Sport, 365Scores, Calciomagazine)."
    },
    "score": null,
    "league": "seriea"
@@ -779,11 +779,11 @@
    },
    "lineups_checked": "2026-12-18 09:00 IST (predicted XIs only; not confirmed yet)",
    "live": {
-    "status": "live",
+    "status": "FT",
     "minute": "",
-    "score": "0-4",
-    "updated": "2026-12-19 02:24 IST",
-    "note": "Strasbourg goals: Nanasi 24' and 36' (pen), Godo 25', Ortega 29'; 0-4 early in the second half (FFF, Alsasports)."
+    "score": "0-8",
+    "updated": "2026-12-19 03:30 IST",
+    "note": "Strasbourg won 8-0: Ortega 4, Nanasi 2, Godo, Becker (FFF live page; Alsasports had 0-7 at 67'). Final from one source."
    },
    "score": null,
    "league": "cups"
@@ -827,11 +827,11 @@
    },
    "lineups_checked": "2026-12-18 09:00 IST (predicted XIs only; not confirmed yet)",
    "live": {
-    "status": "live",
+    "status": "FT",
     "minute": "",
-    "score": "2-0",
-    "updated": "2026-12-19 02:24 IST",
-    "note": "Versailles goals: Odzoumo, Guillaume (FFF live page, about 2:00 AM IST; one source)."
+    "score": "3-0",
+    "updated": "2026-12-19 03:30 IST",
+    "note": "Versailles won 3-0: Odzoumo 11', Guillaume 41', Dupe own goal 64'; Nantes out (FFF, ICI, Ouest-France)."
    },
    "score": null,
    "league": "cups"
@@ -875,11 +875,11 @@
    },
    "lineups_checked": "2026-12-18 09:00 IST (predicted XIs only; not confirmed yet)",
    "live": {
-    "status": "live",
+    "status": "FT",
     "minute": "",
-    "score": "0-0",
-    "updated": "2026-12-19 02:24 IST",
-    "note": "0-0 at about 2:00 AM IST (FFF live page; one source)."
+    "score": "3-0",
+    "updated": "2026-12-19 03:30 IST",
+    "note": "Bayonne won 3-0: Fortunato 50', Y. Kone 78', Nfati 88'; Angers out (FFF, Ouest-France)."
    },
    "score": null,
    "league": "cups"
@@ -923,11 +923,11 @@
    },
    "lineups_checked": "2026-12-18 09:00 IST (predicted XIs only; not confirmed yet)",
    "live": {
-    "status": "live",
+    "status": "FT",
     "minute": "",
-    "score": "0-3",
-    "updated": "2026-12-19 02:24 IST",
-    "note": "Lorient goals: Jensen, M. Kone 2 (FFF live page, about 2:00 AM IST; one source)."
+    "score": "1-5",
+    "updated": "2026-12-19 03:30 IST",
+    "note": "Lorient won 5-1: Jensen 22', M. Kone 30' and 42', Bernardeau 62', Tosin 68'; Lavignette 70' for Stade Bordelais (FFF, Ouest-France)."
    },
    "score": null,
    "league": "cups"
@@ -973,9 +973,9 @@
    "live": {
     "status": "live",
     "minute": "",
-    "score": "0-0",
-    "updated": "2026-12-19 02:24 IST",
-    "note": "0-0 at about 2:00 AM IST (FFF live page; one source)."
+    "score": "0-1",
+    "updated": "2026-12-19 03:30 IST",
+    "note": "Ben Old 45' for Saint-Etienne; they also missed a penalty. Latest pages still showed the game in progress, so the final is not confirmed yet (FFF, ESPN, Ouest-France)."
    },
    "score": null,
    "league": "cups"
@@ -1437,6 +1437,69 @@
    "score": "2-0",
    "status": "FT",
    "note": "Sources: NOS, Voetbalprimeur, Sky Sports"
+  },
+  "2026-12-19-antwerp-leuven": {
+   "home": "Royal Antwerp",
+   "away": "OH Leuven",
+   "comp": "Belgian Pro League, matchday 15",
+   "date": "2026-12-18",
+   "score": "1-0",
+   "status": "FT",
+   "note": "Sources: Voetbalfocus, OH Leuven club site"
+  },
+  "2026-12-19-bayern-bremen": {
+   "home": "Bayern Munich",
+   "away": "Werder Bremen",
+   "comp": "Bundesliga",
+   "date": "2026-12-18",
+   "score": "2-0",
+   "status": "FT",
+   "note": "Sources: VAVEL, fussballnationalmannschaft.net"
+  },
+  "2026-12-19-lecce-inter": {
+   "home": "Lecce",
+   "away": "Inter",
+   "comp": "Serie A, matchday 16",
+   "date": "2026-12-18",
+   "score": "1-5",
+   "status": "FT",
+   "note": "Sources: Sky Sport Italia, 365Scores, Calciomagazine"
+  },
+  "2026-12-19-oberlauterbach-strasbourg": {
+   "home": "Oberlauterbach",
+   "away": "Strasbourg",
+   "comp": "Coupe de France, round of 64",
+   "date": "2026-12-18",
+   "score": "0-8",
+   "status": "FT",
+   "note": "Sources: FFF live page (one source for the final)"
+  },
+  "2026-12-19-versailles-nantes": {
+   "home": "Versailles",
+   "away": "Nantes",
+   "comp": "Coupe de France, round of 64",
+   "date": "2026-12-18",
+   "score": "3-0",
+   "status": "FT",
+   "note": "Sources: FFF, ICI, Ouest-France"
+  },
+  "2026-12-19-bayonne-angers": {
+   "home": "Bayonne",
+   "away": "Angers",
+   "comp": "Coupe de France, round of 64",
+   "date": "2026-12-18",
+   "score": "3-0",
+   "status": "FT",
+   "note": "Sources: FFF, Ouest-France"
+  },
+  "2026-12-19-stadebordelais-lorient": {
+   "home": "Stade Bordelais",
+   "away": "Lorient",
+   "comp": "Coupe de France, round of 64",
+   "date": "2026-12-18",
+   "score": "1-5",
+   "status": "FT",
+   "note": "Sources: FFF, Ouest-France"
   }
  }
 }
