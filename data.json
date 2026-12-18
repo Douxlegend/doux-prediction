@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-18 21:35 IST",
- "prematch_updated": "2026-12-18 09:00 IST",
+ "updated": "2026-12-18 22:30 IST",
+ "prematch_updated": "2026-12-18 22:30 IST",
  "date": "2026-12-18",
  "day_title": "Friday 18 Dec: Frosinone v Lazio, Bayern v Bremen, Lecce v Inter, plus French Cup ties",
  "day_note": "Tonight runs from 10:30 PM to 1:30 AM India time. Serie A has two games, Bayern host Bremen, Telstar v Willem II in the Eredivisie, Antwerp v Leuven in Belgium, and Coupe de France round-of-64 ties. No Premier League, La Liga, Ligue 1 or Portuguese league games tonight. Odds were read on 16-17 Dec; check them again before you bet. Yesterday's final scores are in the results list.",
@@ -23,8 +23,8 @@
     "away": "Mixed recent form."
    },
    "injuries": {
-    "home": "Out: Mendy, Bombito, Abergel. Diouf rested, Boulhendi expected in goal; Wahi may be rested; Diop back in the squad (Nice Premium, 17 Dec). Predicted: Boulhendi; Seidu, Ndayishimiye, Mandza; Clauss, Coulibaly, Sanson, Abdi; Diop, Ngoumou, Hein.",
-    "away": "Out: Nicolaisen. Predicted (Nice Premium): Niflore; Messali, Koumbassa, McKenzie, Tape; Casseres, Jorgensen; Azizi, Donnum, Hidalgo; Russell-Rowe."
+    "home": "Out: Mendy, Bombito, Abergel. Diouf rested; Boulhendi in goal. Wahi and Amoura start up front with Diop.",
+    "away": "Out: Nicolaisen. Tengstedt leads the line; Vossah starts beside Casseres."
    },
    "style": {
     "home": "Not found.",
@@ -46,12 +46,109 @@
      "url": "https://www.voetbalwedden.net/wedstrijden/nice-toulouse/opstellingen"
     }
    ],
-   "lineups": null,
+   "lineups": {
+    "status": "reported",
+    "source": "Team sheets as reported by Maxifoot, 18 Dec (no shirt numbers; formations read from the lineups)",
+    "home": {
+     "formation": "3-4-3",
+     "rows": [
+      [
+       {
+        "name": "Boulhendi"
+       }
+      ],
+      [
+       {
+        "name": "Seidu"
+       },
+       {
+        "name": "Abdelmonem"
+       },
+       {
+        "name": "Mandza"
+       }
+      ],
+      [
+       {
+        "name": "Clauss"
+       },
+       {
+        "name": "Sanson"
+       },
+       {
+        "name": "Boudaoui"
+       },
+       {
+        "name": "Abdi"
+       }
+      ],
+      [
+       {
+        "name": "Diop"
+       },
+       {
+        "name": "Wahi"
+       },
+       {
+        "name": "Amoura"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Niflore"
+       }
+      ],
+      [
+       {
+        "name": "Diallo"
+       },
+       {
+        "name": "Koumbassa"
+       },
+       {
+        "name": "McKenzie"
+       },
+       {
+        "name": "Tape"
+       }
+      ],
+      [
+       {
+        "name": "Casseres"
+       },
+       {
+        "name": "Vossah"
+       }
+      ],
+      [
+       {
+        "name": "Jorgensen"
+       },
+       {
+        "name": "Donnum"
+       },
+       {
+        "name": "Hidalgo"
+       }
+      ],
+      [
+       {
+        "name": "Tengstedt"
+       }
+      ]
+     ]
+    }
+   },
    "colors": {
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-18 21:35 IST (news and odds refreshed; official XIs not yet published, predicted only)",
+   "lineups_checked": "2026-12-18 22:30 IST (team sheets from Maxifoot; second source not yet published)",
    "live": null,
    "score": null,
    "league": "cups"
@@ -73,8 +170,8 @@
     "away": "1st, 39 pts, unbeaten (12W 3D, 34-13). Beat Roma 2-1; 19 of 21 away points."
    },
    "injuries": {
-    "home": "No absences listed in the previews read. Predicted: Palmisani; Oyono, Calvani, Cittadini, Bracaglia; Masini, Calo; Ghedjemis, Schmid, Zerbin; Bobcek.",
-    "away": "No absences listed. Predicted: Mandas; Floriani Mussolini, Leite, Provstgaard, Tavares; Frattesi, Belahyane, Taylor; Isaksen, Noslin, Zaccagni."
+    "home": "No absences listed. Official XI: Kvernadze starts on the left in place of Zerbin from the predicted side.",
+    "away": "Official XI: Frattesi and Taylor not in the starting XI; Dele-Bashiru and Rovella start in midfield."
    },
    "style": {
     "home": "4-2-3-1, attacking: 21.4 attempts and 8.2 on target a game (last 10); concede 17.3 attempts. Most first-half home goals in Serie A.",
@@ -96,12 +193,109 @@
      "url": "https://footyamigo.com/weekend-football-stats-preview-18-21-december-2026/"
     }
    ],
-   "lineups": null,
+   "lineups": {
+    "status": "confirmed",
+    "source": "Official XIs: SS Lazio site, Lazialita, Fantamaster (no shirt numbers published)",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Palmisani"
+       }
+      ],
+      [
+       {
+        "name": "Oyono"
+       },
+       {
+        "name": "Cittadini"
+       },
+       {
+        "name": "Calvani"
+       },
+       {
+        "name": "Bracaglia"
+       }
+      ],
+      [
+       {
+        "name": "Calo"
+       },
+       {
+        "name": "Masini"
+       }
+      ],
+      [
+       {
+        "name": "Ghedjemis"
+       },
+       {
+        "name": "Schmid"
+       },
+       {
+        "name": "Kvernadze"
+       }
+      ],
+      [
+       {
+        "name": "Bobcek"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-3-3",
+     "rows": [
+      [
+       {
+        "name": "Mandas"
+       }
+      ],
+      [
+       {
+        "name": "Floriani Mussolini"
+       },
+       {
+        "name": "Diogo Leite"
+       },
+       {
+        "name": "Provstgaard"
+       },
+       {
+        "name": "Tavares"
+       }
+      ],
+      [
+       {
+        "name": "Dele-Bashiru"
+       },
+       {
+        "name": "Belahyane"
+       },
+       {
+        "name": "Rovella"
+       }
+      ],
+      [
+       {
+        "name": "Isaksen"
+       },
+       {
+        "name": "Noslin"
+       },
+       {
+        "name": "Zaccagni"
+       }
+      ]
+     ]
+    }
+   },
    "colors": {
     "home": "#ffd200",
     "away": "#87d8f7"
    },
-   "lineups_checked": "2026-12-18 09:00 IST (predicted XIs only; not confirmed yet)",
+   "lineups_checked": "2026-12-18 22:30 IST (official XIs)",
    "live": null,
    "score": null,
    "league": "seriea"
