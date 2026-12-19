@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-20 02:30 IST",
+ "updated": "2026-12-20 03:35 IST",
  "prematch_updated": "2026-12-20 00:35 IST",
  "date": "2026-12-19",
  "day_title": "Saturday 19 Dec: Liverpool v Spurs, Leipzig v Dortmund, Roma v Juventus, Barcelona v Real Sociedad",
@@ -2090,13 +2090,13 @@
     "away": null
    },
    "live": {
-    "status": "LIVE",
-    "minute": 49,
-    "score": "0-2",
-    "updated": "2026-12-20 02:30 IST",
-    "note": "Kolo Muani 18', Woltemade pen 42' (both Juventus). Seen at 49'. Sources: livesport.ru, liveresult.ru."
+    "status": "FT",
+    "minute": 90,
+    "score": "0-3",
+    "updated": "2026-12-20 03:35 IST",
+    "note": "Kolo Muani 18', Woltemade pen 42', Conceicao 79' (all Juventus). Sources: VAVEL, Flashscore."
    },
-   "score": null,
+   "score": "0-3",
    "league": "seriea",
    "lineups": {
     "status": "confirmed",
@@ -2237,13 +2237,13 @@
     "away": null
    },
    "live": {
-    "status": "LIVE",
-    "minute": 60,
-    "score": "1-1",
-    "updated": "2026-12-20 02:30 IST",
-    "note": "Amaro put Genk ahead; Charleroi equalised on the counter. Minute approximate, one source only. Source: Sporza live headlines."
+    "status": "FT",
+    "minute": 90,
+    "score": "2-3",
+    "updated": "2026-12-20 03:35 IST",
+    "note": "Amaro 34', Heynen 47', Bibout 56' (Genk); Romsaas 41', Bojang 90' (Charleroi). Sources: Walfoot, Voetbalkrant."
    },
-   "score": null,
+   "score": "2-3",
    "league": "belgian"
   },
   {
@@ -2283,13 +2283,13 @@
     "away": null
    },
    "live": {
-    "status": "LIVE",
-    "minute": 45,
-    "score": "1-1",
-    "updated": "2026-12-20 02:30 IST",
-    "note": "Konadu (Lommel); La Louviere equalised just before half-time. Seen at half-time, one source only. Source: Sporza live headlines."
+    "status": "FT",
+    "minute": 90,
+    "score": "3-3",
+    "updated": "2026-12-20 03:35 IST",
+    "note": "Konadu, Schoofs, Seuntjens 90+ (Lommel); Gruber 45+, Filet 2 (La Louviere). Minutes not given. Sources: Voetbalkrant, Voetbalprimeur."
    },
-   "score": null,
+   "score": "3-3",
    "league": "belgian"
   },
   {
@@ -2336,8 +2336,8 @@
     "status": "LIVE",
     "minute": 45,
     "score": "2-0",
-    "updated": "2026-12-20 02:30 IST",
-    "note": "Raphinha 1', 5'. Gerard Martin (Barcelona) sent off 38' after VAR. Seen at half-time. Sources: livesport.ru, liveresult.ru, VAVEL."
+    "updated": "2026-12-20 03:35 IST",
+    "note": "Raphinha 1', 5'. Gerard Martin (Barcelona) sent off 38' after VAR. One live source (VAVEL) now shows 3-0, not yet confirmed by a second source. Sources: livesport.ru, liveresult.ru, VAVEL."
    },
    "score": null,
    "league": "laliga",
@@ -2518,13 +2518,13 @@
     "away": null
    },
    "live": {
-    "status": "LIVE",
-    "minute": 45,
-    "score": "0-2",
-    "updated": "2026-12-20 02:30 IST",
-    "note": "Akliouche 15', 36' (PSG). Seen at half-time. Sources: Foot Mercato, Livefoot."
+    "status": "FT",
+    "minute": 90,
+    "score": "0-6",
+    "updated": "2026-12-20 03:35 IST",
+    "note": "Akliouche 15', 36', Ndjantou 54', Ferran Torres 82', Idder 86', Mayulu 89' (all PSG). Sources: ESPN, Foot Mercato."
    },
-   "score": null,
+   "score": "0-6",
    "league": "cups",
    "refreshed": "2026-12-20 01:25 IST (XIs named, formation not given)"
   },
@@ -2564,7 +2564,13 @@
     "home": null,
     "away": null
    },
-   "live": null,
+   "live": {
+    "status": "LIVE",
+    "minute": 45,
+    "score": "1-1",
+    "updated": "2026-12-20 03:35 IST",
+    "note": "Livolant pen 4' (Casa Pia); Barbero pen 14' (Arouca). Seen at half-time. Sources: A Bola, SAPO."
+   },
    "score": null,
    "league": "primeira"
   }
@@ -3301,6 +3307,42 @@
    "score": "0-1",
    "status": "FT",
    "note": "Sources: SAPO, Dia de Jogo"
+  },
+  "2026-12-19-roma-juventus": {
+   "home": "Roma",
+   "away": "Juventus",
+   "comp": "Serie A",
+   "date": "2026-12-19",
+   "score": "0-3",
+   "status": "FT",
+   "note": "Sources: VAVEL, Flashscore"
+  },
+  "2026-12-19-charleroi-genk": {
+   "home": "Charleroi",
+   "away": "Genk",
+   "comp": "Belgian Pro League",
+   "date": "2026-12-19",
+   "score": "2-3",
+   "status": "FT",
+   "note": "Sources: Walfoot, Voetbalkrant"
+  },
+  "2026-12-19-lommel-lalouviere": {
+   "home": "Lommel",
+   "away": "La Louviere",
+   "comp": "Belgian Pro League",
+   "date": "2026-12-19",
+   "score": "3-3",
+   "status": "FT",
+   "note": "Sources: Voetbalkrant, Voetbalprimeur"
+  },
+  "2026-12-19-milizac-psg": {
+   "home": "Saint-Pierre-de-Milizac",
+   "away": "PSG",
+   "comp": "Coupe de France",
+   "date": "2026-12-19",
+   "score": "0-6",
+   "status": "FT",
+   "note": "Sources: ESPN, Foot Mercato"
   }
  }
 }
