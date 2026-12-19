@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-19 20:35 IST",
- "prematch_updated": "2026-12-19 20:35 IST",
+ "updated": "2026-12-19 21:30 IST",
+ "prematch_updated": "2026-12-19 21:30 IST",
  "date": "2026-12-19",
  "day_title": "Saturday 19 Dec: Liverpool v Spurs, Leipzig v Dortmund, Roma v Juventus, Barcelona v Real Sociedad",
  "day_note": "Games run from 6:00 PM tonight to 2:00 AM India time: five Premier League games, four in La Liga, three in Serie A, five in the Bundesliga, plus Eredivisie, Belgian and Portuguese games and PSG in the French Cup. No Ligue 1 until January. Chelsea v Villa is on Monday. Odds were read on 18 Dec; check them again before you bet. Yesterday's final scores are in the results list.",
@@ -198,13 +198,13 @@
     "away": null
    },
    "live": {
-    "status": "LIVE",
-    "minute": null,
-    "score": "2-0",
-    "updated": "2026-12-19 19:24 IST",
-    "note": "Ure and Vargas scored (Flashscore headline); minute not confirmed. ESPN had 0-0 at 8'."
+    "status": "FT",
+    "minute": 90,
+    "score": "4-0",
+    "updated": "2026-12-19 21:30 IST",
+    "note": "Ure 14', Vargas 34', Kochorashvili 83', Scuri 90'. Sources: Fox Sports, La Nacion."
    },
-   "score": null,
+   "score": "4-0",
    "league": "laliga",
    "lineups": {
     "status": "confirmed",
@@ -350,10 +350,10 @@
    },
    "live": {
     "status": "LIVE",
-    "minute": 44,
-    "score": "0-1",
-    "updated": "2026-12-19 20:35 IST",
-    "note": "Valeri 40'. Sources: Sky Sport, Calciomercato."
+    "minute": 84,
+    "score": "1-1",
+    "updated": "2026-12-19 21:30 IST",
+    "note": "Valeri 40' (Parma); Esposito pen 68' (Sassuolo). Last seen at 84' (Calciomercato, Gianluca Di Marzio); final whistle not yet confirmed."
    },
    "score": null,
    "league": "seriea",
@@ -493,10 +493,10 @@
    },
    "live": {
     "status": "LIVE",
-    "minute": 22,
+    "minute": 51,
     "score": "1-0",
-    "updated": "2026-12-19 20:35 IST",
-    "note": "Moreira 11'. One source (t-online), around 22'; not yet confirmed by a second."
+    "updated": "2026-12-19 21:30 IST",
+    "note": "Moreira 11'. Seen at 51' around 9:11 PM IST. Sources: Sportschau, t-online."
    },
    "score": null,
    "league": "bundesliga"
@@ -539,10 +539,10 @@
    },
    "live": {
     "status": "LIVE",
-    "minute": null,
+    "minute": 52,
     "score": "0-1",
-    "updated": "2026-12-19 20:35 IST",
-    "note": "One source (t-online), around 22'; not yet confirmed by a second."
+    "updated": "2026-12-19 21:30 IST",
+    "note": "Tigges (Paderborn). Seen at 52' around 9:11 PM IST. Sources: Sportschau, NW.de."
    },
    "score": null,
    "league": "bundesliga",
@@ -686,10 +686,10 @@
    },
    "live": {
     "status": "LIVE",
-    "minute": 22,
+    "minute": 52,
     "score": "2-1",
-    "updated": "2026-12-19 20:35 IST",
-    "note": "One source (t-online), around 22'; not yet confirmed by a second."
+    "updated": "2026-12-19 21:30 IST",
+    "note": "Tietz 4', Posch 11'; El Mala 21'. Seen at 52' around 9:11 PM IST. Sources: Sportschau, kicker."
    },
    "score": null,
    "league": "bundesliga",
@@ -831,10 +831,10 @@
    },
    "live": {
     "status": "LIVE",
-    "minute": 22,
-    "score": "0-0",
-    "updated": "2026-12-19 20:35 IST",
-    "note": "One source (t-online), around 22'; not yet confirmed by a second."
+    "minute": 52,
+    "score": "1-1",
+    "updated": "2026-12-19 21:30 IST",
+    "note": "Gronbaek 49' (HSV); Onyeka 52' (Elversberg). Seen at 52' around 9:11 PM IST. Sources: Sportschau, Eurosport."
    },
    "score": null,
    "league": "bundesliga"
@@ -879,7 +879,13 @@
     "home": null,
     "away": null
    },
-   "live": null,
+   "live": {
+    "status": "LIVE",
+    "minute": null,
+    "score": "0-0",
+    "updated": "2026-12-19 21:30 IST",
+    "note": "0-0 when last seen in the opening minutes (ESPN, VAVEL); current score not confirmed."
+   },
    "score": null,
    "league": "epl",
    "lineups": {
@@ -1020,7 +1026,13 @@
     "home": null,
     "away": null
    },
-   "live": null,
+   "live": {
+    "status": "LIVE",
+    "minute": null,
+    "score": "0-0",
+    "updated": "2026-12-19 21:30 IST",
+    "note": "0-0 when last seen around 9' (ESPN, VAVEL); current score not confirmed."
+   },
    "score": null,
    "league": "epl",
    "lineups": {
@@ -1165,7 +1177,13 @@
     "home": null,
     "away": null
    },
-   "live": null,
+   "live": {
+    "status": "LIVE",
+    "minute": 45,
+    "score": "1-0",
+    "updated": "2026-12-19 21:30 IST",
+    "note": "Haaland 42' (header). Half-time. Sources: ESPN, VAVEL."
+   },
    "score": null,
    "league": "epl",
    "lineups": {
@@ -1304,7 +1322,13 @@
     "home": null,
     "away": null
    },
-   "live": null,
+   "live": {
+    "status": "LIVE",
+    "minute": null,
+    "score": "0-1",
+    "updated": "2026-12-19 21:30 IST",
+    "note": "Michez scored for Mechelen. One source (Sporza); not yet confirmed by a second."
+   },
    "score": null,
    "league": "belgian"
   },
@@ -1344,7 +1368,13 @@
     "home": null,
     "away": null
    },
-   "live": null,
+   "live": {
+    "status": "LIVE",
+    "minute": null,
+    "score": "0-0",
+    "updated": "2026-12-19 21:30 IST",
+    "note": "0-0 early on (DirecTV Sports); current score not confirmed."
+   },
    "score": null,
    "league": "laliga"
   },
@@ -1384,7 +1414,13 @@
     "home": null,
     "away": null
    },
-   "live": null,
+   "live": {
+    "status": "LIVE",
+    "minute": null,
+    "score": "1-0",
+    "updated": "2026-12-19 21:30 IST",
+    "note": "Excelsior ahead 1-0. One source (Ajax Showtime); not yet confirmed by a second."
+   },
    "score": null,
    "league": "eredivisie"
   },
@@ -1426,7 +1462,108 @@
    },
    "live": null,
    "score": null,
-   "league": "seriea"
+   "league": "seriea",
+   "lineups": {
+    "status": "confirmed",
+    "source": "Official XIs: Pianeta Milan, CalcioComo, 19 Dec 9:16 PM IST. Shirt numbers not published there.",
+    "home": {
+     "formation": "3-4-2-1",
+     "rows": [
+      [
+       {
+        "name": "Maignan"
+       }
+      ],
+      [
+       {
+        "name": "Pavlovic"
+       },
+       {
+        "name": "De Winter"
+       },
+       {
+        "name": "Gila"
+       }
+      ],
+      [
+       {
+        "name": "Bartesaghi"
+       },
+       {
+        "name": "Musah"
+       },
+       {
+        "name": "Modric"
+       },
+       {
+        "name": "Moreira"
+       }
+      ],
+      [
+       {
+        "name": "Cisse"
+       },
+       {
+        "name": "Pulisic"
+       }
+      ],
+      [
+       {
+        "name": "Ramos"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Butez"
+       }
+      ],
+      [
+       {
+        "name": "Valle"
+       },
+       {
+        "name": "Kempf"
+       },
+       {
+        "name": "Ramon"
+       },
+       {
+        "name": "Chalobah"
+       }
+      ],
+      [
+       {
+        "name": "Da Cunha"
+       },
+       {
+        "name": "Perrone"
+       }
+      ],
+      [
+       {
+        "name": "Diao"
+       },
+       {
+        "name": "Caqueret"
+       },
+       {
+        "name": "Nico Paz"
+       }
+      ],
+      [
+       {
+        "name": "Douvikas"
+       }
+      ]
+     ]
+    }
+   },
+   "refreshed": "2026-12-19 21:30 IST"
   },
   {
    "id": "2026-12-19-cercle-zulte",
@@ -2622,6 +2759,15 @@
    "score": "1-4",
    "status": "FT",
    "note": "Sources: Brentford FC, Flashscore"
+  },
+  "2026-12-19-sevilla-racing": {
+   "home": "Sevilla",
+   "away": "Racing Santander",
+   "comp": "La Liga",
+   "date": "2026-12-19",
+   "score": "4-0",
+   "status": "FT",
+   "note": "Sources: Fox Sports, La Nacion"
   }
  }
 }
