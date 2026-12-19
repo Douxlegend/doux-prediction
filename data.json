@@ -1,760 +1,900 @@
 {
  "schema": 1,
- "updated": "2026-12-19 03:30 IST",
- "prematch_updated": "2026-12-19 00:35 IST",
- "date": "2026-12-18",
- "day_title": "Friday 18 Dec: Frosinone v Lazio, Bayern v Bremen, Lecce v Inter, plus French Cup ties",
- "day_note": "Tonight runs from 10:30 PM to 1:30 AM India time. Serie A has two games, Bayern host Bremen, Telstar v Willem II in the Eredivisie, Antwerp v Leuven in Belgium, and Coupe de France round-of-64 ties. No Premier League, La Liga, Ligue 1 or Portuguese league games tonight. Odds were read on 16-17 Dec; check them again before you bet. Yesterday's final scores are in the results list.",
+ "updated": "2026-12-19 09:20 IST",
+ "prematch_updated": "2026-12-19 09:20 IST",
+ "date": "2026-12-19",
+ "day_title": "Saturday 19 Dec: Liverpool v Spurs, Leipzig v Dortmund, Roma v Juventus, Barcelona v Real Sociedad",
+ "day_note": "Games run from 6:00 PM tonight to 2:00 AM India time: five Premier League games, four in La Liga, three in Serie A, five in the Bundesliga, plus Eredivisie, Belgian and Portuguese games and PSG in the French Cup. No Ligue 1 until January. Chelsea v Villa is on Monday. Odds were read on 18 Dec; check them again before you bet. Yesterday's final scores are in the results list.",
  "matches": [
   {
-   "id": "2026-12-18-nice-toulouse",
-   "comp": "Coupe de France, round of 64",
-   "kickoff_ist": "2026-12-18T22:30",
-   "home": "Nice",
-   "away": "Toulouse",
+   "id": "2026-12-19-brentford-newcastle",
+   "comp": "Premier League, matchday 16",
+   "kickoff_ist": "2026-12-19T18:00",
+   "home": "Brentford",
+   "away": "Newcastle",
    "odds": {
-    "home": 2.1,
-    "draw": 3.6,
-    "away": 2.8,
-    "where": "bet365 via voetbalwedden.net, 18 Dec (BetMGM 2.15 / 3.40 / 2.90; Unibet 2.20 / 3.60 / 3.00)"
+    "home": 1.95,
+    "draw": 3.75,
+    "away": 3.75,
+    "where": "Bet365 via KickOff, 18 Dec"
    },
    "form": {
-    "home": "Mixed recent form.",
-    "away": "Mixed recent form."
+    "home": "4th-5th, 25 pts (6W 7D 2L, 28-13). Unbeaten in 5: won 2-0 at Fulham, drew Man City and Arsenal 1-1.",
+    "away": "9th, 22 pts (6W 4D 5L). Won 3-0 at Ipswich, lost 1-0 at home to Sunderland."
    },
    "injuries": {
-    "home": "Out: Mendy, Bombito, Abergel. Diouf rested; Boulhendi in goal. Wahi and Amoura start up front with Diop.",
-    "away": "Out: Nicolaisen. Tengstedt leads the line; Vossah starts beside Casseres."
+    "home": "Out: Henry, Hickey, Wilson, Collins, Schuster. Doubts: Ajer, Furo.",
+    "away": "Out: Livramento, Jaouen. Suspended: Dedic. Doubts: Willock, Elanga (illness)."
    },
    "style": {
-    "home": "Not found.",
-    "away": "Not found."
+    "home": "xG 1.7 for, 1.8 against; 9 shots for, 11 against a game.",
+    "away": "xG 1.3 for, 1.7 against; 9 shots for, 11 against."
    },
-   "attack": "Close.",
-   "crowd": "Oddspedia model 38-24-38; tip Toulouse or draw. Level after 90 goes to extra time/penalties.",
+   "attack": "Brentford create a bit more by xG; shot numbers are level.",
+   "crowd": "KickOff 50-24-26 Brentford; Squawka 1-0 Brentford; bettingodds.com tips the draw at 11/4.",
    "sources": [
     {
-     "name": "Oddspedia",
-     "url": "https://oddspedia.com/football/nice-toulouse-67349"
+     "name": "KickOff (kickoff.co.uk)",
+     "url": "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/brentford-vs-newcastle/"
     },
     {
-     "name": "Nice Premium",
-     "url": "https://www.nicepremium.fr/sports/ogcn-football/cdf-face-a-toulouse-logc-nice-veut-boucler-2026-sur-une-note-positive/"
+     "name": "Squawka",
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-brentford-vs-newcastle-19-12-26-premier-league/"
     },
     {
-     "name": "voetbalwedden.net (odds)",
-     "url": "https://www.voetbalwedden.net/wedstrijden/nice-toulouse/opstellingen"
+     "name": "bettingodds.com",
+     "url": "https://www.bettingodds.com/news/brentford-newcastle-best-bets-betting-tips"
     }
    ],
-   "lineups": {
-    "status": "reported",
-    "source": "Team sheets as reported by Maxifoot, 18 Dec (no shirt numbers; formations read from the lineups)",
-    "home": {
-     "formation": "3-4-3",
-     "rows": [
-      [
-       {
-        "name": "Boulhendi"
-       }
-      ],
-      [
-       {
-        "name": "Seidu"
-       },
-       {
-        "name": "Abdelmonem"
-       },
-       {
-        "name": "Mandza"
-       }
-      ],
-      [
-       {
-        "name": "Clauss"
-       },
-       {
-        "name": "Sanson"
-       },
-       {
-        "name": "Boudaoui"
-       },
-       {
-        "name": "Abdi"
-       }
-      ],
-      [
-       {
-        "name": "Diop"
-       },
-       {
-        "name": "Wahi"
-       },
-       {
-        "name": "Amoura"
-       }
-      ]
-     ]
-    },
-    "away": {
-     "formation": "4-2-3-1",
-     "rows": [
-      [
-       {
-        "name": "Niflore"
-       }
-      ],
-      [
-       {
-        "name": "Diallo"
-       },
-       {
-        "name": "Koumbassa"
-       },
-       {
-        "name": "McKenzie"
-       },
-       {
-        "name": "Tape"
-       }
-      ],
-      [
-       {
-        "name": "Casseres"
-       },
-       {
-        "name": "Vossah"
-       }
-      ],
-      [
-       {
-        "name": "Jorgensen"
-       },
-       {
-        "name": "Donnum"
-       },
-       {
-        "name": "Hidalgo"
-       }
-      ],
-      [
-       {
-        "name": "Tengstedt"
-       }
-      ]
-     ]
-    }
-   },
    "colors": {
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-18 22:30 IST (team sheets from Maxifoot; second source not yet published)",
-   "live": {
-    "status": "FT",
-    "minute": "",
-    "score": "3-1",
-    "updated": "2026-12-19 01:30 IST",
-    "note": "Nice won in 90 minutes: Diop 41', Oppong 69' (Toulouse), Abdi 71', Ngoumou 90+3' (Maxifoot, Footix)."
-   },
+   "live": null,
    "score": null,
-   "league": "cups"
-  },
-  {
-   "id": "2026-12-18-frosinone-lazio",
-   "comp": "Serie A, matchday 16",
-   "kickoff_ist": "2026-12-18T23:00",
-   "home": "Frosinone",
-   "away": "Lazio",
-   "odds": {
-    "home": 2.8,
-    "draw": 3.9,
-    "away": 2.18,
-    "where": "BetMGM via SportsGambler, 16-17 Dec (+180 / +290 / +118)"
-   },
-   "form": {
-    "home": "6th, 27 pts (8W 3D 4L, 35-26). Unbeaten in 3; won 3-2 at Udinese. Home 6W 1D 1L, 23 goals in 8 home games.",
-    "away": "1st, 39 pts, unbeaten (12W 3D, 34-13). Beat Roma 2-1; 19 of 21 away points."
-   },
-   "injuries": {
-    "home": "No absences listed. Official XI: Kvernadze starts on the left in place of Zerbin from the predicted side.",
-    "away": "Official XI: Frattesi and Taylor not in the starting XI; Dele-Bashiru and Rovella start in midfield."
-   },
-   "style": {
-    "home": "4-2-3-1, attacking: 21.4 attempts and 8.2 on target a game (last 10); concede 17.3 attempts. Most first-half home goals in Serie A.",
-    "away": "4-3-3 under Gattuso: 14.3 attempts and 5.1 on target; concede only 12.3 attempts. Best defence (0.87 conceded per 90)."
-   },
-   "attack": "Frosinone create clearly more chances; Lazio defend far better. Frosinone games average about 4 goals.",
-   "crowd": "SportsGambler: Frosinone +0.25 handicap, 2-1 Frosinone. GOAL: 2-2, Lazio or draw. Market makes Lazio slight favourites.",
-   "sources": [
-    {
-     "name": "SportsGambler",
-     "url": "https://www.sportsgambler.com/betting-tips/football/frosinone-vs-lazio-prediction-lineups-odds-2026-12-18/"
-    },
-    {
-     "name": "GOAL",
-     "url": "https://www.goal.com/en-in/betting/tips/frosinone-vs-lazio-predictions-18-12-2026/A%3Abltdce1785203912ef7"
-    },
-    {
-     "name": "Footy Amigo",
-     "url": "https://footyamigo.com/weekend-football-stats-preview-18-21-december-2026/"
-    }
-   ],
+   "league": "epl",
    "lineups": {
-    "status": "confirmed",
-    "source": "Official XIs: SS Lazio site, Lazialita, Fantamaster (no shirt numbers published)",
+    "status": "predicted",
+    "source": "Squawka predicted XIs, 18 Dec",
     "home": {
      "formation": "4-2-3-1",
      "rows": [
       [
        {
-        "name": "Palmisani"
+        "name": "Kelleher"
        }
       ],
       [
        {
-        "name": "Oyono"
+        "name": "Lewis-Potter"
        },
        {
-        "name": "Cittadini"
+        "name": "Janelt"
        },
        {
-        "name": "Calvani"
+        "name": "van den Berg"
        },
        {
-        "name": "Bracaglia"
+        "name": "Kayode"
        }
       ],
       [
        {
-        "name": "Calo"
+        "name": "Sangare"
        },
        {
-        "name": "Masini"
+        "name": "Ajer"
        }
       ],
       [
        {
-        "name": "Ghedjemis"
+        "name": "Anthony"
        },
        {
-        "name": "Schmid"
+        "name": "Damsgaard"
        },
        {
-        "name": "Kvernadze"
+        "name": "Ouattara"
        }
       ],
       [
        {
-        "name": "Bobcek"
+        "name": "Igor Thiago"
        }
       ]
      ]
     },
     "away": {
-     "formation": "4-3-3",
+     "formation": "4-2-3-1",
      "rows": [
       [
        {
-        "name": "Mandas"
+        "name": "Hornicek"
        }
       ],
       [
        {
-        "name": "Floriani Mussolini"
+        "name": "Hall"
        },
        {
-        "name": "Diogo Leite"
+        "name": "Burn"
        },
        {
-        "name": "Provstgaard"
+        "name": "Thiaw"
        },
        {
-        "name": "Tavares"
+        "name": "Miley"
        }
       ],
       [
        {
-        "name": "Dele-Bashiru"
+        "name": "Gonzalez"
        },
        {
-        "name": "Belahyane"
-       },
-       {
-        "name": "Rovella"
+        "name": "Ramsey"
        }
       ],
       [
        {
-        "name": "Isaksen"
+        "name": "Barnes"
        },
        {
-        "name": "Noslin"
+        "name": "Joelinton"
        },
        {
-        "name": "Zaccagni"
+        "name": "Murphy"
+       }
+      ],
+      [
+       {
+        "name": "Fernandez-Pardo"
        }
       ]
      ]
     }
+   }
+  },
+  {
+   "id": "2026-12-19-sevilla-racing",
+   "comp": "La Liga, matchday 17",
+   "kickoff_ist": "2026-12-19T18:30",
+   "home": "Sevilla",
+   "away": "Racing Santander",
+   "odds": {
+    "home": 1.5,
+    "draw": 4.5,
+    "away": 5.75,
+    "where": "Bet365 via KickOff, 18 Dec"
    },
+   "form": {
+    "home": "5th, 26 pts from 16.",
+    "away": "10th, 21 pts from 16."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "xG 1.4 for, 1.3 against; 10 shots for, 9 against.",
+    "away": "xG 1.4 for, 2.3 against; 10 shots for, 13 against."
+   },
+   "attack": "Racing concede a lot of chances; Sevilla should create more.",
+   "crowd": "KickOff 61% Sevilla, over 2.5 goals 66%.",
+   "sources": [
+    {
+     "name": "KickOff (kickoff.co.uk)",
+     "url": "https://www.kickoff.co.uk/spanish-la-liga-predictions-stats-odds/sevilla-vs-racing-santander/"
+    }
+   ],
    "colors": {
-    "home": "#ffd200",
-    "away": "#87d8f7"
+    "home": null,
+    "away": null
    },
-   "lineups_checked": "2026-12-18 22:30 IST (official XIs)",
-   "live": {
-    "status": "FT",
-    "minute": "",
-    "score": "2-6",
-    "updated": "2026-12-19 01:30 IST",
-    "note": "Lazio won 6-2, Rovella scored twice (Sky Sport, Fanpage, VAVEL)."
+   "live": null,
+   "score": null,
+   "league": "laliga"
+  },
+  {
+   "id": "2026-12-19-sassuolo-parma",
+   "comp": "Serie A, matchday 16",
+   "kickoff_ist": "2026-12-19T19:30",
+   "home": "Sassuolo",
+   "away": "Parma",
+   "odds": {
+    "home": 1.83,
+    "draw": 3.5,
+    "away": 4.33,
+    "where": "Bet365 via KickOff, 18 Dec"
    },
+   "form": {
+    "home": "17th, 12 pts.",
+    "away": "18th, 11 pts."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "xG 1.2 for, 2.0 against; 10 shots for, 12 against.",
+    "away": "xG 1.0 for, 2.0 against; 8 shots for, 15 against."
+   },
+   "attack": "Sassuolo create a little more; both concede a lot.",
+   "crowd": "KickOff 45% Sassuolo, 1-1 most likely.",
+   "sources": [
+    {
+     "name": "KickOff (kickoff.co.uk)",
+     "url": "https://www.kickoff.co.uk/italian-serie-a-predictions-stats-odds/sassuolo-vs-parma/"
+    }
+   ],
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "live": null,
    "score": null,
    "league": "seriea"
   },
   {
-   "id": "2026-12-19-antwerp-leuven",
-   "comp": "Belgian Pro League, matchday 15",
-   "kickoff_ist": "2026-12-19T00:15",
-   "home": "Royal Antwerp",
-   "away": "OH Leuven",
+   "id": "2026-12-19-leverkusen-frankfurt",
+   "comp": "Bundesliga, matchday 14",
+   "kickoff_ist": "2026-12-19T20:00",
+   "home": "Leverkusen",
+   "away": "Eintracht Frankfurt",
    "odds": {
-    "home": 2.5,
-    "draw": 3.4,
-    "away": 2.55,
-    "where": "bet365 via Kickoff.co.uk"
+    "home": 1.42,
+    "draw": 5.75,
+    "away": 5.5,
+    "where": "Bet365 via KickOff, 18 Dec"
    },
    "form": {
-    "home": "15th, 13 pts from 14. Conceded in each of the last 6.",
-    "away": "11th, 16 pts from 14."
+    "home": "3rd, 28 pts from 13.",
+    "away": "6th, 20 pts from 13."
    },
    "injuries": {
     "home": "Not found.",
     "away": "Not found."
    },
    "style": {
-    "home": "1.4 scored, 1.6 conceded at home.",
-    "away": "About 1.0 scored away."
+    "home": "xG 2.4 for, 1.4 against; 15 shots for, 9 against.",
+    "away": "xG 1.8 for, 2.0 against; 12 shots for, 12 against."
    },
-   "attack": "Even; model xG similar for both.",
-   "crowd": "Kickoff.co.uk: both teams to score; 1-1 most likely score.",
+   "attack": "Leverkusen create far more.",
+   "crowd": "KickOff 66% Leverkusen.",
    "sources": [
     {
-     "name": "Kickoff.co.uk",
-     "url": "https://www.kickoff.co.uk/belgian-pro-league-predictions-stats-odds/antwerp-vs-leuven/"
+     "name": "KickOff (kickoff.co.uk)",
+     "url": "https://www.kickoff.co.uk/german-bundesliga-predictions-stats-odds/leverkusen-vs-e-frankfurt/"
     }
    ],
-   "lineups": null,
    "colors": {
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-19 00:35 IST (confirmed XIs and live score not found)",
-   "live": {
-    "status": "FT",
-    "minute": "",
-    "score": "1-0",
-    "updated": "2026-12-19 03:30 IST",
-    "note": "Antwerp won 1-0: Narh 40' (Voetbalfocus, OH Leuven club site)."
-   },
-   "score": null,
-   "league": "belgian"
-  },
-  {
-   "id": "2026-12-19-telstar-willemii",
-   "comp": "Eredivisie",
-   "kickoff_ist": "2026-12-19T00:30",
-   "home": "Telstar",
-   "away": "Willem II",
-   "odds": {
-    "home": 1.8,
-    "draw": 3.8,
-    "away": 4.2,
-    "where": "bet365 via voetbalwedden.net, 18 Dec (BetMGM 1.78 / 3.90 / 4.20)"
-   },
-   "form": {
-    "home": "16th, 11 pts (2W 5D 9L, 21-34). Home record 1W 3D 4L (Footy Amigo).",
-    "away": "18th, 8 pts (1W 5D 10L, 14-43). No away league win; 26 conceded in 8 away. Beat Feyenoord 1-0, two clean sheets in a row."
-   },
-   "injuries": {
-    "home": "Owusu (top scorer) has missed 3 games.",
-    "away": "None listed."
-   },
-   "style": {
-    "home": "Open games: 4.38 total goals per home game.",
-    "away": "Leaky away from home."
-   },
-   "attack": "Both weak defensively; Telstar slightly more dangerous at home.",
-   "crowd": "MightyTips: over 2.5 goals. Home record too poor to back at 1.75.",
-   "sources": [
-    {
-     "name": "MightyTips",
-     "url": "https://www.mightytips.com/football-predictions/telstar-vs-willem-ii-prediction-18-12-2026/"
-    },
-    {
-     "name": "Footy Amigo",
-     "url": "https://footyamigo.com/weekend-football-stats-preview-18-21-december-2026/"
-    }
-   ],
-   "lineups": null,
-   "colors": {
-    "home": null,
-    "away": null
-   },
-   "lineups_checked": "2026-12-19 00:35 IST (confirmed XIs not found)",
-   "live": {
-    "status": "FT",
-    "minute": "",
-    "score": "2-0",
-    "updated": "2026-12-19 02:24 IST",
-    "note": "Telstar won 2-0: Rui Mendes 21', Peersman 23' (NOS, Voetbalprimeur, Sky Sports)."
-   },
-   "score": null,
-   "league": "eredivisie"
-  },
-  {
-   "id": "2026-12-19-bayern-bremen",
-   "comp": "Bundesliga",
-   "kickoff_ist": "2026-12-19T01:00",
-   "home": "Bayern Munich",
-   "away": "Werder Bremen",
-   "odds": {
-    "home": 1.33,
-    "draw": 6.0,
-    "away": 7.5,
-    "where": "bet365 via MightyTips, 16-17 Dec"
-   },
-   "form": {
-    "home": "4th, 26 pts (7W 5D 1L). Lost 3-1 at Hoffenheim (ended 27-game unbeaten league run) and 5-3 to Slavia Prague; 2 wins in last 7. Unbeaten at home in the league (22-5).",
-    "away": "7th, 19 pts (5W 4D 4L). Winless in 3, conceded 8. No away clean sheet."
-   },
-   "injuries": {
-    "home": "Official XI: Pavlovic ruled out on the day; Olise starts; Gnabry leads the line with no recognised striker. Out: Kane, Saibari, Neuer, Laimer, Musiala; Kimmich suspended.",
-    "away": "Official XI: Wojcik starts for suspended Friedl; Njinmah starts in place of Chuki from the predicted side."
-   },
-   "style": {
-    "home": "Possession, heavy home pressure; defence leaking lately.",
-    "away": "Direct; Fullkrug a set-piece threat."
-   },
-   "attack": "Bayern still far ahead on chances, but badly weakened.",
-   "crowd": "MightyTips: Bayern win and over 2.5, 3-1. DailySports: Bayern or draw plus over 3.5. Win price too short for the rules (1.33).",
-   "sources": [
-    {
-     "name": "MightyTips",
-     "url": "https://www.mightytips.com/football-predictions/bayern-munich-vs-werder-bremen-prediction-18-12-2026/"
-    },
-    {
-     "name": "DailySports",
-     "url": "https://dailysports.net/predictions/bayern-are-losing-ground-and-are-without-their-leaders-bayern-vs-werder-prediction/"
-    },
-    {
-     "name": "Footy Amigo",
-     "url": "https://footyamigo.com/weekend-football-stats-preview-18-21-december-2026/"
-    }
-   ],
-   "lineups": {
-    "status": "confirmed",
-    "source": "Official XIs as reported by Sportschau, 18 Dec (no shirt numbers; formations read from the lineups)",
-    "home": {
-     "formation": "4-2-3-1",
-     "rows": [
-      [
-       {
-        "name": "Urbig"
-       }
-      ],
-      [
-       {
-        "name": "Stanisic"
-       },
-       {
-        "name": "Upamecano"
-       },
-       {
-        "name": "Kim Min-jae"
-       },
-       {
-        "name": "Davies"
-       }
-      ],
-      [
-       {
-        "name": "Bischof"
-       },
-       {
-        "name": "Brown"
-       }
-      ],
-      [
-       {
-        "name": "Olise"
-       },
-       {
-        "name": "Karl"
-       },
-       {
-        "name": "Diaz"
-       }
-      ],
-      [
-       {
-        "name": "Gnabry"
-       }
-      ]
-     ]
-    },
-    "away": {
-     "formation": "4-2-3-1",
-     "rows": [
-      [
-       {
-        "name": "Hein"
-       }
-      ],
-      [
-       {
-        "name": "Arthur"
-       },
-       {
-        "name": "Pieper"
-       },
-       {
-        "name": "Wojcik"
-       },
-       {
-        "name": "Schmetgens"
-       }
-      ],
-      [
-       {
-        "name": "Reis"
-       },
-       {
-        "name": "Lynen"
-       }
-      ],
-      [
-       {
-        "name": "Njinmah"
-       },
-       {
-        "name": "Dinkci"
-       },
-       {
-        "name": "Grull"
-       }
-      ],
-      [
-       {
-        "name": "Fullkrug"
-       }
-      ]
-     ]
-    }
-   },
-   "colors": {
-    "home": "#dc052d",
-    "away": "#1d9053"
-   },
-   "lineups_checked": "2026-12-19 00:35 IST (official XIs, Sportschau)",
-   "live": {
-    "status": "FT",
-    "minute": "",
-    "score": "2-0",
-    "updated": "2026-12-19 03:30 IST",
-    "note": "Bayern won 2-0: Luis Diaz 14', Upamecano 66' (VAVEL, fussballnationalmannschaft.net)."
-   },
+   "live": null,
    "score": null,
    "league": "bundesliga"
   },
   {
-   "id": "2026-12-19-lecce-inter",
-   "comp": "Serie A, matchday 16",
-   "kickoff_ist": "2026-12-19T01:15",
-   "home": "Lecce",
-   "away": "Inter",
+   "id": "2026-12-19-augsburg-paderborn",
+   "comp": "Bundesliga, matchday 14",
+   "kickoff_ist": "2026-12-19T20:00",
+   "home": "Augsburg",
+   "away": "Paderborn",
    "odds": {
-    "home": 9.0,
-    "draw": 6.0,
-    "away": 1.29,
-    "where": "Betfred via The Football Faithful, 17 Dec (Smarkets Inter 1.31)"
+    "home": 1.62,
+    "draw": 4.5,
+    "away": 4.5,
+    "where": "BC.Game via Oddslot, 18 Dec"
    },
    "form": {
-    "home": "15th, 13 pts (4W 1D 10L, 14-28). Winless in 5 at home.",
-    "away": "2nd, 34 pts (10W 4D 1L, 43-24). Last five W W D L D."
+    "home": "9th, 18 pts. 4W 1L in the last 5.",
+    "away": "15th, 13 pts. 1W 1D 3L in the last 5."
    },
    "injuries": {
-    "home": "Official XI: Tiago Gabriel on the bench; 3-5-2 with Geubbels and Fatah up front.",
-    "away": "Official XI: Barella and Akanji both start; Provedel in goal; Lautaro and Pio Esposito up front."
+    "home": "Not found.",
+    "away": "Not found."
    },
    "style": {
-    "home": "14.6 attempts a game, 5.1 on target (last 10).",
-    "away": "3-5-2: 20.2 attempts and 6.7 on target; 1.0+ xG in 15 straight games."
+    "home": "Not found.",
+    "away": "Not found."
    },
-   "attack": "Inter create far more.",
-   "crowd": "Football Faithful: Inter win, 1-2. SportsGambler: both teams to score. Win price below 1.5.",
+   "attack": "Augsburg in better form.",
+   "crowd": "Oddslot: Augsburg win.",
    "sources": [
     {
-     "name": "The Football Faithful",
-     "url": "https://thefootballfaithful.com/lecce-vs-inter-prediction-odds-18-12-2026/"
-    },
-    {
-     "name": "SportsGambler",
-     "url": "https://www.sportsgambler.com/betting-tips/football/lecce-vs-inter-milan-prediction-lineups-odds-2026-12-18/"
-    },
-    {
-     "name": "Footy Amigo",
-     "url": "https://footyamigo.com/weekend-football-stats-preview-18-21-december-2026/"
+     "name": "Oddslot",
+     "url": "https://oddslot.com/football/match/bundesliga/fc-augsburg/sc-paderborn-07/19-dec-2026/"
     }
    ],
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "live": null,
+   "score": null,
+   "league": "bundesliga"
+  },
+  {
+   "id": "2026-12-19-mainz-koln",
+   "comp": "Bundesliga, matchday 14",
+   "kickoff_ist": "2026-12-19T20:00",
+   "home": "Mainz",
+   "away": "Koln",
+   "odds": {
+    "home": 2.0,
+    "draw": 3.8,
+    "away": 3.4,
+    "where": "Bet365 via KickOff, 18 Dec"
+   },
+   "form": {
+    "home": "12th, 16 pts.",
+    "away": "11th, 16 pts."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "xG 1.8 for, 1.8 against; 11 shots for, 11 against.",
+    "away": "xG 1.8 for, 1.7 against; 10 shots for, 12 against."
+   },
+   "attack": "Even.",
+   "crowd": "KickOff 43-23-34 Mainz, tip both teams to score.",
+   "sources": [
+    {
+     "name": "KickOff (kickoff.co.uk)",
+     "url": "https://www.kickoff.co.uk/german-bundesliga-predictions-stats-odds/mainz-vs-koln/"
+    }
+   ],
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "live": null,
+   "score": null,
+   "league": "bundesliga"
+  },
+  {
+   "id": "2026-12-19-elversberg-hamburg",
+   "comp": "Bundesliga, matchday 14",
+   "kickoff_ist": "2026-12-19T20:00",
+   "home": "Elversberg",
+   "away": "Hamburger SV",
+   "odds": {
+    "home": null,
+    "draw": null,
+    "away": null,
+    "where": "Not found"
+   },
+   "form": {
+    "home": "LLLWW; won 4-1 at Paderborn.",
+    "away": "WLDWL; lost 3-1 at home to Schalke."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "13.7 shots, 5.4 on target a game.",
+    "away": "12.3 shots, 4.1 on target a game."
+   },
+   "attack": "Elversberg create a bit more.",
+   "crowd": "Statz model 57-22-21 Elversberg.",
+   "sources": [
+    {
+     "name": "Statz",
+     "url": "https://statz.ai/h2h/19735072"
+    }
+   ],
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "live": null,
+   "score": null,
+   "league": "bundesliga"
+  },
+  {
+   "id": "2026-12-19-bournemouth-coventry",
+   "comp": "Premier League, matchday 16",
+   "kickoff_ist": "2026-12-19T20:30",
+   "home": "Bournemouth",
+   "away": "Coventry City",
+   "odds": {
+    "home": 1.38,
+    "draw": 5.0,
+    "away": 7.5,
+    "where": "Bet365 via KickOff, 18 Dec"
+   },
+   "form": {
+    "home": "9th-11th, 22 pts. Lost the last two (0-2 v Hull, 1-4 at Arsenal); scored in 6 straight league games.",
+    "away": "14th-15th, 15 pts (5W 0D 10L). Lost 0-6 at home to Villa and the last 4 away games."
+   },
+   "injuries": {
+    "home": "Out: Juanlu Sanchez, Toth, Araujo.",
+    "away": "Out: Awoniyi, Eccles, Woolfenden, Wright. Doubts: Amenda, Yirenkyi."
+   },
+   "style": {
+    "home": "xG 1.7 for, 1.4 against; 11 shots for, 8 against.",
+    "away": "xG 1.1 for, 1.8 against; 9 shots for, 12 against."
+   },
+   "attack": "Bournemouth create clearly more.",
+   "crowd": "KickOff 65% Bournemouth; Squawka 2-1 Bournemouth; bettingodds.com Bournemouth at 4/11.",
+   "sources": [
+    {
+     "name": "KickOff (kickoff.co.uk)",
+     "url": "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/bournemouth-vs-coventry/"
+    },
+    {
+     "name": "Squawka",
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-bournemouth-vs-coventry-city-19-12-26-premier-league/"
+    }
+   ],
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "live": null,
+   "score": null,
+   "league": "epl",
    "lineups": {
-    "status": "confirmed",
-    "source": "Official XIs: FC Inter 1908, CalcioLecce, 18 Dec",
+    "status": "predicted",
+    "source": "Squawka predicted XIs, 18 Dec",
     "home": {
-     "formation": "3-5-2",
+     "formation": "4-2-3-1",
      "rows": [
       [
        {
-        "name": "Falcone",
-        "n": 30
+        "name": "Petrovic"
        }
       ],
       [
        {
-        "name": "Dembele",
-        "n": 2
+        "name": "Truffert"
        },
        {
-        "name": "Siebert",
-        "n": 5
+        "name": "Silva"
        },
        {
-        "name": "Gaspar",
-        "n": 4
+        "name": "Hill"
+       },
+       {
+        "name": "Smith"
        }
       ],
       [
        {
-        "name": "Danilo Veiga",
-        "n": 17
+        "name": "Scott"
        },
        {
-        "name": "Coulibaly",
-        "n": 29
-       },
-       {
-        "name": "Ngom",
-        "n": 79
-       },
-       {
-        "name": "Maleh",
-        "n": 14
-       },
-       {
-        "name": "Gallo",
-        "n": 25
+        "name": "Adams"
        }
       ],
       [
        {
-        "name": "Geubbels",
-        "n": 69
+        "name": "Tavernier"
        },
        {
-        "name": "Fatah",
-        "n": 7
+        "name": "Kluivert"
+       },
+       {
+        "name": "Rayan"
+       }
+      ],
+      [
+       {
+        "name": "Evanilson"
        }
       ]
      ]
     },
     "away": {
-     "formation": "3-5-2",
+     "formation": "3-4-2-1",
      "rows": [
       [
        {
-        "name": "Provedel",
-        "n": 49
+        "name": "Rushworth"
        }
       ],
       [
        {
-        "name": "Pavard",
-        "n": 28
+        "name": "Mfuni"
        },
        {
-        "name": "Akanji",
-        "n": 25
+        "name": "Pinnock"
        },
        {
-        "name": "Bisseck",
-        "n": 31
+        "name": "B. Thomas"
        }
       ],
       [
        {
-        "name": "Spence",
-        "n": 99
+        "name": "Dasilva"
        },
        {
-        "name": "Barella",
-        "n": 23
+        "name": "Hamer"
        },
        {
-        "name": "Stankovic",
-        "n": 5
+        "name": "Torp"
        },
        {
-        "name": "Mkhitaryan",
-        "n": 22
-       },
-       {
-        "name": "Dimarco",
-        "n": 32
+        "name": "van Ewijk"
        }
       ],
       [
        {
-        "name": "Esposito",
-        "n": 94
+        "name": "Rudoni"
        },
        {
-        "name": "Lautaro",
-        "n": 10
+        "name": "Sakamoto"
+       }
+      ],
+      [
+       {
+        "name": "Thomas-Asante"
        }
       ]
      ]
     }
+   }
+  },
+  {
+   "id": "2026-12-19-leeds-fulham",
+   "comp": "Premier League, matchday 16",
+   "kickoff_ist": "2026-12-19T20:30",
+   "home": "Leeds United",
+   "away": "Fulham",
+   "odds": {
+    "home": 1.8,
+    "draw": 3.7,
+    "away": 4.33,
+    "where": "Bet365 via KickOff, 18 Dec"
    },
+   "form": {
+    "home": "7th, 24 pts from 15. Drew 0-0 at Liverpool.",
+    "away": "16th, 13 pts from 15. Lost 2-0 at home to Brentford."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "xG 1.4 for, 1.2 against; 9 shots for, 9 against.",
+    "away": "xG 1.5 for, 1.4 against; 9 shots for, 9 against."
+   },
+   "attack": "Close: Fulham create about as much as Leeds.",
+   "crowd": "KickOff 53% Leeds, tip under 2.5 goals.",
+   "sources": [
+    {
+     "name": "KickOff (kickoff.co.uk)",
+     "url": "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/leeds-united-vs-fulham/"
+    }
+   ],
    "colors": {
-    "home": "#ffd700",
-    "away": "#0068a8"
+    "home": null,
+    "away": null
    },
-   "lineups_checked": "2026-12-19 00:35 IST (official XIs)",
-   "live": {
-    "status": "FT",
-    "minute": "",
-    "score": "1-5",
-    "updated": "2026-12-19 03:30 IST",
-    "note": "Inter won 5-1: Pio Esposito 15', Barella 17' and 43', Thuram 64', Bonny 83'; Geubbels 55' for Lecce (Sky Sport, 365Scores, Calciomagazine)."
+   "live": null,
+   "score": null,
+   "league": "epl"
+  },
+  {
+   "id": "2026-12-19-mancity-hull",
+   "comp": "Premier League, matchday 16",
+   "kickoff_ist": "2026-12-19T20:30",
+   "home": "Man City",
+   "away": "Hull City",
+   "odds": {
+    "home": 1.22,
+    "draw": 7.0,
+    "away": 10.0,
+    "where": "Bet365 via KickOff, 18 Dec"
    },
+   "form": {
+    "home": "2nd, 28 pts. Drew 4 of the last 5 (3-3 v Chelsea, 1-1 at Brentford).",
+    "away": "6th, 24 pts. Unbeaten in 5: beat Spurs 2-0, won 2-0 at Bournemouth."
+   },
+   "injuries": {
+    "home": "No new problems reported.",
+    "away": "Out: Iroegbunam, Matazo, Stroud, Morita, Targett, Vaz. Doubt: Gelhardt."
+   },
+   "style": {
+    "home": "xG 1.9 for, 1.2 against; 10 shots for, 8 against.",
+    "away": "5-3-2; xG 1.1 for, 1.5 against; 8 shots for, 11 against."
+   },
+   "attack": "City create far more.",
+   "crowd": "KickOff 57% City; Squawka 1-0 City; bettingodds.com tips the draw at 6/1.",
+   "sources": [
+    {
+     "name": "KickOff (kickoff.co.uk)",
+     "url": "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/man-city-vs-hull/"
+    },
+    {
+     "name": "Squawka",
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/"
+    }
+   ],
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "live": null,
+   "score": null,
+   "league": "epl",
+   "lineups": {
+    "status": "predicted",
+    "source": "Squawka predicted XIs, 18 Dec",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Donnarumma"
+       }
+      ],
+      [
+       {
+        "name": "Gvardiol"
+       },
+       {
+        "name": "Guehi"
+       },
+       {
+        "name": "Dias"
+       },
+       {
+        "name": "Khusanov"
+       }
+      ],
+      [
+       {
+        "name": "Anderson"
+       },
+       {
+        "name": "Bouaddi"
+       }
+      ],
+      [
+       {
+        "name": "Doku"
+       },
+       {
+        "name": "Fernandez"
+       },
+       {
+        "name": "Semenyo"
+       }
+      ],
+      [
+       {
+        "name": "Haaland"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "5-3-2",
+     "rows": [
+      [
+       {
+        "name": "Tzolakis"
+       }
+      ],
+      [
+       {
+        "name": "Giles"
+       },
+       {
+        "name": "Mendy"
+       },
+       {
+        "name": "Egan"
+       },
+       {
+        "name": "Ajayi"
+       },
+       {
+        "name": "Coyle"
+       }
+      ],
+      [
+       {
+        "name": "Slater"
+       },
+       {
+        "name": "Gourna-Douath"
+       },
+       {
+        "name": "Crooks"
+       }
+      ],
+      [
+       {
+        "name": "Thomas"
+       },
+       {
+        "name": "McBurnie"
+       }
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "2026-12-19-beveren-mechelen",
+   "comp": "Belgian Pro League",
+   "kickoff_ist": "2026-12-19T20:30",
+   "home": "Beveren",
+   "away": "Mechelen",
+   "odds": {
+    "home": null,
+    "draw": null,
+    "away": null,
+    "where": "Not found"
+   },
+   "form": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "",
+   "crowd": "",
+   "sources": [
+    {
+     "name": "Sport Flash",
+     "url": "https://www.sport-flash.com/sports/football/nl/calendar/2026-12-19"
+    }
+   ],
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "live": null,
+   "score": null,
+   "league": "belgian"
+  },
+  {
+   "id": "2026-12-19-valencia-espanyol",
+   "comp": "La Liga, matchday 17",
+   "kickoff_ist": "2026-12-19T20:45",
+   "home": "Valencia",
+   "away": "Espanyol",
+   "odds": {
+    "home": 2.15,
+    "draw": 3.3,
+    "away": 3.5,
+    "where": "Bet365 via KickOff, 18 Dec"
+   },
+   "form": {
+    "home": "15th, 17 pts.",
+    "away": "13th, 18 pts."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "xG 1.0 for, 1.4 against; 7 shots for, 12 against.",
+    "away": "xG 1.3 for, 1.4 against; 9 shots for, 10 against."
+   },
+   "attack": "Espanyol create more despite being the away side.",
+   "crowd": "KickOff 46% Espanyol, 1-1 most likely, under 3.5 goals.",
+   "sources": [
+    {
+     "name": "KickOff (kickoff.co.uk)",
+     "url": "https://www.kickoff.co.uk/spanish-la-liga-predictions-stats-odds/valencia-vs-espanyol/"
+    }
+   ],
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "live": null,
+   "score": null,
+   "league": "laliga"
+  },
+  {
+   "id": "2026-12-19-excelsior-az",
+   "comp": "Eredivisie, matchday 17",
+   "kickoff_ist": "2026-12-19T21:00",
+   "home": "Excelsior",
+   "away": "AZ",
+   "odds": {
+    "home": 4.11,
+    "draw": 4.08,
+    "away": 1.83,
+    "where": "Best prices via Oddslot, 18 Dec"
+   },
+   "form": {
+    "home": "8th, 20 pts.",
+    "away": "5th, 27 pts."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "",
+   "crowd": "Oddslot tip AZ or draw.",
+   "sources": [
+    {
+     "name": "Oddslot",
+     "url": "https://oddslot.com/football/match/eredivisie/excelsior/az-alkmaar/19-dec-2026/"
+    }
+   ],
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "live": null,
+   "score": null,
+   "league": "eredivisie"
+  },
+  {
+   "id": "2026-12-19-milan-como",
+   "comp": "Serie A, matchday 16",
+   "kickoff_ist": "2026-12-19T22:30",
+   "home": "Milan",
+   "away": "Como",
+   "odds": {
+    "home": 2.55,
+    "draw": 3.4,
+    "away": 2.7,
+    "where": "Bet365 via KickOff, 18 Dec"
+   },
+   "form": {
+    "home": "3rd, 34 pts from 15.",
+    "away": "5th, 32 pts from 15."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "xG 1.5 for, 1.1 against; 10 shots for, 9 against.",
+    "away": "xG 1.6 for, 1.3 against; 13 shots for, 9 against."
+   },
+   "attack": "Como create slightly more.",
+   "crowd": "KickOff 48-23-29 Milan, tip both teams to score.",
+   "sources": [
+    {
+     "name": "KickOff (kickoff.co.uk)",
+     "url": "https://www.kickoff.co.uk/italian-serie-a-predictions-stats-odds/ac-milan-vs-como-calcio/"
+    }
+   ],
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "live": null,
    "score": null,
    "league": "seriea"
   },
   {
-   "id": "2026-12-19-oberlauterbach-strasbourg",
-   "comp": "Coupe de France, round of 64",
-   "kickoff_ist": "2026-12-19T01:15",
-   "home": "Oberlauterbach",
-   "away": "Strasbourg",
+   "id": "2026-12-19-cercle-zulte",
+   "comp": "Belgian Pro League",
+   "kickoff_ist": "2026-12-19T22:45",
+   "home": "Cercle Brugge",
+   "away": "Zulte Waregem",
    "odds": {
     "home": null,
     "draw": null,
     "away": null,
-    "where": "Prices not read; the professional club is the big favourite."
+    "where": "Not found"
    },
    "form": {
-    "home": "Lower-league side.",
-    "away": "Professional club on the road."
+    "home": "Not found.",
+    "away": "Not found."
    },
    "injuries": {
     "home": "Not found.",
@@ -764,45 +904,589 @@
     "home": "Not found.",
     "away": "Not found."
    },
-   "attack": "Short entry.",
-   "crowd": "No previews read. Level after 90 goes to extra time/penalties.",
+   "attack": "",
+   "crowd": "",
    "sources": [
     {
-     "name": "LiveSoccerTV schedule",
-     "url": "https://www.livesoccertv.com/schedules/2026-12-18/"
+     "name": "Sport Flash",
+     "url": "https://www.sport-flash.com/sports/football/nl/calendar/2026-12-19"
     }
    ],
-   "lineups": null,
    "colors": {
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-18 09:00 IST (predicted XIs only; not confirmed yet)",
-   "live": {
-    "status": "FT",
-    "minute": "",
-    "score": "0-8",
-    "updated": "2026-12-19 03:30 IST",
-    "note": "Strasbourg won 8-0: Ortega 4, Nanasi 2, Godo, Becker (FFF live page; Alsasports had 0-7 at 67'). Final from one source."
+   "live": null,
+   "score": null,
+   "league": "belgian"
+  },
+  {
+   "id": "2026-12-19-liverpool-tottenham",
+   "comp": "Premier League, matchday 16",
+   "kickoff_ist": "2026-12-19T23:00",
+   "home": "Liverpool",
+   "away": "Tottenham",
+   "odds": {
+    "home": 1.83,
+    "draw": 3.8,
+    "away": 4.0,
+    "where": "Bet365 via KickOff, 18 Dec"
    },
+   "form": {
+    "home": "4th, 26 pts. Won once in the last 4 league games (0-0 v Leeds, 0-3 at Chelsea).",
+    "away": "12th, 20 pts. Lost 2-0 at Hull; drew with Arsenal and Fulham."
+   },
+   "injuries": {
+    "home": "Out: Ekitike, Bradley, Gravenberch. Suspended: Barcola, Mac Allister. Doubt: van Dijk (knee).",
+    "away": "Out: Simons, Odobert, Savio, Mudryk. Doubts: Tel, van Hecke, Tonali."
+   },
+   "style": {
+    "home": "xG 2.0 for, 1.4 against; 11 shots for, 9 against.",
+    "away": "xG 1.5 for, 1.2 against; 10 shots for, 8 against."
+   },
+   "attack": "Liverpool create more but have many key players missing.",
+   "crowd": "KickOff 47% Liverpool; Squawka 1-0 Liverpool; bettingodds.com Liverpool at 10/11.",
+   "sources": [
+    {
+     "name": "KickOff (kickoff.co.uk)",
+     "url": "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/liverpool-vs-tottenham/"
+    },
+    {
+     "name": "Squawka",
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/"
+    },
+    {
+     "name": "bettingodds.com",
+     "url": "https://www.bettingodds.com/news/liverpool-tottenham-best-bets-betting-tips"
+    }
+   ],
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "live": null,
+   "score": null,
+   "league": "epl",
+   "lineups": {
+    "status": "predicted",
+    "source": "Squawka predicted XIs, 18 Dec",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Alisson"
+       }
+      ],
+      [
+       {
+        "name": "Kerkez"
+       },
+       {
+        "name": "Jacquet"
+       },
+       {
+        "name": "Araujo"
+       },
+       {
+        "name": "Gomez"
+       }
+      ],
+      [
+       {
+        "name": "Nyoni"
+       },
+       {
+        "name": "Szoboszlai"
+       }
+      ],
+      [
+       {
+        "name": "Gakpo"
+       },
+       {
+        "name": "Wirtz"
+       },
+       {
+        "name": "Victor Munoz"
+       }
+      ],
+      [
+       {
+        "name": "Isak"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Kinsky"
+       }
+      ],
+      [
+       {
+        "name": "Robertson"
+       },
+       {
+        "name": "van de Ven"
+       },
+       {
+        "name": "Adarabioyo"
+       },
+       {
+        "name": "Porro"
+       }
+      ],
+      [
+       {
+        "name": "Bentancur"
+       },
+       {
+        "name": "Gray"
+       }
+      ],
+      [
+       {
+        "name": "Williams-Barnett"
+       },
+       {
+        "name": "Maddison"
+       },
+       {
+        "name": "Kudus"
+       }
+      ],
+      [
+       {
+        "name": "Solanke"
+       }
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "2026-12-19-osasuna-villarreal",
+   "comp": "La Liga, matchday 17",
+   "kickoff_ist": "2026-12-19T23:00",
+   "home": "Osasuna",
+   "away": "Villarreal",
+   "odds": {
+    "home": 3.2,
+    "draw": 3.5,
+    "away": 2.2,
+    "where": "Bet365 via KickOff, 18 Dec"
+   },
+   "form": {
+    "home": "12th.",
+    "away": "8th."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "xG 1.3 for, 1.6 against; 8 shots for, 11 against.",
+    "away": "xG 1.8 for, 1.3 against; 11 shots for, 8 against."
+   },
+   "attack": "Villarreal create more.",
+   "crowd": "KickOff 37-27-36, 1-1 most likely.",
+   "sources": [
+    {
+     "name": "KickOff (kickoff.co.uk)",
+     "url": "https://www.kickoff.co.uk/spanish-la-liga-predictions-stats-odds/osasuna-vs-villarreal/"
+    }
+   ],
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "live": null,
+   "score": null,
+   "league": "laliga"
+  },
+  {
+   "id": "2026-12-19-leipzig-dortmund",
+   "comp": "Bundesliga, matchday 14",
+   "kickoff_ist": "2026-12-19T23:00",
+   "home": "RB Leipzig",
+   "away": "Dortmund",
+   "odds": {
+    "home": 1.91,
+    "draw": 4.2,
+    "away": 3.4,
+    "where": "Bet365 via KickOff, 18 Dec (best Leipzig price 2.10)"
+   },
+   "form": {
+    "home": "5th, 22 pts (7W 1D 5L). 5W 1L at home; have conceded in every game.",
+    "away": "1st, 30 pts (9W 3D 1L). Unbeaten in 6 away (4W 2D)."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "xG 2.6 for, 1.7 against; 14 shots for, 11 against.",
+    "away": "xG 1.5 for, 1.3 against; 11 shots for, 11 against."
+   },
+   "attack": "Leipzig create clearly more chances; Dortmund defend better.",
+   "crowd": "KickOff 60-19-20 Leipzig, predicted 2.3-1.3.",
+   "sources": [
+    {
+     "name": "KickOff (kickoff.co.uk)",
+     "url": "https://www.kickoff.co.uk/german-bundesliga-predictions-stats-odds/rb-leipzig-vs-borussia-dortmund/"
+    }
+   ],
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "live": null,
+   "score": null,
+   "league": "bundesliga"
+  },
+  {
+   "id": "2026-12-19-fortuna-sparta",
+   "comp": "Eredivisie, matchday 17",
+   "kickoff_ist": "2026-12-19T23:15",
+   "home": "Fortuna Sittard",
+   "away": "Sparta Rotterdam",
+   "odds": {
+    "home": null,
+    "draw": null,
+    "away": null,
+    "where": "Not found"
+   },
+   "form": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "",
+   "crowd": "",
+   "sources": [
+    {
+     "name": "Sport Flash",
+     "url": "https://www.sport-flash.com/sports/football/nl/calendar/2026-12-19"
+    }
+   ],
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "live": null,
+   "score": null,
+   "league": "eredivisie"
+  },
+  {
+   "id": "2026-12-19-alverca-gilvicente",
+   "comp": "Primeira Liga",
+   "kickoff_ist": "2026-12-19T23:30",
+   "home": "Alverca",
+   "away": "Gil Vicente",
+   "odds": {
+    "home": null,
+    "draw": null,
+    "away": null,
+    "where": "Not found"
+   },
+   "form": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "",
+   "crowd": "",
+   "sources": [
+    {
+     "name": "Football Web Pages",
+     "url": "https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/december"
+    }
+   ],
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "live": null,
+   "score": null,
+   "league": "primeira"
+  },
+  {
+   "id": "2026-12-19-roma-juventus",
+   "comp": "Serie A, matchday 16",
+   "kickoff_ist": "2026-12-20T01:15",
+   "home": "Roma",
+   "away": "Juventus",
+   "odds": {
+    "home": 1.99,
+    "draw": 3.7,
+    "away": 4.22,
+    "where": "Best prices via Oddslot, 18 Dec"
+   },
+   "form": {
+    "home": "4th, 33 pts. 1W 2D 2L in the last 5 (7-5).",
+    "away": "7th, 24 pts. 3W 2L in the last 5 (12-7)."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "Juventus have scored more lately; Roma are better at home.",
+   "crowd": "Oddslot model 35-35-30, tip Roma or draw.",
+   "sources": [
+    {
+     "name": "Oddslot",
+     "url": "https://oddslot.com/football/match/serie-a/as-roma/juventus/19-dec-2026/"
+    }
+   ],
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "live": null,
+   "score": null,
+   "league": "seriea"
+  },
+  {
+   "id": "2026-12-19-charleroi-genk",
+   "comp": "Belgian Pro League",
+   "kickoff_ist": "2026-12-20T01:15",
+   "home": "Charleroi",
+   "away": "Genk",
+   "odds": {
+    "home": 2.38,
+    "draw": 3.55,
+    "away": 2.9,
+    "where": "Best prices via Oddslot, 18 Dec"
+   },
+   "form": {
+    "home": "4th, 29 pts (9W 2D 3L).",
+    "away": "7th, 19 pts."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "",
+   "crowd": "",
+   "sources": [
+    {
+     "name": "Oddslot",
+     "url": "https://oddslot.com/football/match/jupiler-pro-league/charleroi/genk/19-dec-2026/"
+    }
+   ],
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "live": null,
+   "score": null,
+   "league": "belgian"
+  },
+  {
+   "id": "2026-12-19-lommel-lalouviere",
+   "comp": "Belgian Pro League",
+   "kickoff_ist": "2026-12-20T01:15",
+   "home": "Lommel",
+   "away": "La Louviere",
+   "odds": {
+    "home": null,
+    "draw": null,
+    "away": null,
+    "where": "Not found"
+   },
+   "form": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "",
+   "crowd": "",
+   "sources": [
+    {
+     "name": "Sport Flash",
+     "url": "https://www.sport-flash.com/sports/football/nl/calendar/2026-12-19"
+    }
+   ],
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "live": null,
+   "score": null,
+   "league": "belgian"
+  },
+  {
+   "id": "2026-12-19-barcelona-realsociedad",
+   "comp": "La Liga, matchday 17",
+   "kickoff_ist": "2026-12-20T01:30",
+   "home": "Barcelona",
+   "away": "Real Sociedad",
+   "odds": {
+    "home": 1.15,
+    "draw": 10.4,
+    "away": 19.0,
+    "where": "Best prices via Oddslot, 18 Dec"
+   },
+   "form": {
+    "home": "1st, eight points clear; won 10 in a row in all competitions (17-3 in the last 5).",
+    "away": "3W 2L in the last 5, 8 scored, 10 conceded."
+   },
+   "injuries": {
+    "home": "Out: Lamine Yamal, Christensen, De Jong, Bardghji. Pedri and Espart may return.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "Barcelona far stronger.",
+   "crowd": "Oddslot and models: Barcelona win.",
+   "sources": [
+    {
+     "name": "Oddslot",
+     "url": "https://oddslot.com/football/match/la-liga/barcelona/real-sociedad/19-dec-2026/"
+    },
+    {
+     "name": "Sports Mole",
+     "url": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html"
+    }
+   ],
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "live": null,
+   "score": null,
+   "league": "laliga"
+  },
+  {
+   "id": "2026-12-19-utrecht-heerenveen",
+   "comp": "Eredivisie, matchday 17",
+   "kickoff_ist": "2026-12-20T01:30",
+   "home": "Utrecht",
+   "away": "Heerenveen",
+   "odds": {
+    "home": null,
+    "draw": null,
+    "away": null,
+    "where": "Not found"
+   },
+   "form": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "",
+   "crowd": "",
+   "sources": [
+    {
+     "name": "Sport Flash",
+     "url": "https://www.sport-flash.com/sports/football/nl/calendar/2026-12-19"
+    }
+   ],
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "live": null,
+   "score": null,
+   "league": "eredivisie"
+  },
+  {
+   "id": "2026-12-19-milizac-psg",
+   "comp": "Coupe de France, round of 64",
+   "kickoff_ist": "2026-12-20T01:30",
+   "home": "Saint-Pierre-de-Milizac",
+   "away": "PSG",
+   "odds": {
+    "home": null,
+    "draw": null,
+    "away": null,
+    "where": "Not found"
+   },
+   "form": {
+    "home": "Fifth-tier (N2) club.",
+    "away": "French champions."
+   },
+   "injuries": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "style": {
+    "home": "Not found.",
+    "away": "Not found."
+   },
+   "attack": "",
+   "crowd": "Huge mismatch; level after 90 goes to penalties.",
+   "sources": [
+    {
+     "name": "Echos du Net",
+     "url": "https://www.echosdunet.net/tv/actualites/coupe-de-france-32es-om-france-3-gratuit-bein-sports-15-euros-psg-18-20-decembre-2026"
+    }
+   ],
+   "colors": {
+    "home": null,
+    "away": null
+   },
+   "live": null,
    "score": null,
    "league": "cups"
   },
   {
-   "id": "2026-12-19-versailles-nantes",
-   "comp": "Coupe de France, round of 64",
-   "kickoff_ist": "2026-12-19T01:15",
-   "home": "Versailles",
-   "away": "Nantes",
+   "id": "2026-12-19-arouca-casapia",
+   "comp": "Primeira Liga",
+   "kickoff_ist": "2026-12-20T02:00",
+   "home": "Arouca",
+   "away": "Casa Pia",
    "odds": {
     "home": null,
     "draw": null,
     "away": null,
-    "where": "Prices not read; the professional club is the big favourite."
+    "where": "Not found"
    },
    "form": {
-    "home": "Lower-league side.",
-    "away": "Professional club on the road."
+    "home": "Not found.",
+    "away": "Not found."
    },
    "injuries": {
     "home": "Not found.",
@@ -812,176 +1496,24 @@
     "home": "Not found.",
     "away": "Not found."
    },
-   "attack": "Short entry.",
-   "crowd": "No previews read. Level after 90 goes to extra time/penalties.",
+   "attack": "",
+   "crowd": "",
    "sources": [
     {
-     "name": "LiveSoccerTV schedule",
-     "url": "https://www.livesoccertv.com/schedules/2026-12-18/"
+     "name": "Football Web Pages",
+     "url": "https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/december"
     }
    ],
-   "lineups": null,
    "colors": {
     "home": null,
     "away": null
    },
-   "lineups_checked": "2026-12-18 09:00 IST (predicted XIs only; not confirmed yet)",
-   "live": {
-    "status": "FT",
-    "minute": "",
-    "score": "3-0",
-    "updated": "2026-12-19 03:30 IST",
-    "note": "Versailles won 3-0: Odzoumo 11', Guillaume 41', Dupe own goal 64'; Nantes out (FFF, ICI, Ouest-France)."
-   },
+   "live": null,
    "score": null,
-   "league": "cups"
-  },
-  {
-   "id": "2026-12-19-bayonne-angers",
-   "comp": "Coupe de France, round of 64",
-   "kickoff_ist": "2026-12-19T01:15",
-   "home": "Bayonne",
-   "away": "Angers",
-   "odds": {
-    "home": null,
-    "draw": null,
-    "away": null,
-    "where": "Prices not read; the professional club is the big favourite."
-   },
-   "form": {
-    "home": "Lower-league side.",
-    "away": "Professional club on the road."
-   },
-   "injuries": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "style": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "attack": "Short entry.",
-   "crowd": "No previews read. Level after 90 goes to extra time/penalties.",
-   "sources": [
-    {
-     "name": "LiveSoccerTV schedule",
-     "url": "https://www.livesoccertv.com/schedules/2026-12-18/"
-    }
-   ],
-   "lineups": null,
-   "colors": {
-    "home": null,
-    "away": null
-   },
-   "lineups_checked": "2026-12-18 09:00 IST (predicted XIs only; not confirmed yet)",
-   "live": {
-    "status": "FT",
-    "minute": "",
-    "score": "3-0",
-    "updated": "2026-12-19 03:30 IST",
-    "note": "Bayonne won 3-0: Fortunato 50', Y. Kone 78', Nfati 88'; Angers out (FFF, Ouest-France)."
-   },
-   "score": null,
-   "league": "cups"
-  },
-  {
-   "id": "2026-12-19-stadebordelais-lorient",
-   "comp": "Coupe de France, round of 64",
-   "kickoff_ist": "2026-12-19T01:15",
-   "home": "Stade Bordelais",
-   "away": "Lorient",
-   "odds": {
-    "home": null,
-    "draw": null,
-    "away": null,
-    "where": "Prices not read; the professional club is the big favourite."
-   },
-   "form": {
-    "home": "Lower-league side.",
-    "away": "Professional club on the road."
-   },
-   "injuries": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "style": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "attack": "Short entry.",
-   "crowd": "No previews read. Level after 90 goes to extra time/penalties.",
-   "sources": [
-    {
-     "name": "LiveSoccerTV schedule",
-     "url": "https://www.livesoccertv.com/schedules/2026-12-18/"
-    }
-   ],
-   "lineups": null,
-   "colors": {
-    "home": null,
-    "away": null
-   },
-   "lineups_checked": "2026-12-18 09:00 IST (predicted XIs only; not confirmed yet)",
-   "live": {
-    "status": "FT",
-    "minute": "",
-    "score": "1-5",
-    "updated": "2026-12-19 03:30 IST",
-    "note": "Lorient won 5-1: Jensen 22', M. Kone 30' and 42', Bernardeau 62', Tosin 68'; Lavignette 70' for Stade Bordelais (FFF, Ouest-France)."
-   },
-   "score": null,
-   "league": "cups"
-  },
-  {
-   "id": "2026-12-19-pontarlier-saintetienne",
-   "comp": "Coupe de France, round of 64",
-   "kickoff_ist": "2026-12-19T01:30",
-   "home": "Pontarlier",
-   "away": "Saint-Etienne",
-   "odds": {
-    "home": null,
-    "draw": null,
-    "away": null,
-    "where": "Prices not read; the professional club is the big favourite."
-   },
-   "form": {
-    "home": "Lower-league side.",
-    "away": "Professional club on the road."
-   },
-   "injuries": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "style": {
-    "home": "Not found.",
-    "away": "Not found."
-   },
-   "attack": "Short entry.",
-   "crowd": "No previews read. Level after 90 goes to extra time/penalties.",
-   "sources": [
-    {
-     "name": "LiveSoccerTV schedule",
-     "url": "https://www.livesoccertv.com/schedules/2026-12-18/"
-    }
-   ],
-   "lineups": null,
-   "colors": {
-    "home": null,
-    "away": null
-   },
-   "lineups_checked": "2026-12-18 09:00 IST (predicted XIs only; not confirmed yet)",
-   "live": {
-    "status": "live",
-    "minute": "",
-    "score": "0-1",
-    "updated": "2026-12-19 03:30 IST",
-    "note": "Ben Old 45' for Saint-Etienne; they also missed a penalty. Latest pages still showed the game in progress, so the final is not confirmed yet (FFF, ESPN, Ouest-France)."
-   },
-   "score": null,
-   "league": "cups"
+   "league": "primeira"
   }
  ],
- "fan_note": "Fan views from Reddit, X and YouTube could not be read today, so the crowd line uses tipsters, previews and betting-model numbers. French Cup ties with small clubs have short entries.",
+ "fan_note": "Fan views from Reddit, X and YouTube could not be read today, so the crowd line uses tipsters, previews and betting-model numbers. Smaller games have short entries; some odds were not found.",
  "picks": [
   {
    "id": "s-2026-12-16-liverpool",
@@ -1021,6 +1553,30 @@
    "status": "lost",
    "result": "Lazio won 6-2 (Sky Sport, Fanpage)",
    "note": "Frosinone create far more (21.4 attempts and 8.2 on target a game v Lazio 14.3 and 5.1) and are 6W 1D 1L at home. Lazio are unbeaten with the best defence, so this is a value underdog. Odds BetMGM +180, 16-17 Dec."
+  },
+  {
+   "id": "s-2026-12-19-leipzig",
+   "kind": "suggestion",
+   "date": "2026-12-19",
+   "match": "RB Leipzig v Dortmund",
+   "match_id": "2026-12-19-leipzig-dortmund",
+   "pick": "RB Leipzig to win",
+   "odds": 1.91,
+   "stake": 100,
+   "status": "suggested",
+   "note": "Leipzig create far more (xG 2.6 and 14 shots a game v Dortmund 1.5 and 11) and are 5W 1L at home. Dortmund lead the league, so this backs chances over the name. Odds Bet365 10/11, 18 Dec."
+  },
+  {
+   "id": "s-2026-12-19-sevilla",
+   "kind": "suggestion",
+   "date": "2026-12-19",
+   "match": "Sevilla v Racing Santander",
+   "match_id": "2026-12-19-sevilla-racing",
+   "pick": "Sevilla to win",
+   "odds": 1.5,
+   "stake": 100,
+   "status": "suggested",
+   "note": "Racing concede 2.3 xG and 13 shots a game; Sevilla are 5th and the model gives them 61%. Odds Bet365 1/2, 18 Dec."
   }
  ],
  "log": {
@@ -1500,6 +2056,15 @@
    "score": "1-5",
    "status": "FT",
    "note": "Sources: FFF, Ouest-France"
+  },
+  "2026-12-19-pontarlier-saintetienne": {
+   "home": "Pontarlier",
+   "away": "Saint-Etienne",
+   "comp": "Coupe de France, round of 64",
+   "date": "2026-12-18",
+   "score": "1-2",
+   "status": "FT",
+   "note": "Ben Old scored the winner. Sources: ICI, Footeo"
   }
  }
 }
