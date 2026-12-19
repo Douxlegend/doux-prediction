@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-19 21:30 IST",
- "prematch_updated": "2026-12-19 21:30 IST",
+ "updated": "2026-12-19 22:35 IST",
+ "prematch_updated": "2026-12-19 22:35 IST",
  "date": "2026-12-19",
  "day_title": "Saturday 19 Dec: Liverpool v Spurs, Leipzig v Dortmund, Roma v Juventus, Barcelona v Real Sociedad",
  "day_note": "Games run from 6:00 PM tonight to 2:00 AM India time: five Premier League games, four in La Liga, three in Serie A, five in the Bundesliga, plus Eredivisie, Belgian and Portuguese games and PSG in the French Cup. No Ligue 1 until January. Chelsea v Villa is on Monday. Odds were read on 18 Dec; check them again before you bet. Yesterday's final scores are in the results list.",
@@ -349,13 +349,13 @@
     "away": null
    },
    "live": {
-    "status": "LIVE",
-    "minute": 84,
-    "score": "1-1",
-    "updated": "2026-12-19 21:30 IST",
-    "note": "Valeri 40' (Parma); Esposito pen 68' (Sassuolo). Last seen at 84' (Calciomercato, Gianluca Di Marzio); final whistle not yet confirmed."
+    "status": "FT",
+    "minute": 90,
+    "score": "4-1",
+    "updated": "2026-12-19 22:35 IST",
+    "note": "Valeri 40' (Parma); Esposito pen 68', Thorstvedt 89', Valeri og 90', Dominguez 90' (Sassuolo). Sources: 365Scores, TuttoMercatoWeb."
    },
-   "score": null,
+   "score": "4-1",
    "league": "seriea",
    "lineups": {
     "status": "confirmed",
@@ -492,13 +492,13 @@
     "away": null
    },
    "live": {
-    "status": "LIVE",
-    "minute": 51,
-    "score": "1-0",
-    "updated": "2026-12-19 21:30 IST",
-    "note": "Moreira 11'. Seen at 51' around 9:11 PM IST. Sources: Sportschau, t-online."
+    "status": "FT",
+    "minute": 90,
+    "score": "4-1",
+    "updated": "2026-12-19 22:35 IST",
+    "note": "Moreira 11', 88', Schick pen 83', Tella 90+3'; Pimpong 90' (Frankfurt). Sources: dpa via news.de, ad-hoc-news."
    },
-   "score": null,
+   "score": "4-1",
    "league": "bundesliga"
   },
   {
@@ -538,13 +538,13 @@
     "away": null
    },
    "live": {
-    "status": "LIVE",
-    "minute": 52,
-    "score": "0-1",
-    "updated": "2026-12-19 21:30 IST",
-    "note": "Tigges (Paderborn). Seen at 52' around 9:11 PM IST. Sources: Sportschau, NW.de."
+    "status": "FT",
+    "minute": 90,
+    "score": "3-2",
+    "updated": "2026-12-19 22:35 IST",
+    "note": "Tigges 20', Pieringer 82' (Paderborn); Gregoritsch 62', ter Horst og 71', Claude-Maurice 75' (Augsburg). Sources: dpa via news.de, Bundesliga.com."
    },
-   "score": null,
+   "score": "3-2",
    "league": "bundesliga",
    "lineups": {
     "status": "confirmed",
@@ -685,13 +685,13 @@
     "away": null
    },
    "live": {
-    "status": "LIVE",
-    "minute": 52,
-    "score": "2-1",
-    "updated": "2026-12-19 21:30 IST",
-    "note": "Tietz 4', Posch 11'; El Mala 21'. Seen at 52' around 9:11 PM IST. Sources: Sportschau, kicker."
+    "status": "FT",
+    "minute": 90,
+    "score": "2-2",
+    "updated": "2026-12-19 22:35 IST",
+    "note": "Tietz 4', Posch 11'; El Mala 21', Sebulonsen 65' (Koln). Sources: dpa via news.de, fussballnationalmannschaft.net."
    },
-   "score": null,
+   "score": "2-2",
    "league": "bundesliga",
    "lineups": {
     "status": "predicted",
@@ -830,13 +830,13 @@
     "away": null
    },
    "live": {
-    "status": "LIVE",
-    "minute": 52,
+    "status": "FT",
+    "minute": 90,
     "score": "1-1",
-    "updated": "2026-12-19 21:30 IST",
-    "note": "Gronbaek 49' (HSV); Onyeka 52' (Elversberg). Seen at 52' around 9:11 PM IST. Sources: Sportschau, Eurosport."
+    "updated": "2026-12-19 22:35 IST",
+    "note": "Gronbaek 49' (HSV); Onyeka 52' (Elversberg). Sources: dpa via news.de, fussballnationalmannschaft.net."
    },
-   "score": null,
+   "score": "1-1",
    "league": "bundesliga"
   },
   {
@@ -882,11 +882,11 @@
    "live": {
     "status": "LIVE",
     "minute": null,
-    "score": "0-0",
-    "updated": "2026-12-19 21:30 IST",
-    "note": "0-0 when last seen in the opening minutes (ESPN, VAVEL); current score not confirmed."
+    "score": "1-0",
+    "updated": "2026-12-19 22:35 IST",
+    "note": "VAVEL shows Bournemouth ahead 1-0; scorer and minute not yet confirmed by a second source."
    },
-   "score": null,
+   "score": "1-0",
    "league": "epl",
    "lineups": {
     "status": "confirmed",
@@ -1029,11 +1029,11 @@
    "live": {
     "status": "LIVE",
     "minute": null,
-    "score": "0-0",
-    "updated": "2026-12-19 21:30 IST",
-    "note": "0-0 when last seen around 9' (ESPN, VAVEL); current score not confirmed."
+    "score": "1-0",
+    "updated": "2026-12-19 22:35 IST",
+    "note": "VAVEL shows Leeds ahead 1-0; scorer and minute not yet confirmed by a second source."
    },
-   "score": null,
+   "score": "1-0",
    "league": "epl",
    "lineups": {
     "status": "confirmed",
@@ -1179,12 +1179,12 @@
    },
    "live": {
     "status": "LIVE",
-    "minute": 45,
-    "score": "1-0",
-    "updated": "2026-12-19 21:30 IST",
-    "note": "Haaland 42' (header). Half-time. Sources: ESPN, VAVEL."
+    "minute": "90+1",
+    "score": "2-1",
+    "updated": "2026-12-19 22:35 IST",
+    "note": "Haaland 42', 76'; Ansah 86' (Hull). Seen at 90+1'. Sources: StatMuse, VAVEL."
    },
-   "score": null,
+   "score": "2-1",
    "league": "epl",
    "lineups": {
     "status": "predicted",
@@ -1325,11 +1325,11 @@
    "live": {
     "status": "LIVE",
     "minute": null,
-    "score": "0-1",
-    "updated": "2026-12-19 21:30 IST",
-    "note": "Michez scored for Mechelen. One source (Sporza); not yet confirmed by a second."
+    "score": "1-1",
+    "updated": "2026-12-19 22:35 IST",
+    "note": "Michez for Mechelen, Margaritha lob for Beveren. Sporza's report suggests it ended 1-1; final not yet confirmed by a second source."
    },
-   "score": null,
+   "score": "1-1",
    "league": "belgian"
   },
   {
@@ -1417,11 +1417,11 @@
    "live": {
     "status": "LIVE",
     "minute": null,
-    "score": "1-0",
-    "updated": "2026-12-19 21:30 IST",
-    "note": "Excelsior ahead 1-0. One source (Ajax Showtime); not yet confirmed by a second."
+    "score": "1-1",
+    "updated": "2026-12-19 22:35 IST",
+    "note": "Ajax Showtime live blog shows 1-1; not yet confirmed by a second source."
    },
-   "score": null,
+   "score": "1-1",
    "league": "eredivisie"
   },
   {
@@ -1622,8 +1622,8 @@
     "away": "12th, 20 pts. Lost 2-0 at Hull; drew with Arsenal and Fulham."
    },
    "injuries": {
-    "home": "Out: Ekitike, Bradley, Gravenberch. Suspended: Barcola, Mac Allister. Doubt: van Dijk (knee).",
-    "away": "Out: Simons, Odobert, Savio, Mudryk. Doubts: Tel, van Hecke, Tonali."
+    "home": "Out: van Dijk (injured), Ekitike, Bradley, Gravenberch. Szoboszlai starts at right-back; Mac Allister and Barcola start.",
+    "away": "Out: Adarabioyo (leg), Williams-Barnett (fatigue), Simons, Odobert, Savio, Mudryk. Bentancur and Gray on the bench."
    },
    "style": {
     "home": "xG 2.0 for, 1.4 against; 11 shots for, 9 against.",
@@ -1653,8 +1653,8 @@
    "score": null,
    "league": "epl",
    "lineups": {
-    "status": "predicted",
-    "source": "Squawka predicted XIs, 18 Dec",
+    "status": "confirmed",
+    "source": "Confirmed XIs: Sports Mole, This Is Anfield, 19 Dec ~10 PM IST. Shirt numbers not published there; formations read from listed positions.",
     "home": {
      "formation": "4-2-3-1",
      "rows": [
@@ -1674,7 +1674,7 @@
         "name": "Araujo"
        },
        {
-        "name": "Gomez"
+        "name": "Szoboszlai"
        }
       ],
       [
@@ -1682,7 +1682,7 @@
         "name": "Nyoni"
        },
        {
-        "name": "Szoboszlai"
+        "name": "Mac Allister"
        }
       ],
       [
@@ -1693,7 +1693,7 @@
         "name": "Wirtz"
        },
        {
-        "name": "Victor Munoz"
+        "name": "Barcola"
        }
       ],
       [
@@ -1716,10 +1716,10 @@
         "name": "Robertson"
        },
        {
-        "name": "van de Ven"
+        "name": "Van de Ven"
        },
        {
-        "name": "Adarabioyo"
+        "name": "Van Hecke"
        },
        {
         "name": "Porro"
@@ -1727,15 +1727,15 @@
       ],
       [
        {
-        "name": "Bentancur"
+        "name": "Fernandes"
        },
        {
-        "name": "Gray"
+        "name": "Tonali"
        }
       ],
       [
        {
-        "name": "Williams-Barnett"
+        "name": "Tel"
        },
        {
         "name": "Maddison"
@@ -1751,7 +1751,8 @@
       ]
      ]
     }
-   }
+   },
+   "refreshed": "2026-12-19 22:35 IST"
   },
   {
    "id": "2026-12-19-osasuna-villarreal",
@@ -1811,7 +1812,7 @@
    },
    "injuries": {
     "home": "Not found.",
-    "away": "Not found."
+    "away": "Meyer starts in goal. Not found."
    },
    "style": {
     "home": "xG 2.6 for, 1.7 against; 14 shots for, 11 against.",
@@ -1831,7 +1832,104 @@
    },
    "live": null,
    "score": null,
-   "league": "bundesliga"
+   "league": "bundesliga",
+   "lineups": {
+    "status": "confirmed",
+    "source": "Confirmed XIs: WhoScored, 19 Dec. Shirt numbers not published there.",
+    "home": {
+     "formation": "4-3-3",
+     "rows": [
+      [
+       {
+        "name": "Vandevoordt"
+       }
+      ],
+      [
+       {
+        "name": "Raum"
+       },
+       {
+        "name": "Lukeba"
+       },
+       {
+        "name": "Orban"
+       },
+       {
+        "name": "Henrichs"
+       }
+      ],
+      [
+       {
+        "name": "Baumgartner"
+       },
+       {
+        "name": "El Aynaoui"
+       },
+       {
+        "name": "Banzuzi"
+       }
+      ],
+      [
+       {
+        "name": "Nusa"
+       },
+       {
+        "name": "Nkunku"
+       },
+       {
+        "name": "Gruda"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "3-5-2",
+     "rows": [
+      [
+       {
+        "name": "Meyer"
+       }
+      ],
+      [
+       {
+        "name": "Gadou"
+       },
+       {
+        "name": "Schlotterbeck"
+       },
+       {
+        "name": "Anton"
+       }
+      ],
+      [
+       {
+        "name": "Beier"
+       },
+       {
+        "name": "Bellingham"
+       },
+       {
+        "name": "Veerman"
+       },
+       {
+        "name": "Chukwuemeka"
+       },
+       {
+        "name": "Ryerson"
+       }
+      ],
+      [
+       {
+        "name": "Fabio Silva"
+       },
+       {
+        "name": "Guirassy"
+       }
+      ]
+     ]
+    }
+   },
+   "refreshed": "2026-12-19 22:35 IST"
   },
   {
    "id": "2026-12-19-fortuna-sparta",
@@ -2768,6 +2866,51 @@
    "score": "4-0",
    "status": "FT",
    "note": "Sources: Fox Sports, La Nacion"
+  },
+  "2026-12-19-sassuolo-parma": {
+   "home": "Sassuolo",
+   "away": "Parma",
+   "comp": "Serie A",
+   "date": "2026-12-19",
+   "score": "4-1",
+   "status": "FT",
+   "note": "Sources: 365Scores, TuttoMercatoWeb."
+  },
+  "2026-12-19-leverkusen-frankfurt": {
+   "home": "Leverkusen",
+   "away": "Eintracht Frankfurt",
+   "comp": "Bundesliga",
+   "date": "2026-12-19",
+   "score": "4-1",
+   "status": "FT",
+   "note": "Sources: dpa via news.de, ad-hoc-news."
+  },
+  "2026-12-19-augsburg-paderborn": {
+   "home": "Augsburg",
+   "away": "Paderborn",
+   "comp": "Bundesliga",
+   "date": "2026-12-19",
+   "score": "3-2",
+   "status": "FT",
+   "note": "Sources: dpa via news.de, Bundesliga.com."
+  },
+  "2026-12-19-mainz-koln": {
+   "home": "Mainz",
+   "away": "Koln",
+   "comp": "Bundesliga",
+   "date": "2026-12-19",
+   "score": "2-2",
+   "status": "FT",
+   "note": "Sources: dpa via news.de, fussballnationalmannschaft.net."
+  },
+  "2026-12-19-elversberg-hamburg": {
+   "home": "Elversberg",
+   "away": "Hamburger SV",
+   "comp": "Bundesliga",
+   "date": "2026-12-19",
+   "score": "1-1",
+   "status": "FT",
+   "note": "Sources: dpa via news.de, fussballnationalmannschaft.net."
   }
  }
 }
