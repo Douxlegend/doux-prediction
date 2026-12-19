@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-20 00:35 IST",
+ "updated": "2026-12-20 01:35 IST",
  "prematch_updated": "2026-12-20 00:35 IST",
  "date": "2026-12-19",
  "day_title": "Saturday 19 Dec: Liverpool v Spurs, Leipzig v Dortmund, Roma v Juventus, Barcelona v Real Sociedad",
@@ -1461,11 +1461,11 @@
     "away": null
    },
    "live": {
-    "status": "LIVE",
-    "minute": 89,
+    "status": "FT",
+    "minute": 90,
     "score": "1-1",
-    "updated": "2026-12-20 00:35 IST",
-    "note": "Pulisic 40'; Nico Paz 62' (Como). Seen at 89', final not yet confirmed. Source: liveresult.ru."
+    "updated": "2026-12-20 01:35 IST",
+    "note": "Pulisic 40'; Nico Paz 62' (Como). Sources: livesport.ru, sportarena.ua."
    },
    "score": "1-0",
    "league": "seriea",
@@ -1608,11 +1608,11 @@
     "away": null
    },
    "live": {
-    "status": "LIVE",
-    "minute": 79,
-    "score": "2-3",
-    "updated": "2026-12-20 00:35 IST",
-    "note": "1-1 at half-time. Seen at 79'. Source: YSScores."
+    "status": "FT",
+    "minute": 90,
+    "score": "3-3",
+    "updated": "2026-12-20 01:35 IST",
+    "note": "Ouattara ~32', Akinsola early 2nd half, Kakou 90+3' (Cercle); Ake ~45', Hedl twice before 60' (Zulte). Late Zulte goal ruled out by VAR. Sources: Voetbalkrant, VoetbalNieuws."
    },
    "score": null,
    "league": "belgian"
@@ -1662,11 +1662,11 @@
     "away": null
    },
    "live": {
-    "status": "LIVE",
-    "minute": 66,
-    "score": "1-1",
-    "updated": "2026-12-20 00:35 IST",
-    "note": "Gakpo 37'; Maddison 55' (Spurs). Seen at 66'. Sources: liveresult.ru, sport.ua."
+    "status": "FT",
+    "minute": 90,
+    "score": "2-1",
+    "updated": "2026-12-20 01:35 IST",
+    "note": "Gakpo 37', 83'; Maddison 55' (Spurs). Sources: livesport.ru, sportarena.ua."
    },
    "score": "0-0",
    "league": "epl",
@@ -1809,11 +1809,11 @@
     "away": null
    },
    "live": {
-    "status": "LIVE",
-    "minute": 59,
+    "status": "FT",
+    "minute": 90,
     "score": "1-3",
-    "updated": "2026-12-20 00:35 IST",
-    "note": "Oroz 5'; Carlos Romero 8', Mikautadze 31', 35' (Villarreal). Boyomo (Osasuna) sent off 45+5'. Seen at 59'. Source: Bookmaker Ratings."
+    "updated": "2026-12-20 01:35 IST",
+    "note": "Oroz 5'; Carlos Romero 8', Mikautadze 31', 35' (Villarreal). Boyomo (Osasuna) sent off 45+5'. Sources: allsport-news, Sport-Express."
    },
    "score": "1-1",
    "league": "laliga"
@@ -1855,11 +1855,11 @@
     "away": null
    },
    "live": {
-    "status": "LIVE",
-    "minute": 62,
-    "score": "1-0",
-    "updated": "2026-12-20 00:35 IST",
-    "note": "Nkunku 10'. Anton (Dortmund) sent off 36'. Seen at 62'. Sources: liveresult.ru, livesport.ru."
+    "status": "FT",
+    "minute": 90,
+    "score": "2-0",
+    "updated": "2026-12-20 01:35 IST",
+    "note": "Nkunku 10', 81'. Dortmund red cards: Anton 36', Ryerson 79' (second yellow). Sources: livesport.ru, sport.ua."
    },
    "score": "1-0",
    "league": "bundesliga",
@@ -1998,11 +1998,11 @@
     "away": null
    },
    "live": {
-    "status": "LIVE",
-    "minute": null,
-    "score": "1-0",
-    "updated": "2026-12-20 00:35 IST",
-    "note": "Van Ottele 36'. Minute not shown. Source: AjaxShowtime."
+    "status": "FT",
+    "minute": 90,
+    "score": "1-2",
+    "updated": "2026-12-20 01:35 IST",
+    "note": "Van Ottele 36' (Fortuna); Zonneveld pen 64', Mito 78' (Sparta). Sources: AjaxShowtime, VI."
    },
    "score": null,
    "league": "eredivisie"
@@ -2043,7 +2043,13 @@
     "home": null,
     "away": null
    },
-   "live": null,
+   "live": {
+    "status": "LIVE",
+    "minute": 84,
+    "score": "0-0",
+    "updated": "2026-12-20 01:35 IST",
+    "note": "Seen at 84', no goals. Final not yet confirmed. Source: ESPN."
+   },
    "score": null,
    "league": "primeira"
   },
@@ -2083,7 +2089,13 @@
     "home": null,
     "away": null
    },
-   "live": null,
+   "live": {
+    "status": "LIVE",
+    "minute": 5,
+    "score": "0-0",
+    "updated": "2026-12-20 01:35 IST",
+    "note": "Seen at 5'. Source: livesport.ru."
+   },
    "score": null,
    "league": "seriea",
    "lineups": {
@@ -2310,7 +2322,106 @@
    },
    "live": null,
    "score": null,
-   "league": "laliga"
+   "league": "laliga",
+   "lineups": {
+    "status": "confirmed",
+    "source": "Official XIs via Sports.ru, 20 Dec ~1:25 AM IST. Shirt numbers not published there; positions within lines are approximate.",
+    "home": {
+     "formation": "4-3-3",
+     "rows": [
+      [
+       {
+        "name": "Joan Garcia"
+       }
+      ],
+      [
+       {
+        "name": "Kounde"
+       },
+       {
+        "name": "Cubarsi"
+       },
+       {
+        "name": "Eric Garcia"
+       },
+       {
+        "name": "Gerard Martin"
+       }
+      ],
+      [
+       {
+        "name": "Fermin Lopez"
+       },
+       {
+        "name": "Rodri"
+       },
+       {
+        "name": "Olmo"
+       }
+      ],
+      [
+       {
+        "name": "Raphinha"
+       },
+       {
+        "name": "Gordon"
+       },
+       {
+        "name": "Adeyemi"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Remiro"
+       }
+      ],
+      [
+       {
+        "name": "Fort"
+       },
+       {
+        "name": "Jon Martin"
+       },
+       {
+        "name": "Sarr"
+       },
+       {
+        "name": "Sergio Gomez"
+       }
+      ],
+      [
+       {
+        "name": "Turrientes"
+       },
+       {
+        "name": "Gorrotxategi"
+       }
+      ],
+      [
+       {
+        "name": "Guedes"
+       },
+       {
+        "name": "Sucic"
+       },
+       {
+        "name": "Kubo"
+       }
+      ],
+      [
+       {
+        "name": "Oyarzabal"
+       }
+      ]
+     ]
+    }
+   },
+   "refreshed": "2026-12-20 01:25 IST (odds from 18 Dec)"
   },
   {
    "id": "2026-12-19-utrecht-heerenveen",
@@ -2369,8 +2480,8 @@
     "away": "French champions."
    },
    "injuries": {
-    "home": "Not found.",
-    "away": "Not found."
+    "home": "XI: Gueguen; Ettori, Jacob, David, Dagorn, Vardin, Da Silva, Diao, Uguen (c), Mourdi, Lungituka (PSG official site).",
+    "away": "XI: Chevalier; Boly, Zabarnyi, Hernandez, Digne, Zaire-Emery (c), Beraldo, Dro, Ndjantou, Akliouche, Godts (PSG official site). Formation not given."
    },
    "style": {
     "home": "Not found.",
@@ -2390,7 +2501,8 @@
    },
    "live": null,
    "score": null,
-   "league": "cups"
+   "league": "cups",
+   "refreshed": "2026-12-20 01:25 IST (XIs named, formation not given)"
   },
   {
    "id": "2026-12-19-arouca-casapia",
@@ -3102,6 +3214,60 @@
    "score": "1-3",
    "status": "FT",
    "note": "Sources: sport.ua, Voetbalprimeur"
+  },
+  "2026-12-19-liverpool-tottenham": {
+   "home": "Liverpool",
+   "away": "Tottenham",
+   "comp": "Premier League",
+   "date": "2026-12-19",
+   "score": "2-1",
+   "status": "FT",
+   "note": "Sources: livesport.ru, sportarena.ua"
+  },
+  "2026-12-19-leipzig-dortmund": {
+   "home": "RB Leipzig",
+   "away": "Dortmund",
+   "comp": "Bundesliga",
+   "date": "2026-12-19",
+   "score": "2-0",
+   "status": "FT",
+   "note": "Sources: livesport.ru, sport.ua"
+  },
+  "2026-12-19-milan-como": {
+   "home": "Milan",
+   "away": "Como",
+   "comp": "Serie A",
+   "date": "2026-12-19",
+   "score": "1-1",
+   "status": "FT",
+   "note": "Sources: livesport.ru, sportarena.ua"
+  },
+  "2026-12-19-osasuna-villarreal": {
+   "home": "Osasuna",
+   "away": "Villarreal",
+   "comp": "La Liga",
+   "date": "2026-12-19",
+   "score": "1-3",
+   "status": "FT",
+   "note": "Sources: allsport-news, Sport-Express"
+  },
+  "2026-12-19-cercle-zulte": {
+   "home": "Cercle Brugge",
+   "away": "Zulte Waregem",
+   "comp": "Belgian Pro League",
+   "date": "2026-12-19",
+   "score": "3-3",
+   "status": "FT",
+   "note": "Sources: Voetbalkrant, VoetbalNieuws"
+  },
+  "2026-12-19-fortuna-sparta": {
+   "home": "Fortuna Sittard",
+   "away": "Sparta Rotterdam",
+   "comp": "Eredivisie",
+   "date": "2026-12-19",
+   "score": "1-2",
+   "status": "FT",
+   "note": "Sources: AjaxShowtime, VI"
   }
  }
 }
