@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-19 17:30 IST",
- "prematch_updated": "2026-12-19 17:30 IST",
+ "updated": "2026-12-19 18:25 IST",
+ "prematch_updated": "2026-12-19 18:25 IST",
  "date": "2026-12-19",
  "day_title": "Saturday 19 Dec: Liverpool v Spurs, Leipzig v Dortmund, Roma v Juventus, Barcelona v Real Sociedad",
  "day_note": "Games run from 6:00 PM tonight to 2:00 AM India time: five Premier League games, four in La Liga, three in Serie A, five in the Bundesliga, plus Eredivisie, Belgian and Portuguese games and PSG in the French Cup. No Ligue 1 until January. Chelsea v Villa is on Monday. Odds were read on 18 Dec; check them again before you bet. Yesterday's final scores are in the results list.",
@@ -50,7 +50,13 @@
     "home": null,
     "away": null
    },
-   "live": null,
+   "live": {
+    "status": "LIVE",
+    "minute": 21,
+    "score": "1-0",
+    "updated": "2026-12-19 18:22 IST",
+    "note": "Ouattara 4' (Sky Sports, Brentford FC)"
+   },
    "score": null,
    "league": "epl",
    "lineups": {
@@ -195,8 +201,8 @@
    "score": null,
    "league": "laliga",
    "lineups": {
-    "status": "predicted",
-    "source": "WhoScored predicted XIs, 19 Dec (official XIs not out at 5:30 PM IST)",
+    "status": "confirmed",
+    "source": "Confirmed XIs: WhoScored, Comuniate (club posts), 19 Dec 6:25 PM IST",
     "home": {
      "formation": "4-2-3-1",
      "rows": [
@@ -224,7 +230,7 @@
         "name": "Agoume"
        },
        {
-        "name": "Kochorashvili"
+        "name": "Fofana"
        }
       ],
       [
@@ -232,7 +238,7 @@
         "name": "Correia"
        },
        {
-        "name": "Fofana"
+        "name": "Guridi"
        },
        {
         "name": "Vargas"
@@ -240,7 +246,7 @@
       ],
       [
        {
-        "name": "Stassin"
+        "name": "Ure"
        }
       ]
      ]
@@ -255,7 +261,7 @@
       ],
       [
        {
-        "name": "Aaron Martin"
+        "name": "Belocian"
        },
        {
         "name": "Facu Gonzalez"
@@ -269,7 +275,7 @@
       ],
       [
        {
-        "name": "Prati"
+        "name": "Ivan Martin"
        },
        {
         "name": "Almeida"
@@ -294,7 +300,7 @@
      ]
     }
    },
-   "refreshed": "2026-12-19 17:30 IST (team news; official XIs not yet out)"
+   "refreshed": "2026-12-19 18:25 IST"
   },
   {
    "id": "2026-12-19-sassuolo-parma",
@@ -313,8 +319,8 @@
     "away": "18th, 11 pts."
    },
    "injuries": {
-    "home": "Not found.",
-    "away": "Not found."
+    "home": "Out: Adzic, Kone, Boloca, Leysen. Bowie back from a one-match ban.",
+    "away": "Suspended: Fabbian. Out: Diego Carlos (thigh)."
    },
    "style": {
     "home": "xG 1.2 for, 2.0 against; 10 shots for, 12 against.",
@@ -326,6 +332,10 @@
     {
      "name": "KickOff (kickoff.co.uk)",
      "url": "https://www.kickoff.co.uk/italian-serie-a-predictions-stats-odds/sassuolo-vs-parma/"
+    },
+    {
+     "name": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/sassuolo/preview/sassuolo-vs-parma-prediction-team-news-lineups_611375.html"
     }
    ],
    "colors": {
@@ -334,7 +344,104 @@
    },
    "live": null,
    "score": null,
-   "league": "seriea"
+   "league": "seriea",
+   "lineups": {
+    "status": "predicted",
+    "source": "Sports Mole predicted XIs, 19 Dec (official XIs not out at 6:25 PM IST)",
+    "home": {
+     "formation": "4-3-3",
+     "rows": [
+      [
+       {
+        "name": "Muric"
+       }
+      ],
+      [
+       {
+        "name": "Doig"
+       },
+       {
+        "name": "Caleta-Car"
+       },
+       {
+        "name": "Idzes"
+       },
+       {
+        "name": "Van der Brempt"
+       }
+      ],
+      [
+       {
+        "name": "Sulemana"
+       },
+       {
+        "name": "Matic"
+       },
+       {
+        "name": "Thorstvedt"
+       }
+      ],
+      [
+       {
+        "name": "Lauriente"
+       },
+       {
+        "name": "Esposito"
+       },
+       {
+        "name": "Berardi"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "3-5-2",
+     "rows": [
+      [
+       {
+        "name": "Daffara"
+       }
+      ],
+      [
+       {
+        "name": "Ndiaye"
+       },
+       {
+        "name": "Troilo"
+       },
+       {
+        "name": "Delprato"
+       }
+      ],
+      [
+       {
+        "name": "Valeri"
+       },
+       {
+        "name": "Bernabe"
+       },
+       {
+        "name": "Nicolussi Caviglia"
+       },
+       {
+        "name": "Keita"
+       },
+       {
+        "name": "Britschgi"
+       }
+      ],
+      [
+       {
+        "name": "Elphege"
+       },
+       {
+        "name": "Romero"
+       }
+      ]
+     ]
+    }
+   },
+   "refreshed": "2026-12-19 18:25 IST (team news; official XIs not yet out)"
   },
   {
    "id": "2026-12-19-leverkusen-frankfurt",
