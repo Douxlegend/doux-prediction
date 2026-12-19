@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-19 09:20 IST",
- "prematch_updated": "2026-12-19 09:20 IST",
+ "updated": "2026-12-19 17:30 IST",
+ "prematch_updated": "2026-12-19 17:30 IST",
  "date": "2026-12-19",
  "day_title": "Saturday 19 Dec: Liverpool v Spurs, Leipzig v Dortmund, Roma v Juventus, Barcelona v Real Sociedad",
  "day_note": "Games run from 6:00 PM tonight to 2:00 AM India time: five Premier League games, four in La Liga, three in Serie A, five in the Bundesliga, plus Eredivisie, Belgian and Portuguese games and PSG in the French Cup. No Ligue 1 until January. Chelsea v Villa is on Monday. Odds were read on 18 Dec; check them again before you bet. Yesterday's final scores are in the results list.",
@@ -23,8 +23,8 @@
     "away": "9th, 22 pts (6W 4D 5L). Won 3-0 at Ipswich, lost 1-0 at home to Sunderland."
    },
    "injuries": {
-    "home": "Out: Henry, Hickey, Wilson, Collins, Schuster. Doubts: Ajer, Furo.",
-    "away": "Out: Livramento, Jaouen. Suspended: Dedic. Doubts: Willock, Elanga (illness)."
+    "home": "Out: Henry, Hickey, Wilson, Collins, Schuster. Ajer back from illness and starts; Yarmoliuk on the bench.",
+    "away": "Out: Livramento, Jaouen. Suspended: Dedic. Elanga and Willock back from illness, on the bench. Unchanged XI from the 3-0 win at Ipswich."
    },
    "style": {
     "home": "xG 1.7 for, 1.8 against; 9 shots for, 11 against a game.",
@@ -54,8 +54,8 @@
    "score": null,
    "league": "epl",
    "lineups": {
-    "status": "predicted",
-    "source": "Squawka predicted XIs, 18 Dec",
+    "status": "confirmed",
+    "source": "Confirmed XIs: West London Sport, NUFC Blog, 19 Dec 5:25 PM IST",
     "home": {
      "formation": "4-2-3-1",
      "rows": [
@@ -69,7 +69,7 @@
         "name": "Lewis-Potter"
        },
        {
-        "name": "Janelt"
+        "name": "Ajer"
        },
        {
         "name": "van den Berg"
@@ -83,7 +83,7 @@
         "name": "Sangare"
        },
        {
-        "name": "Ajer"
+        "name": "Janelt"
        }
       ],
       [
@@ -152,7 +152,8 @@
       ]
      ]
     }
-   }
+   },
+   "refreshed": "2026-12-19 17:30 IST"
   },
   {
    "id": "2026-12-19-sevilla-racing",
@@ -171,8 +172,8 @@
     "away": "10th, 21 pts from 16."
    },
    "injuries": {
-    "home": "Not found.",
-    "away": "Not found."
+    "home": "Out: Alfon Gonzalez, Peque Fernandez, Carmona, Sierra.",
+    "away": "Out: Mantilla, Andres Martin, Pablo Garcia, Pablo Ramon. Doubt: Gueye (hamstring)."
    },
    "style": {
     "home": "xG 1.4 for, 1.3 against; 10 shots for, 9 against.",
@@ -192,7 +193,108 @@
    },
    "live": null,
    "score": null,
-   "league": "laliga"
+   "league": "laliga",
+   "lineups": {
+    "status": "predicted",
+    "source": "WhoScored predicted XIs, 19 Dec (official XIs not out at 5:30 PM IST)",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Vlachodimos"
+       }
+      ],
+      [
+       {
+        "name": "Suazo"
+       },
+       {
+        "name": "Kike Salas"
+       },
+       {
+        "name": "Castrin"
+       },
+       {
+        "name": "Juan Iglesias"
+       }
+      ],
+      [
+       {
+        "name": "Agoume"
+       },
+       {
+        "name": "Kochorashvili"
+       }
+      ],
+      [
+       {
+        "name": "Correia"
+       },
+       {
+        "name": "Fofana"
+       },
+       {
+        "name": "Vargas"
+       }
+      ],
+      [
+       {
+        "name": "Stassin"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Agirrezabala"
+       }
+      ],
+      [
+       {
+        "name": "Aaron Martin"
+       },
+       {
+        "name": "Facu Gonzalez"
+       },
+       {
+        "name": "Pedro Felipe"
+       },
+       {
+        "name": "Salinas"
+       }
+      ],
+      [
+       {
+        "name": "Prati"
+       },
+       {
+        "name": "Almeida"
+       }
+      ],
+      [
+       {
+        "name": "Inigo Vicente"
+       },
+       {
+        "name": "Canales"
+       },
+       {
+        "name": "Luque"
+       }
+      ],
+      [
+       {
+        "name": "Zabiri"
+       }
+      ]
+     ]
+    }
+   },
+   "refreshed": "2026-12-19 17:30 IST (team news; official XIs not yet out)"
   },
   {
    "id": "2026-12-19-sassuolo-parma",
