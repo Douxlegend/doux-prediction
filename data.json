@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-20 01:35 IST",
+ "updated": "2026-12-20 02:30 IST",
  "prematch_updated": "2026-12-20 00:35 IST",
  "date": "2026-12-19",
  "day_title": "Saturday 19 Dec: Liverpool v Spurs, Leipzig v Dortmund, Roma v Juventus, Barcelona v Real Sociedad",
@@ -2044,11 +2044,11 @@
     "away": null
    },
    "live": {
-    "status": "LIVE",
-    "minute": 84,
-    "score": "0-0",
-    "updated": "2026-12-20 01:35 IST",
-    "note": "Seen at 84', no goals. Final not yet confirmed. Source: ESPN."
+    "status": "FT",
+    "minute": 90,
+    "score": "0-1",
+    "updated": "2026-12-20 02:30 IST",
+    "note": "Lausen 90+2' (Gil Vicente). Sources: SAPO, Dia de Jogo."
    },
    "score": null,
    "league": "primeira"
@@ -2091,10 +2091,10 @@
    },
    "live": {
     "status": "LIVE",
-    "minute": 5,
-    "score": "0-0",
-    "updated": "2026-12-20 01:35 IST",
-    "note": "Seen at 5'. Source: livesport.ru."
+    "minute": 49,
+    "score": "0-2",
+    "updated": "2026-12-20 02:30 IST",
+    "note": "Kolo Muani 18', Woltemade pen 42' (both Juventus). Seen at 49'. Sources: livesport.ru, liveresult.ru."
    },
    "score": null,
    "league": "seriea",
@@ -2236,7 +2236,13 @@
     "home": null,
     "away": null
    },
-   "live": null,
+   "live": {
+    "status": "LIVE",
+    "minute": 60,
+    "score": "1-1",
+    "updated": "2026-12-20 02:30 IST",
+    "note": "Amaro put Genk ahead; Charleroi equalised on the counter. Minute approximate, one source only. Source: Sporza live headlines."
+   },
    "score": null,
    "league": "belgian"
   },
@@ -2276,7 +2282,13 @@
     "home": null,
     "away": null
    },
-   "live": null,
+   "live": {
+    "status": "LIVE",
+    "minute": 45,
+    "score": "1-1",
+    "updated": "2026-12-20 02:30 IST",
+    "note": "Konadu (Lommel); La Louviere equalised just before half-time. Seen at half-time, one source only. Source: Sporza live headlines."
+   },
    "score": null,
    "league": "belgian"
   },
@@ -2320,7 +2332,13 @@
     "home": null,
     "away": null
    },
-   "live": null,
+   "live": {
+    "status": "LIVE",
+    "minute": 45,
+    "score": "2-0",
+    "updated": "2026-12-20 02:30 IST",
+    "note": "Raphinha 1', 5'. Gerard Martin (Barcelona) sent off 38' after VAR. Seen at half-time. Sources: livesport.ru, liveresult.ru, VAVEL."
+   },
    "score": null,
    "league": "laliga",
    "lineups": {
@@ -2499,7 +2517,13 @@
     "home": null,
     "away": null
    },
-   "live": null,
+   "live": {
+    "status": "LIVE",
+    "minute": 45,
+    "score": "0-2",
+    "updated": "2026-12-20 02:30 IST",
+    "note": "Akliouche 15', 36' (PSG). Seen at half-time. Sources: Foot Mercato, Livefoot."
+   },
    "score": null,
    "league": "cups",
    "refreshed": "2026-12-20 01:25 IST (XIs named, formation not given)"
@@ -3268,6 +3292,15 @@
    "score": "1-2",
    "status": "FT",
    "note": "Sources: AjaxShowtime, VI"
+  },
+  "2026-12-19-alverca-gilvicente": {
+   "home": "Alverca",
+   "away": "Gil Vicente",
+   "comp": "Primeira Liga",
+   "date": "2026-12-19",
+   "score": "0-1",
+   "status": "FT",
+   "note": "Sources: SAPO, Dia de Jogo"
   }
  }
 }
