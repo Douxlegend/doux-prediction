@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-19 19:24 IST",
- "prematch_updated": "2026-12-19 18:25 IST",
+ "updated": "2026-12-19 20:35 IST",
+ "prematch_updated": "2026-12-19 20:35 IST",
  "date": "2026-12-19",
  "day_title": "Saturday 19 Dec: Liverpool v Spurs, Leipzig v Dortmund, Roma v Juventus, Barcelona v Real Sociedad",
  "day_note": "Games run from 6:00 PM tonight to 2:00 AM India time: five Premier League games, four in La Liga, three in Serie A, five in the Bundesliga, plus Eredivisie, Belgian and Portuguese games and PSG in the French Cup. No Ligue 1 until January. Chelsea v Villa is on Monday. Odds were read on 18 Dec; check them again before you bet. Yesterday's final scores are in the results list.",
@@ -51,13 +51,13 @@
     "away": null
    },
    "live": {
-    "status": "LIVE",
-    "minute": 53,
-    "score": "1-3",
-    "updated": "2026-12-19 19:24 IST",
-    "note": "Ouattara 4'; Barnes 34', 51', Joelinton 47'. Brentford down to 10 after Kelleher's red card (~31'). Score from Brentford FC live page at 53'; Newcastle site had 1-1 at HT. VAVEL headline since shows 1-4, not yet confirmed by a second source."
+    "status": "FT",
+    "minute": 90,
+    "score": "1-4",
+    "updated": "2026-12-19 20:35 IST",
+    "note": "Ouattara 4'; Barnes 34', 51', Joelinton 47', Fernandez-Pardo 57'. Kelleher sent off ~31'. Sources: Brentford FC, Flashscore."
    },
-   "score": null,
+   "score": "1-4",
    "league": "epl",
    "lineups": {
     "status": "confirmed",
@@ -348,7 +348,13 @@
     "home": null,
     "away": null
    },
-   "live": null,
+   "live": {
+    "status": "LIVE",
+    "minute": 44,
+    "score": "0-1",
+    "updated": "2026-12-19 20:35 IST",
+    "note": "Valeri 40'. Sources: Sky Sport, Calciomercato."
+   },
    "score": null,
    "league": "seriea",
    "lineups": {
@@ -485,7 +491,13 @@
     "home": null,
     "away": null
    },
-   "live": null,
+   "live": {
+    "status": "LIVE",
+    "minute": 22,
+    "score": "1-0",
+    "updated": "2026-12-19 20:35 IST",
+    "note": "Moreira 11'. One source (t-online), around 22'; not yet confirmed by a second."
+   },
    "score": null,
    "league": "bundesliga"
   },
@@ -525,7 +537,13 @@
     "home": null,
     "away": null
    },
-   "live": null,
+   "live": {
+    "status": "LIVE",
+    "minute": null,
+    "score": "0-1",
+    "updated": "2026-12-19 20:35 IST",
+    "note": "One source (t-online), around 22'; not yet confirmed by a second."
+   },
    "score": null,
    "league": "bundesliga",
    "lineups": {
@@ -666,7 +684,13 @@
     "home": null,
     "away": null
    },
-   "live": null,
+   "live": {
+    "status": "LIVE",
+    "minute": 22,
+    "score": "2-1",
+    "updated": "2026-12-19 20:35 IST",
+    "note": "One source (t-online), around 22'; not yet confirmed by a second."
+   },
    "score": null,
    "league": "bundesliga",
    "lineups": {
@@ -805,7 +829,13 @@
     "home": null,
     "away": null
    },
-   "live": null,
+   "live": {
+    "status": "LIVE",
+    "minute": 22,
+    "score": "0-0",
+    "updated": "2026-12-19 20:35 IST",
+    "note": "One source (t-online), around 22'; not yet confirmed by a second."
+   },
    "score": null,
    "league": "bundesliga"
   },
@@ -853,8 +883,8 @@
    "score": null,
    "league": "epl",
    "lineups": {
-    "status": "predicted",
-    "source": "Squawka predicted XIs, 18 Dec",
+    "status": "confirmed",
+    "source": "Confirmed XIs: WhoScored, 19 Dec",
     "home": {
      "formation": "4-2-3-1",
      "rows": [
@@ -865,16 +895,16 @@
       ],
       [
        {
-        "name": "Truffert"
-       },
-       {
-        "name": "Silva"
+        "name": "Smith"
        },
        {
         "name": "Hill"
        },
        {
-        "name": "Smith"
+        "name": "A. Silva"
+       },
+       {
+        "name": "Truffert"
        }
       ],
       [
@@ -893,7 +923,7 @@
         "name": "Kluivert"
        },
        {
-        "name": "Rayan"
+        "name": "Adli"
        }
       ],
       [
@@ -913,10 +943,10 @@
       ],
       [
        {
-        "name": "Mfuni"
+        "name": "Pinnock"
        },
        {
-        "name": "Pinnock"
+        "name": "Amenda"
        },
        {
         "name": "B. Thomas"
@@ -924,24 +954,24 @@
       ],
       [
        {
-        "name": "Dasilva"
+        "name": "van Ewijk"
        },
        {
-        "name": "Hamer"
+        "name": "Yirenkyi"
        },
        {
         "name": "Torp"
        },
        {
-        "name": "van Ewijk"
+        "name": "Mfuni"
        }
       ],
       [
        {
-        "name": "Rudoni"
+        "name": "Hamer"
        },
        {
-        "name": "Sakamoto"
+        "name": "Rudoni"
        }
       ],
       [
@@ -951,7 +981,8 @@
       ]
      ]
     }
-   }
+   },
+   "refreshed": "2026-12-19 20:35 IST"
   },
   {
    "id": "2026-12-19-leeds-fulham",
@@ -991,7 +1022,108 @@
    },
    "live": null,
    "score": null,
-   "league": "epl"
+   "league": "epl",
+   "lineups": {
+    "status": "confirmed",
+    "source": "Confirmed XIs: WhoScored, 19 Dec",
+    "home": {
+     "formation": "3-4-2-1",
+     "rows": [
+      [
+       {
+        "name": "Trafford"
+       }
+      ],
+      [
+       {
+        "name": "Elvedi"
+       },
+       {
+        "name": "Muharemovic"
+       },
+       {
+        "name": "Justin"
+       }
+      ],
+      [
+       {
+        "name": "Bogle"
+       },
+       {
+        "name": "Ampadu"
+       },
+       {
+        "name": "Tanaka"
+       },
+       {
+        "name": "Gudmundsson"
+       }
+      ],
+      [
+       {
+        "name": "Wilson"
+       },
+       {
+        "name": "Longstaff"
+       }
+      ],
+      [
+       {
+        "name": "Calvert-Lewin"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Leno"
+       }
+      ],
+      [
+       {
+        "name": "Tete"
+       },
+       {
+        "name": "Affengruber"
+       },
+       {
+        "name": "Bassey"
+       },
+       {
+        "name": "Robinson"
+       }
+      ],
+      [
+       {
+        "name": "Charles"
+       },
+       {
+        "name": "Berge"
+       }
+      ],
+      [
+       {
+        "name": "Castagne"
+       },
+       {
+        "name": "Cairney"
+       },
+       {
+        "name": "Iwobi"
+       }
+      ],
+      [
+       {
+        "name": "Muniz"
+       }
+      ]
+     ]
+    }
+   },
+   "refreshed": "2026-12-19 20:35 IST"
   },
   {
    "id": "2026-12-19-mancity-hull",
@@ -1010,8 +1142,8 @@
     "away": "6th, 24 pts. Unbeaten in 5: beat Spurs 2-0, won 2-0 at Bournemouth."
    },
    "injuries": {
-    "home": "No new problems reported.",
-    "away": "Out: Iroegbunam, Matazo, Stroud, Morita, Targett, Vaz. Doubt: Gelhardt."
+    "home": "Foden and Semenyo on the bench. XI: Donnarumma; Dias, Anderson, Guehi, Khusanov, Gvardiol, Enzo Fernandez, Ndiaye, Cherki, Doku; Haaland (WhoScored).",
+    "away": "Butland and Gelhardt on the bench. XI: Tzolakis; Egan, Ajayi, Coyle, Norton-Cuffy, Slater, Gourna-Douath, Mendy, Crooks, Thomas, Belloumi (WhoScored)."
    },
    "style": {
     "home": "xG 1.9 for, 1.2 against; 10 shots for, 8 against.",
@@ -1133,7 +1265,8 @@
       ]
      ]
     }
-   }
+   },
+   "refreshed": "2026-12-19 20:35 IST (XIs named, positions not confirmed)"
   },
   {
    "id": "2026-12-19-beveren-mechelen",
@@ -2480,6 +2613,15 @@
    "score": "1-2",
    "status": "FT",
    "note": "Ben Old scored the winner. Sources: ICI, Footeo"
+  },
+  "2026-12-19-brentford-newcastle": {
+   "home": "Brentford",
+   "away": "Newcastle",
+   "comp": "Premier League",
+   "date": "2026-12-19",
+   "score": "1-4",
+   "status": "FT",
+   "note": "Sources: Brentford FC, Flashscore"
   }
  }
 }
