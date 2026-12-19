@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-19 18:25 IST",
+ "updated": "2026-12-19 19:24 IST",
  "prematch_updated": "2026-12-19 18:25 IST",
  "date": "2026-12-19",
  "day_title": "Saturday 19 Dec: Liverpool v Spurs, Leipzig v Dortmund, Roma v Juventus, Barcelona v Real Sociedad",
@@ -52,10 +52,10 @@
    },
    "live": {
     "status": "LIVE",
-    "minute": 21,
-    "score": "1-0",
-    "updated": "2026-12-19 18:22 IST",
-    "note": "Ouattara 4' (Sky Sports, Brentford FC)"
+    "minute": 53,
+    "score": "1-3",
+    "updated": "2026-12-19 19:24 IST",
+    "note": "Ouattara 4'; Barnes 34', 51', Joelinton 47'. Brentford down to 10 after Kelleher's red card (~31'). Score from Brentford FC live page at 53'; Newcastle site had 1-1 at HT. VAVEL headline since shows 1-4, not yet confirmed by a second source."
    },
    "score": null,
    "league": "epl",
@@ -197,7 +197,13 @@
     "home": null,
     "away": null
    },
-   "live": null,
+   "live": {
+    "status": "LIVE",
+    "minute": null,
+    "score": "2-0",
+    "updated": "2026-12-19 19:24 IST",
+    "note": "Ure and Vargas scored (Flashscore headline); minute not confirmed. ESPN had 0-0 at 8'."
+   },
    "score": null,
    "league": "laliga",
    "lineups": {
@@ -346,8 +352,8 @@
    "score": null,
    "league": "seriea",
    "lineups": {
-    "status": "predicted",
-    "source": "Sports Mole predicted XIs, 19 Dec (official XIs not out at 6:25 PM IST)",
+    "status": "confirmed",
+    "source": "Official XIs: TuttoMercatoWeb, 19 Dec",
     "home": {
      "formation": "4-3-3",
      "rows": [
@@ -358,38 +364,38 @@
       ],
       [
        {
-        "name": "Doig"
-       },
-       {
-        "name": "Caleta-Car"
+        "name": "Van der Brempt"
        },
        {
         "name": "Idzes"
        },
        {
-        "name": "Van der Brempt"
+        "name": "Caleta-Car"
+       },
+       {
+        "name": "Obrador"
        }
       ],
       [
        {
-        "name": "Sulemana"
+        "name": "Thorstvedt"
        },
        {
         "name": "Matic"
        },
        {
-        "name": "Thorstvedt"
+        "name": "Sulemana"
        }
       ],
       [
        {
-        "name": "Lauriente"
+        "name": "Berardi"
        },
        {
         "name": "Esposito"
        },
        {
-        "name": "Berardi"
+        "name": "Lauriente"
        }
       ]
      ]
@@ -404,18 +410,18 @@
       ],
       [
        {
-        "name": "Ndiaye"
+        "name": "Delprato"
        },
        {
         "name": "Troilo"
        },
        {
-        "name": "Delprato"
+        "name": "Ndiaye"
        }
       ],
       [
        {
-        "name": "Valeri"
+        "name": "Almqvist"
        },
        {
         "name": "Bernabe"
@@ -427,21 +433,21 @@
         "name": "Keita"
        },
        {
-        "name": "Britschgi"
+        "name": "Valeri"
        }
       ],
       [
        {
-        "name": "Elphege"
+        "name": "Lontani"
        },
        {
-        "name": "Romero"
+        "name": "Elphege"
        }
       ]
      ]
     }
    },
-   "refreshed": "2026-12-19 18:25 IST (team news; official XIs not yet out)"
+   "refreshed": "2026-12-19 19:24 IST"
   },
   {
    "id": "2026-12-19-leverkusen-frankfurt",
@@ -521,7 +527,108 @@
    },
    "live": null,
    "score": null,
-   "league": "bundesliga"
+   "league": "bundesliga",
+   "lineups": {
+    "status": "confirmed",
+    "source": "Confirmed XIs: WhoScored, 19 Dec",
+    "home": {
+     "formation": "3-4-2-1",
+     "rows": [
+      [
+       {
+        "name": "Dahmen"
+       }
+      ],
+      [
+       {
+        "name": "Bah"
+       },
+       {
+        "name": "Keitel"
+       },
+       {
+        "name": "Brackelmann"
+       }
+      ],
+      [
+       {
+        "name": "Wolf"
+       },
+       {
+        "name": "Massengo"
+       },
+       {
+        "name": "Rieder"
+       },
+       {
+        "name": "Behrens"
+       }
+      ],
+      [
+       {
+        "name": "Claude-Maurice"
+       },
+       {
+        "name": "Kade"
+       }
+      ],
+      [
+       {
+        "name": "Gregoritsch"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "3-4-2-1",
+     "rows": [
+      [
+       {
+        "name": "Noll"
+       }
+      ],
+      [
+       {
+        "name": "Scheller"
+       },
+       {
+        "name": "Sticker"
+       },
+       {
+        "name": "Gotze"
+       }
+      ],
+      [
+       {
+        "name": "Baack"
+       },
+       {
+        "name": "ter Horst"
+       },
+       {
+        "name": "Castaneda"
+       },
+       {
+        "name": "Obermair"
+       }
+      ],
+      [
+       {
+        "name": "Marino"
+       },
+       {
+        "name": "Zeitler"
+       }
+      ],
+      [
+       {
+        "name": "Tigges"
+       }
+      ]
+     ]
+    }
+   },
+   "refreshed": "2026-12-19 19:24 IST"
   },
   {
    "id": "2026-12-19-mainz-koln",
@@ -561,7 +668,106 @@
    },
    "live": null,
    "score": null,
-   "league": "bundesliga"
+   "league": "bundesliga",
+   "lineups": {
+    "status": "predicted",
+    "source": "kicker expected XIs, 18 Dec (official XIs not found at 2026-12-19 19:24 IST)",
+    "home": {
+     "formation": "5-3-2",
+     "rows": [
+      [
+       {
+        "name": "Zentner"
+       }
+      ],
+      [
+       {
+        "name": "Caci"
+       },
+       {
+        "name": "da Costa"
+       },
+       {
+        "name": "Gruber"
+       },
+       {
+        "name": "Posch"
+       },
+       {
+        "name": "Widmer"
+       }
+      ],
+      [
+       {
+        "name": "Amiri"
+       },
+       {
+        "name": "Martel"
+       },
+       {
+        "name": "J.-S. Lee"
+       }
+      ],
+      [
+       {
+        "name": "Becker"
+       },
+       {
+        "name": "Tietz"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-2-2",
+     "rows": [
+      [
+       {
+        "name": "Zieler"
+       }
+      ],
+      [
+       {
+        "name": "Sosa"
+       },
+       {
+        "name": "Lochoshvili"
+       },
+       {
+        "name": "Simpson-Pusey"
+       },
+       {
+        "name": "Sebulonsen"
+       }
+      ],
+      [
+       {
+        "name": "Okon-Engstler"
+       },
+       {
+        "name": "Krauss"
+       }
+      ],
+      [
+       {
+        "name": "Maina"
+       },
+       {
+        "name": "Moore"
+       }
+      ],
+      [
+       {
+        "name": "Ache"
+       },
+       {
+        "name": "El Mala"
+       }
+      ]
+     ]
+    }
+   },
+   "refreshed": "2026-12-19 19:24 IST (expected XIs only)"
   },
   {
    "id": "2026-12-19-elversberg-hamburg",
