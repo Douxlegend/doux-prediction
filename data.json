@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-20 17:25 IST",
+ "updated": "2026-12-20 18:35 IST",
  "prematch_updated": "2026-12-20 09:15 IST",
  "date": "2026-12-20",
  "day_title": "Sunday 20 Dec: Arsenal v Man United, Atalanta v Napoli, Celta v Atletico, Deportivo v Real Madrid, Union SG v Brugge",
@@ -45,10 +45,10 @@
    "league": "eredivisie",
    "live": {
     "status": "LIVE",
-    "minute": "38'",
-    "score": "1-0",
-    "updated": "2026-12-20 17:25 IST",
-    "note": "Tadic 18'. Sources: NOS liveblog, Stadindex"
+    "minute": "77'",
+    "score": "3-0",
+    "updated": "2026-12-20 18:35 IST",
+    "note": "Tadic 18', Jamiru 73', Linssen 76'. ADO down to 10 (Kilo red card 36'). Sources: Sport.ua live, NOS liveblog (to half-time)"
    }
   },
   {
@@ -193,10 +193,10 @@
    "refreshed": "2026-12-20 16:25 IST",
    "live": {
     "status": "LIVE",
-    "minute": "25'",
-    "score": "1-0",
-    "updated": "2026-12-20 17:25 IST",
-    "note": "Pellegrino 12'. Sources: Firenze Viola Supersport live, Virgilio"
+    "minute": "59'",
+    "score": "1-1",
+    "updated": "2026-12-20 18:35 IST",
+    "note": "Pellegrino 12'; Darmian 51'. Sources: Sport.ua live, Virgilio, Firenze Viola"
    }
   },
   {
@@ -336,7 +336,14 @@
      ]
     }
    },
-   "refreshed": "2026-12-20 17:25 IST"
+   "refreshed": "2026-12-20 17:25 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": "19'",
+    "score": "0-0",
+    "updated": "2026-12-20 18:35 IST",
+    "note": "Sources: Sport.ua live, Walfoot live"
+   }
   },
   {
    "id": "2026-12-20-rayo-malaga",
@@ -882,7 +889,7 @@
    },
    "injuries": {
     "home": "Murillo suspended. Out: Savona, Dominguez, McAtee. Igor Jesus doubtful. Delap back.",
-    "away": "Out: Norgaard. Tarkowski back from ban."
+    "away": "Out: Norgaard. Tarkowski back from ban. Late news: Grealish dropped to the bench; Tyrique George starts."
    },
    "style": {
     "home": "15 scored, 20 conceded.",
@@ -903,7 +910,7 @@
    "league": "epl",
    "lineups": {
     "status": "probable",
-    "source": "Predicted XIs, Squawka, 19 Dec",
+    "source": "Everton XI confirmed (Inside Futbol, ToffeeWeb, 20 Dec 6:30 PM IST; Grealish on the bench, shape not given). Forest XI still predicted (Squawka, 19 Dec).",
     "home": {
      "formation": "3-4-2-1",
      "rows": [
@@ -984,7 +991,7 @@
       ],
       [
        {
-        "name": "Grealish"
+        "name": "George"
        },
        {
         "name": "Dewsbury-Hall"
@@ -1000,7 +1007,8 @@
       ]
      ]
     }
-   }
+   },
+   "refreshed": "2026-12-20 18:35 IST"
   },
   {
    "id": "2026-12-20-sunderland-palace",
