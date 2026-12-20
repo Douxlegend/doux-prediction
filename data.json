@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-21 00:30 IST",
+ "updated": "2026-12-21 01:25 IST",
  "prematch_updated": "2026-12-20 09:15 IST",
  "date": "2026-12-20",
  "day_title": "Sunday 20 Dec: Arsenal v Man United, Atalanta v Napoli, Celta v Atletico, Deportivo v Real Madrid, Union SG v Brugge",
@@ -2267,11 +2267,11 @@
    },
    "refreshed": "2026-12-20 22:24 IST",
    "live": {
-    "status": "LIVE",
-    "minute": "77'",
+    "status": "FT",
+    "minute": "90'",
     "score": "0-2",
-    "updated": "2026-12-21 00:30 IST",
-    "note": "Zarraga 68', Gueye 77' for Udinese. Final whistle not yet confirmed. Sources: ANSA, VAVEL Italia"
+    "updated": "2026-12-21 01:25 IST",
+    "note": "Zarraga 68', Gueye 77' for Udinese. Sources: ESPN, Goal.com Italia, Stadiosport"
    }
   },
   {
@@ -2409,11 +2409,11 @@
    },
    "refreshed": "2026-12-20 22:24 IST",
    "live": {
-    "status": "LIVE",
-    "minute": "22'",
-    "score": "0-0",
-    "updated": "2026-12-20 23:25 IST",
-    "note": "Sources: Sport.ua live, WhoScored live"
+    "status": "FT",
+    "minute": "90'",
+    "score": "2-0",
+    "updated": "2026-12-21 01:25 IST",
+    "note": "Toni Martinez, Boye. Sources: Sport.ua live, El Gol Digital, Scoremondo"
    }
   },
   {
@@ -2455,11 +2455,11 @@
    "league": "laliga",
    "refreshed": "2026-12-20 22:24 IST",
    "live": {
-    "status": "LIVE",
-    "minute": "22'",
-    "score": "0-0",
-    "updated": "2026-12-20 23:25 IST",
-    "note": "Sources: Sport.ua live, WhoScored live"
+    "status": "FT",
+    "minute": "90'",
+    "score": "1-0",
+    "updated": "2026-12-21 01:25 IST",
+    "note": "Unal penalty. Sources: Sport.ua live, Flashscore"
    }
   },
   {
@@ -2500,11 +2500,11 @@
    },
    "league": "belgian",
    "live": {
-    "status": "LIVE",
-    "minute": "21'",
-    "score": "1-0",
-    "updated": "2026-12-20 23:25 IST",
-    "note": "Sources: Sport.ua live, WhoScored live"
+    "status": "FT",
+    "minute": "90'",
+    "score": "2-2",
+    "updated": "2026-12-21 01:25 IST",
+    "note": "Tresoldi headed the Brugge equaliser. Sources: Sport.ua live, Voetbalkrant, Sporza, Walfoot"
    }
   },
   {
@@ -2543,7 +2543,14 @@
     "home": null,
     "away": null
    },
-   "league": "primeira"
+   "league": "primeira",
+   "live": {
+    "status": "LIVE",
+    "minute": "88'",
+    "score": "1-1",
+    "updated": "2026-12-21 01:25 IST",
+    "note": "Sources: Sport.ua live"
+   }
   },
   {
    "id": "2026-12-20-westerlo-gent",
@@ -2581,7 +2588,14 @@
     "home": null,
     "away": null
    },
-   "league": "belgian"
+   "league": "belgian",
+   "live": {
+    "status": "LIVE",
+    "minute": "76'",
+    "score": "3-0",
+    "updated": "2026-12-21 01:25 IST",
+    "note": "Sources: Sport.ua live"
+   }
   },
   {
    "id": "2026-12-20-schalke-gladbach",
@@ -2619,7 +2633,14 @@
     "home": null,
     "away": null
    },
-   "league": "bundesliga"
+   "league": "bundesliga",
+   "live": {
+    "status": "LIVE",
+    "minute": "63'",
+    "score": "1-1",
+    "updated": "2026-12-21 01:25 IST",
+    "note": "Sources: Sport.ua live"
+   }
   },
   {
    "id": "2026-12-20-psv-zwolle",
@@ -2657,7 +2678,14 @@
     "home": null,
     "away": null
    },
-   "league": "eredivisie"
+   "league": "eredivisie",
+   "live": {
+    "status": "HT",
+    "minute": "HT",
+    "score": "0-0",
+    "updated": "2026-12-21 01:25 IST",
+    "note": "Sources: Sport.ua live"
+   }
   },
   {
    "id": "2026-12-20-atalanta-napoli",
@@ -2798,7 +2826,14 @@
      ]
     }
    },
-   "refreshed": "2026-12-21 00:30 IST"
+   "refreshed": "2026-12-21 00:30 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": "5'",
+    "score": "0-0",
+    "updated": "2026-12-21 01:25 IST",
+    "note": "Sources: Sport.ua live"
+   }
   },
   {
    "id": "2026-12-20-deportivo-realmadrid",
@@ -2817,7 +2852,7 @@
     "away": "2nd, 40 pts (13W, 44-14). Four wins in last five."
    },
    "injuries": {
-    "home": "Out: Noe Carrillo, Bright Ede, Jose Maria Gimenez.",
+    "home": "Out: Noe Carrillo, Bright Ede, Jose Maria Gimenez. Late news: Villares starts in place of Casado.",
     "away": "Out: Huijsen, Asencio, Rodrygo. Mendy suspended. Late news: Vinicius on the bench."
    },
    "style": {
@@ -2838,8 +2873,8 @@
    },
    "league": "laliga",
    "lineups": {
-    "status": "probable",
-    "source": "Real Madrid XI official (madrid-barcelona.com, Defensa Central), 21 Dec 00:30 IST; Deportivo XI not yet confirmed. Predicted XIs, The Football Faithful, 19 Dec",
+    "status": "confirmed",
+    "source": "Official XIs via Comuniate, Defensa Central and madrid-barcelona.com, 21 Dec 01:25 IST",
     "home": {
      "formation": "4-4-2",
      "rows": [
@@ -2870,7 +2905,7 @@
         "name": "Amatucci"
        },
        {
-        "name": "Casado"
+        "name": "Villares"
        },
        {
         "name": "Mella"
@@ -2933,7 +2968,7 @@
      ]
     }
    },
-   "refreshed": "2026-12-21 00:30 IST"
+   "refreshed": "2026-12-21 01:25 IST"
   },
   {
    "id": "2026-12-20-lens-reipertswiller",
@@ -2971,7 +3006,108 @@
     "home": null,
     "away": null
    },
-   "league": "cups"
+   "league": "cups",
+   "lineups": {
+    "status": "probable",
+    "source": "Lens XI official, Reipertswiller XI expected (Befoot), 21 Dec 01:25 IST",
+    "home": {
+     "formation": "3-4-2-1",
+     "rows": [
+      [
+       {
+        "name": "Gorgelin"
+       }
+      ],
+      [
+       {
+        "name": "Gradit"
+       },
+       {
+        "name": "Baidoo"
+       },
+       {
+        "name": "Chavez"
+       }
+      ],
+      [
+       {
+        "name": "Aguilar"
+       },
+       {
+        "name": "Skoras"
+       },
+       {
+        "name": "Haidara"
+       },
+       {
+        "name": "Cuisance"
+       }
+      ],
+      [
+       {
+        "name": "Mesloub"
+       },
+       {
+        "name": "Sotoca"
+       }
+      ],
+      [
+       {
+        "name": "Sima"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Heinemann"
+       }
+      ],
+      [
+       {
+        "name": "Banfi"
+       },
+       {
+        "name": "Falk"
+       },
+       {
+        "name": "Durand"
+       },
+       {
+        "name": "Reeb"
+       }
+      ],
+      [
+       {
+        "name": "Zerbini"
+       },
+       {
+        "name": "Rosenfelder"
+       }
+      ],
+      [
+       {
+        "name": "Weiss"
+       },
+       {
+        "name": "Bourgatte"
+       },
+       {
+        "name": "Schermann"
+       }
+      ],
+      [
+       {
+        "name": "Uludag"
+       }
+      ]
+     ]
+    }
+   },
+   "refreshed": "2026-12-21 01:25 IST"
   },
   {
    "id": "2026-12-20-santaclara-vitoria",
@@ -4050,6 +4186,42 @@
    "score": "0-6",
    "status": "FT",
    "note": "Sadibou Sane among the scorers. Sources: beIN Sports, wiwsport, Foot Mercato"
+  },
+  "2026-12-20-genoa-udinese": {
+   "home": "Genoa",
+   "away": "Udinese",
+   "comp": "Serie A, matchday 16",
+   "date": "2026-12-20",
+   "score": "0-2",
+   "status": "FT",
+   "note": "Zarraga 68', Gueye 77' for Udinese. Sources: ESPN, Goal.com Italia, Stadiosport"
+  },
+  "2026-12-20-alaves-elche": {
+   "home": "Alaves",
+   "away": "Elche",
+   "comp": "La Liga, matchday 17",
+   "date": "2026-12-20",
+   "score": "2-0",
+   "status": "FT",
+   "note": "Toni Martinez, Boye. Sources: Sport.ua live, El Gol Digital, Scoremondo"
+  },
+  "2026-12-20-getafe-levante": {
+   "home": "Getafe",
+   "away": "Levante",
+   "comp": "La Liga, matchday 17",
+   "date": "2026-12-20",
+   "score": "1-0",
+   "status": "FT",
+   "note": "Unal penalty. Sources: Sport.ua live, Flashscore"
+  },
+  "2026-12-20-unionsg-brugge": {
+   "home": "Union SG",
+   "away": "Club Brugge",
+   "comp": "Belgian Pro League, matchday 15",
+   "date": "2026-12-20",
+   "score": "2-2",
+   "status": "FT",
+   "note": "Tresoldi headed the Brugge equaliser. Sources: Sport.ua live, Voetbalkrant, Sporza, Walfoot"
   }
  }
 }
