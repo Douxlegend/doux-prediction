@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-20 09:15 IST",
+ "updated": "2026-12-20 16:25 IST",
  "prematch_updated": "2026-12-20 09:15 IST",
  "date": "2026-12-20",
  "day_title": "Sunday 20 Dec: Arsenal v Man United, Atalanta v Napoli, Celta v Atletico, Deportivo v Real Madrid, Union SG v Brugge",
@@ -61,8 +61,8 @@
     "away": "8th, 22 pts (6W 4D 5L, GD +2)."
    },
    "injuries": {
-    "home": "Not found.",
-    "away": "Not found."
+    "home": "Ndour and Mastantuono not in the XI (Mastantuono on the bench). Out before the game: Sottil, Pongracic, Parisi, Valde; Fagioli and Njie were doubts.",
+    "away": "Pobega suspended. Out before the game: Dovbyk, Orsolini, Alhassane, Enem, Holm, Ferguson."
    },
    "style": {
     "home": "xG 1.7 for, 1.5 against; 13 shots for, 10 against a game.",
@@ -74,13 +74,116 @@
     {
      "name": "KickOff",
      "url": "https://www.kickoff.co.uk/italian-serie-a-predictions-stats-odds/fiorentina-vs-bologna/"
+    },
+    {
+     "name": "Viola News, official line-ups",
+     "url": "https://www.violanews.com/partite/formazioni-ufficiali/fiorentina-bologna-formazioni-ufficiali-vanoli-rilancia-goncalves-e-conferma-gnonto/"
     }
    ],
    "colors": {
     "home": null,
     "away": null
    },
-   "league": "seriea"
+   "league": "seriea",
+   "lineups": {
+    "status": "confirmed",
+    "source": "Official XIs via Viola News and Napoli Magazine, 20 Dec 4:25 PM IST",
+    "home": {
+     "formation": "4-3-2-1",
+     "rows": [
+      [
+       {
+        "name": "De Gea"
+       }
+      ],
+      [
+       {
+        "name": "Dodo"
+       },
+       {
+        "name": "Dragusin"
+       },
+       {
+        "name": "Viery"
+       },
+       {
+        "name": "Jimenez"
+       }
+      ],
+      [
+       {
+        "name": "Atta"
+       },
+       {
+        "name": "Oulai"
+       },
+       {
+        "name": "Brescianini"
+       }
+      ],
+      [
+       {
+        "name": "Gnonto"
+       },
+       {
+        "name": "Goncalves"
+       }
+      ],
+      [
+       {
+        "name": "Pellegrino"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "3-4-3",
+     "rows": [
+      [
+       {
+        "name": "Skorupski"
+       }
+      ],
+      [
+       {
+        "name": "Darmian"
+       },
+       {
+        "name": "Casale"
+       },
+       {
+        "name": "Theate"
+       }
+      ],
+      [
+       {
+        "name": "Zortea"
+       },
+       {
+        "name": "Moro"
+       },
+       {
+        "name": "El Azzouzi"
+       },
+       {
+        "name": "Miranda"
+       }
+      ],
+      [
+       {
+        "name": "Mbangula"
+       },
+       {
+        "name": "Odgaard"
+       },
+       {
+        "name": "Cambiaghi"
+       }
+      ]
+     ]
+    }
+   },
+   "refreshed": "2026-12-20 16:25 IST"
   },
   {
    "id": "2026-12-20-standard-anderlecht",
