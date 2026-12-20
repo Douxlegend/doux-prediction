@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-21 02:20 IST",
+ "updated": "2026-12-21 03:35 IST",
  "prematch_updated": "2026-12-20 09:15 IST",
  "date": "2026-12-20",
  "day_title": "Sunday 20 Dec: Arsenal v Man United, Atalanta v Napoli, Celta v Atletico, Deportivo v Real Madrid, Union SG v Brugge",
@@ -2680,11 +2680,11 @@
    },
    "league": "eredivisie",
    "live": {
-    "status": "LIVE",
-    "minute": "90+1'",
+    "status": "FT",
+    "minute": "90'",
     "score": "1-0",
-    "updated": "2026-12-21 02:20 IST",
-    "note": "Pepi just after half-time. Sources: Sport.ua live, NOS"
+    "updated": "2026-12-21 03:35 IST",
+    "note": "Pepi just after half-time. PSV are winter champions. Sources: NOS, PSVfans"
    }
   },
   {
@@ -2828,11 +2828,11 @@
    },
    "refreshed": "2026-12-21 00:30 IST",
    "live": {
-    "status": "LIVE",
-    "minute": "47'",
-    "score": "1-2",
-    "updated": "2026-12-21 02:20 IST",
-    "note": "Hojlund (Napoli), Kessie (Atalanta), McTominay (Napoli). Sources: Sport.ua live, ANSA, Leggo"
+    "status": "FT",
+    "minute": "90'",
+    "score": "2-2",
+    "updated": "2026-12-21 03:35 IST",
+    "note": "Hojlund 15' (Napoli), Kessie 40' pen (Atalanta), McTominay 45+1' (Napoli), Krstovic 65' (Atalanta). Sources: Sport-Express, Sportarena, Sport.ua"
    }
   },
   {
@@ -2970,11 +2970,11 @@
    },
    "refreshed": "2026-12-21 01:25 IST",
    "live": {
-    "status": "HT",
-    "minute": "HT",
-    "score": "0-1",
-    "updated": "2026-12-21 02:20 IST",
-    "note": "Sources: Sport.ua live, VAVEL, Riazor.org"
+    "status": "FT",
+    "minute": "90'",
+    "score": "0-3",
+    "updated": "2026-12-21 03:35 IST",
+    "note": "Mbappe 20' pen and 66', Bellingham 78'. Sources: OKDiario, Excelsior, VAVEL"
    }
   },
   {
@@ -3116,11 +3116,11 @@
    },
    "refreshed": "2026-12-21 01:25 IST",
    "live": {
-    "status": "HT",
-    "minute": "HT",
+    "status": "FT",
+    "minute": "90'",
     "score": "2-0",
-    "updated": "2026-12-21 02:20 IST",
-    "note": "Sources: Sport.ua live, 365Scores"
+    "updated": "2026-12-21 03:35 IST",
+    "note": "Decided in 90 minutes; Sotoca among the scorers. Lens meet Auxerre in the last 32. Sources: Foot01, Lensois.com, Ouest-France"
    }
   },
   {
@@ -3162,10 +3162,10 @@
    "league": "primeira",
    "live": {
     "status": "LIVE",
-    "minute": "22'",
+    "minute": "2nd half",
     "score": "0-0",
-    "updated": "2026-12-21 02:20 IST",
-    "note": "Sources: Sport.ua live"
+    "updated": "2026-12-21 03:35 IST",
+    "note": "0-0 at half-time; second-half score not confirmed yet. Sources: SAPO, Sport.ua live"
    }
   }
  ],
@@ -4270,6 +4270,42 @@
    "score": "2-1",
    "status": "FT",
    "note": "Hwang Hee-chan 30', Ayhan 90+4' (Schalke); Kleindienst 50' (Gladbach). Sources: Sport.ua live, Sport.ua report, ESPN"
+  },
+  "2026-12-20-psv-zwolle": {
+   "home": "PSV",
+   "away": "PEC Zwolle",
+   "comp": "Eredivisie, matchday 17",
+   "date": "2026-12-20",
+   "score": "1-0",
+   "status": "FT",
+   "note": "Pepi just after half-time. PSV are winter champions. Sources: NOS, PSVfans"
+  },
+  "2026-12-20-atalanta-napoli": {
+   "home": "Atalanta",
+   "away": "Napoli",
+   "comp": "Serie A, matchday 16",
+   "date": "2026-12-20",
+   "score": "2-2",
+   "status": "FT",
+   "note": "Hojlund 15' (Napoli), Kessie 40' pen (Atalanta), McTominay 45+1' (Napoli), Krstovic 65' (Atalanta). Sources: Sport-Express, Sportarena, Sport.ua"
+  },
+  "2026-12-20-deportivo-realmadrid": {
+   "home": "Deportivo La Coruna",
+   "away": "Real Madrid",
+   "comp": "La Liga, matchday 17",
+   "date": "2026-12-20",
+   "score": "0-3",
+   "status": "FT",
+   "note": "Mbappe 20' pen and 66', Bellingham 78'. Sources: OKDiario, Excelsior, VAVEL"
+  },
+  "2026-12-20-lens-reipertswiller": {
+   "home": "Lens",
+   "away": "Reipertswiller",
+   "comp": "Coupe de France, round of 64",
+   "date": "2026-12-20",
+   "score": "2-0",
+   "status": "FT",
+   "note": "Decided in 90 minutes; Sotoca among the scorers. Lens meet Auxerre in the last 32. Sources: Foot01, Lensois.com, Ouest-France"
   }
  }
 }
