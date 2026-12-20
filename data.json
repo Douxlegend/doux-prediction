@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-20 23:25 IST",
+ "updated": "2026-12-21 00:30 IST",
  "prematch_updated": "2026-12-20 09:15 IST",
  "date": "2026-12-20",
  "day_title": "Sunday 20 Dec: Arsenal v Man United, Atalanta v Napoli, Celta v Atletico, Deportivo v Real Madrid, Union SG v Brugge",
@@ -1932,11 +1932,11 @@
    },
    "refreshed": "2026-12-20 21:26 IST",
    "live": {
-    "status": "LIVE",
-    "minute": "64'",
+    "status": "FT",
+    "minute": "90'",
     "score": "3-2",
-    "updated": "2026-12-20 23:25 IST",
-    "note": "Sources: Sport.ua live, WhoScored live"
+    "updated": "2026-12-21 00:30 IST",
+    "note": "Tzolis 7', Hincapie 32', Havertz 49'; Fernandes 45+5' pen and 52'. Sources: theScore, ESPN, France 24, Arseblog"
    }
   },
   {
@@ -2076,11 +2076,11 @@
    },
    "refreshed": "2026-12-20 21:26 IST",
    "live": {
-    "status": "LIVE",
-    "minute": "64'",
-    "score": "0-3",
-    "updated": "2026-12-20 23:25 IST",
-    "note": "Sources: Sport.ua live, WhoScored live"
+    "status": "FT",
+    "minute": "90'",
+    "score": "1-5",
+    "updated": "2026-12-21 00:30 IST",
+    "note": "Hoffenheim win away. Sources: Flashscore, absolutfussball, ad-hoc-news, football.com"
    }
   },
   {
@@ -2121,11 +2121,11 @@
    },
    "league": "cups",
    "live": {
-    "status": "LIVE",
-    "minute": "45+'",
-    "score": "0-1",
-    "updated": "2026-12-20 23:25 IST",
-    "note": "Sources: WhoScored live"
+    "status": "FT",
+    "minute": "90'",
+    "score": "0-6",
+    "updated": "2026-12-21 00:30 IST",
+    "note": "Sadibou Sane among the scorers. Sources: beIN Sports, wiwsport, Foot Mercato"
    }
   },
   {
@@ -2267,11 +2267,11 @@
    },
    "refreshed": "2026-12-20 22:24 IST",
    "live": {
-    "status": "HT",
-    "minute": "45'",
-    "score": "0-0",
-    "updated": "2026-12-20 23:25 IST",
-    "note": "Sources: Sport.ua live, WhoScored live"
+    "status": "LIVE",
+    "minute": "77'",
+    "score": "0-2",
+    "updated": "2026-12-21 00:30 IST",
+    "note": "Zarraga 68', Gueye 77' for Udinese. Final whistle not yet confirmed. Sources: ANSA, VAVEL Italia"
    }
   },
   {
@@ -2677,7 +2677,7 @@
    },
    "injuries": {
     "home": "Out: Raspadori, Hien, Carnesecchi (GK).",
-    "away": "Out: De Bruyne, Meret, Buongiorno, Beukema, Vergara, Neres, Giovane. Suspended: Favasuli, Marianucci."
+    "away": "Out: De Bruyne, Meret, Buongiorno, Beukema, Vergara, Neres, Giovane. Suspended: Favasuli, Marianucci. Late news: Favasuli starts; Rrahmani and Lucca left out."
    },
    "style": {
     "home": "215 shots, 89 on target in 15 games (about 14 a game); 28 scored, 27 conceded.",
@@ -2701,8 +2701,8 @@
    },
    "league": "seriea",
    "lineups": {
-    "status": "probable",
-    "source": "Predicted XIs, The Football Faithful, 19 Dec",
+    "status": "confirmed",
+    "source": "Official XIs via Il Napolista and Azzurrissimo, 21 Dec 00:30 IST",
     "home": {
      "formation": "4-2-3-1",
      "rows": [
@@ -2730,7 +2730,7 @@
         "name": "Kessie"
        },
        {
-        "name": "Ederson"
+        "name": "Pasalic"
        }
       ],
       [
@@ -2752,7 +2752,7 @@
      ]
     },
     "away": {
-     "formation": "4-3-3",
+     "formation": "3-4-3",
      "rows": [
       [
        {
@@ -2764,24 +2764,24 @@
         "name": "Di Lorenzo"
        },
        {
-        "name": "Rrahmani"
+        "name": "Rafa Marin"
        },
        {
         "name": "Badiashile"
-       },
-       {
-        "name": "Olivera"
        }
       ],
       [
        {
+        "name": "Favasuli"
+       },
+       {
         "name": "Gilmour"
        },
        {
-        "name": "Lobotka"
+        "name": "McTominay"
        },
        {
-        "name": "McTominay"
+        "name": "Olivera"
        }
       ],
       [
@@ -2797,7 +2797,8 @@
       ]
      ]
     }
-   }
+   },
+   "refreshed": "2026-12-21 00:30 IST"
   },
   {
    "id": "2026-12-20-deportivo-realmadrid",
@@ -2817,7 +2818,7 @@
    },
    "injuries": {
     "home": "Out: Noe Carrillo, Bright Ede, Jose Maria Gimenez.",
-    "away": "Out: Huijsen, Asencio, Rodrygo. Mendy suspended."
+    "away": "Out: Huijsen, Asencio, Rodrygo. Mendy suspended. Late news: Vinicius on the bench."
    },
    "style": {
     "home": "1.8 scored, 2.0 conceded a game lately.",
@@ -2838,7 +2839,7 @@
    "league": "laliga",
    "lineups": {
     "status": "probable",
-    "source": "Predicted XIs, The Football Faithful, 19 Dec",
+    "source": "Real Madrid XI official (madrid-barcelona.com, Defensa Central), 21 Dec 00:30 IST; Deportivo XI not yet confirmed. Predicted XIs, The Football Faithful, 19 Dec",
     "home": {
      "formation": "4-4-2",
      "rows": [
@@ -2886,7 +2887,7 @@
      ]
     },
     "away": {
-     "formation": "4-2-3-1",
+     "formation": "4-3-3",
      "rows": [
       [
        {
@@ -2909,31 +2910,30 @@
       ],
       [
        {
-        "name": "Bernardo Silva"
+        "name": "Tchouameni"
        },
        {
-        "name": "Tchouameni"
-       }
-      ],
-      [
-       {
-        "name": "Guler"
+        "name": "Camavinga"
        },
        {
         "name": "Bellingham"
-       },
-       {
-        "name": "Diomande"
        }
       ],
       [
+       {
+        "name": "Arda Guler"
+       },
+       {
+        "name": "Diomande"
+       },
        {
         "name": "Mbappe"
        }
       ]
      ]
     }
-   }
+   },
+   "refreshed": "2026-12-21 00:30 IST"
   },
   {
    "id": "2026-12-20-lens-reipertswiller",
@@ -4023,6 +4023,33 @@
    "score": "0-0",
    "status": "FT",
    "note": "Sources: Sport.ua live, WhoScored live"
+  },
+  "2026-12-20-arsenal-manutd": {
+   "home": "Arsenal",
+   "away": "Man United",
+   "comp": "Premier League, matchday 16",
+   "date": "2026-12-20",
+   "score": "3-2",
+   "status": "FT",
+   "note": "Tzolis 7', Hincapie 32', Havertz 49'; Fernandes 45+5' pen and 52'. Sources: theScore, ESPN, France 24, Arseblog"
+  },
+  "2026-12-20-union-hoffenheim": {
+   "home": "Union Berlin",
+   "away": "Hoffenheim",
+   "comp": "Bundesliga, matchday 14",
+   "date": "2026-12-20",
+   "score": "1-5",
+   "status": "FT",
+   "note": "Hoffenheim win away. Sources: Flashscore, absolutfussball, ad-hoc-news, football.com"
+  },
+  "2026-12-20-riviera-monaco": {
+   "home": "Riviera",
+   "away": "Monaco",
+   "comp": "Coupe de France, round of 64",
+   "date": "2026-12-20",
+   "score": "0-6",
+   "status": "FT",
+   "note": "Sadibou Sane among the scorers. Sources: beIN Sports, wiwsport, Foot Mercato"
   }
  }
 }
