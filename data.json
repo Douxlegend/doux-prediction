@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-20 22:24 IST",
+ "updated": "2026-12-20 23:25 IST",
  "prematch_updated": "2026-12-20 09:15 IST",
  "date": "2026-12-20",
  "day_title": "Sunday 20 Dec: Arsenal v Man United, Atalanta v Napoli, Celta v Atletico, Deportivo v Real Madrid, Union SG v Brugge",
@@ -1692,11 +1692,11 @@
    },
    "refreshed": "2026-12-20 20:35 IST",
    "live": {
-    "status": "LIVE",
-    "minute": "79'",
-    "score": "0-1",
-    "updated": "2026-12-20 22:24 IST",
-    "note": "Sources: Sport.ua live, VAVEL live"
+    "status": "FT",
+    "minute": "90'",
+    "score": "0-2",
+    "updated": "2026-12-20 23:25 IST",
+    "note": "Llorente, Hancko. Sources: Sport.ua live, WhoScored live, VAVEL"
    }
   },
   {
@@ -1737,11 +1737,11 @@
    },
    "league": "primeira",
    "live": {
-    "status": "LIVE",
-    "minute": "60'",
-    "score": "0-1",
-    "updated": "2026-12-20 22:24 IST",
-    "note": "Sources: Sport.ua live"
+    "status": "FT",
+    "minute": "90'",
+    "score": "1-1",
+    "updated": "2026-12-20 23:25 IST",
+    "note": "Sources: Sport.ua live, WhoScored live"
    }
   },
   {
@@ -1782,11 +1782,11 @@
    },
    "league": "eredivisie",
    "live": {
-    "status": "LIVE",
-    "minute": "49'",
+    "status": "FT",
+    "minute": "90'",
     "score": "0-0",
-    "updated": "2026-12-20 22:24 IST",
-    "note": "Sources: Sport.ua live"
+    "updated": "2026-12-20 23:25 IST",
+    "note": "Sources: Sport.ua live, WhoScored live"
    }
   },
   {
@@ -1933,10 +1933,10 @@
    "refreshed": "2026-12-20 21:26 IST",
    "live": {
     "status": "LIVE",
-    "minute": "23'",
-    "score": "1-0",
-    "updated": "2026-12-20 22:24 IST",
-    "note": "Sources: Sport.ua live"
+    "minute": "64'",
+    "score": "3-2",
+    "updated": "2026-12-20 23:25 IST",
+    "note": "Sources: Sport.ua live, WhoScored live"
    }
   },
   {
@@ -2077,10 +2077,10 @@
    "refreshed": "2026-12-20 21:26 IST",
    "live": {
     "status": "LIVE",
-    "minute": "23'",
-    "score": "0-2",
-    "updated": "2026-12-20 22:24 IST",
-    "note": "Sources: Sport.ua live, sport.de ticker"
+    "minute": "64'",
+    "score": "0-3",
+    "updated": "2026-12-20 23:25 IST",
+    "note": "Sources: Sport.ua live, WhoScored live"
    }
   },
   {
@@ -2122,10 +2122,10 @@
    "league": "cups",
    "live": {
     "status": "LIVE",
-    "minute": "21'",
+    "minute": "45+'",
     "score": "0-1",
-    "updated": "2026-12-20 22:24 IST",
-    "note": "Sources: Sport.ua live"
+    "updated": "2026-12-20 23:25 IST",
+    "note": "Sources: WhoScored live"
    }
   },
   {
@@ -2265,7 +2265,14 @@
      ]
     }
    },
-   "refreshed": "2026-12-20 22:24 IST"
+   "refreshed": "2026-12-20 22:24 IST",
+   "live": {
+    "status": "HT",
+    "minute": "45'",
+    "score": "0-0",
+    "updated": "2026-12-20 23:25 IST",
+    "note": "Sources: Sport.ua live, WhoScored live"
+   }
   },
   {
    "id": "2026-12-20-alaves-elche",
@@ -2400,7 +2407,14 @@
      ]
     }
    },
-   "refreshed": "2026-12-20 22:24 IST"
+   "refreshed": "2026-12-20 22:24 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": "22'",
+    "score": "0-0",
+    "updated": "2026-12-20 23:25 IST",
+    "note": "Sources: Sport.ua live, WhoScored live"
+   }
   },
   {
    "id": "2026-12-20-getafe-levante",
@@ -2439,7 +2453,14 @@
     "away": null
    },
    "league": "laliga",
-   "refreshed": "2026-12-20 22:24 IST"
+   "refreshed": "2026-12-20 22:24 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": "22'",
+    "score": "0-0",
+    "updated": "2026-12-20 23:25 IST",
+    "note": "Sources: Sport.ua live, WhoScored live"
+   }
   },
   {
    "id": "2026-12-20-unionsg-brugge",
@@ -2477,7 +2498,14 @@
     "home": null,
     "away": null
    },
-   "league": "belgian"
+   "league": "belgian",
+   "live": {
+    "status": "LIVE",
+    "minute": "21'",
+    "score": "1-0",
+    "updated": "2026-12-20 23:25 IST",
+    "note": "Sources: Sport.ua live, WhoScored live"
+   }
   },
   {
    "id": "2026-12-20-estrela-maritimo",
@@ -3968,6 +3996,33 @@
    "score": "5-1",
    "status": "FT",
    "note": "Sources: Sport.ua live, Sporza"
+  },
+  "2026-12-20-celta-atletico": {
+   "home": "Celta Vigo",
+   "away": "Atletico Madrid",
+   "comp": "La Liga, matchday 17",
+   "date": "2026-12-20",
+   "score": "0-2",
+   "status": "FT",
+   "note": "Llorente, Hancko. Sources: Sport.ua live, WhoScored live, VAVEL"
+  },
+  "2026-12-20-nacional-moreirense": {
+   "home": "Nacional",
+   "away": "Moreirense",
+   "comp": "Primeira Liga, matchday 15",
+   "date": "2026-12-20",
+   "score": "1-1",
+   "status": "FT",
+   "note": "Sources: Sport.ua live, WhoScored live"
+  },
+  "2026-12-20-goaheadeagles-ajax": {
+   "home": "Go Ahead Eagles",
+   "away": "Ajax",
+   "comp": "Eredivisie, matchday 17",
+   "date": "2026-12-20",
+   "score": "0-0",
+   "status": "FT",
+   "note": "Sources: Sport.ua live, WhoScored live"
   }
  }
 }
