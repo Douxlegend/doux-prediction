@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-21 01:25 IST",
+ "updated": "2026-12-21 02:20 IST",
  "prematch_updated": "2026-12-20 09:15 IST",
  "date": "2026-12-20",
  "day_title": "Sunday 20 Dec: Arsenal v Man United, Atalanta v Napoli, Celta v Atletico, Deportivo v Real Madrid, Union SG v Brugge",
@@ -2545,11 +2545,11 @@
    },
    "league": "primeira",
    "live": {
-    "status": "LIVE",
-    "minute": "88'",
+    "status": "FT",
+    "minute": "90'",
     "score": "1-1",
-    "updated": "2026-12-21 01:25 IST",
-    "note": "Sources: Sport.ua live"
+    "updated": "2026-12-21 02:20 IST",
+    "note": "Antonetti 47' for Estrela. Sources: Sport.ua live, Flashscore, Mais Futebol"
    }
   },
   {
@@ -2590,11 +2590,11 @@
    },
    "league": "belgian",
    "live": {
-    "status": "LIVE",
-    "minute": "76'",
-    "score": "3-0",
-    "updated": "2026-12-21 01:25 IST",
-    "note": "Sources: Sport.ua live"
+    "status": "FT",
+    "minute": "90'",
+    "score": "3-2",
+    "updated": "2026-12-21 02:20 IST",
+    "note": "Gent's Vergara scored twice late. Sources: Sport.ua live, Sporza, Voetbalkrant"
    }
   },
   {
@@ -2635,11 +2635,11 @@
    },
    "league": "bundesliga",
    "live": {
-    "status": "LIVE",
-    "minute": "63'",
-    "score": "1-1",
-    "updated": "2026-12-21 01:25 IST",
-    "note": "Sources: Sport.ua live"
+    "status": "FT",
+    "minute": "90'",
+    "score": "2-1",
+    "updated": "2026-12-21 02:20 IST",
+    "note": "Hwang Hee-chan 30', Ayhan 90+4' (Schalke); Kleindienst 50' (Gladbach). Sources: Sport.ua live, Sport.ua report, ESPN"
    }
   },
   {
@@ -2680,11 +2680,11 @@
    },
    "league": "eredivisie",
    "live": {
-    "status": "HT",
-    "minute": "HT",
-    "score": "0-0",
-    "updated": "2026-12-21 01:25 IST",
-    "note": "Sources: Sport.ua live"
+    "status": "LIVE",
+    "minute": "90+1'",
+    "score": "1-0",
+    "updated": "2026-12-21 02:20 IST",
+    "note": "Pepi just after half-time. Sources: Sport.ua live, NOS"
    }
   },
   {
@@ -2829,10 +2829,10 @@
    "refreshed": "2026-12-21 00:30 IST",
    "live": {
     "status": "LIVE",
-    "minute": "5'",
-    "score": "0-0",
-    "updated": "2026-12-21 01:25 IST",
-    "note": "Sources: Sport.ua live"
+    "minute": "47'",
+    "score": "1-2",
+    "updated": "2026-12-21 02:20 IST",
+    "note": "Hojlund (Napoli), Kessie (Atalanta), McTominay (Napoli). Sources: Sport.ua live, ANSA, Leggo"
    }
   },
   {
@@ -2968,7 +2968,14 @@
      ]
     }
    },
-   "refreshed": "2026-12-21 01:25 IST"
+   "refreshed": "2026-12-21 01:25 IST",
+   "live": {
+    "status": "HT",
+    "minute": "HT",
+    "score": "0-1",
+    "updated": "2026-12-21 02:20 IST",
+    "note": "Sources: Sport.ua live, VAVEL, Riazor.org"
+   }
   },
   {
    "id": "2026-12-20-lens-reipertswiller",
@@ -3107,7 +3114,14 @@
      ]
     }
    },
-   "refreshed": "2026-12-21 01:25 IST"
+   "refreshed": "2026-12-21 01:25 IST",
+   "live": {
+    "status": "HT",
+    "minute": "HT",
+    "score": "2-0",
+    "updated": "2026-12-21 02:20 IST",
+    "note": "Sources: Sport.ua live, 365Scores"
+   }
   },
   {
    "id": "2026-12-20-santaclara-vitoria",
@@ -3145,7 +3159,14 @@
     "home": null,
     "away": null
    },
-   "league": "primeira"
+   "league": "primeira",
+   "live": {
+    "status": "LIVE",
+    "minute": "22'",
+    "score": "0-0",
+    "updated": "2026-12-21 02:20 IST",
+    "note": "Sources: Sport.ua live"
+   }
   }
  ],
  "fan_note": "Fan views from Reddit, X and YouTube could not be read today, so the crowd line uses tipsters, previews and betting-model numbers. Smaller games and cup ties have short entries; some odds were not found.",
@@ -4222,6 +4243,33 @@
    "score": "2-2",
    "status": "FT",
    "note": "Tresoldi headed the Brugge equaliser. Sources: Sport.ua live, Voetbalkrant, Sporza, Walfoot"
+  },
+  "2026-12-20-estrela-maritimo": {
+   "home": "Estrela da Amadora",
+   "away": "Maritimo",
+   "comp": "Primeira Liga, matchday 15",
+   "date": "2026-12-20",
+   "score": "1-1",
+   "status": "FT",
+   "note": "Antonetti 47' for Estrela. Sources: Sport.ua live, Flashscore, Mais Futebol"
+  },
+  "2026-12-20-westerlo-gent": {
+   "home": "Westerlo",
+   "away": "Gent",
+   "comp": "Belgian Pro League, matchday 15",
+   "date": "2026-12-20",
+   "score": "3-2",
+   "status": "FT",
+   "note": "Gent's Vergara scored twice late. Sources: Sport.ua live, Sporza, Voetbalkrant"
+  },
+  "2026-12-20-schalke-gladbach": {
+   "home": "Schalke",
+   "away": "Gladbach",
+   "comp": "Bundesliga, matchday 14",
+   "date": "2026-12-20",
+   "score": "2-1",
+   "status": "FT",
+   "note": "Hwang Hee-chan 30', Ayhan 90+4' (Schalke); Kleindienst 50' (Gladbach). Sources: Sport.ua live, Sport.ua report, ESPN"
   }
  }
 }
