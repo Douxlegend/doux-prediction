@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-20 21:26 IST",
+ "updated": "2026-12-20 22:24 IST",
  "prematch_updated": "2026-12-20 09:15 IST",
  "date": "2026-12-20",
  "day_title": "Sunday 20 Dec: Arsenal v Man United, Atalanta v Napoli, Celta v Atletico, Deportivo v Real Madrid, Union SG v Brugge",
@@ -844,11 +844,11 @@
    },
    "refreshed": "2026-12-20 19:45 IST",
    "live": {
-    "status": "LIVE",
-    "minute": "90+'",
+    "status": "FT",
+    "minute": "90'",
     "score": "1-0",
-    "updated": "2026-12-20 21:26 IST",
-    "note": "Sources: Sport.ua live, WhoScored live"
+    "updated": "2026-12-20 22:24 IST",
+    "note": "Mandragora penalty. Sources: Sport.ua live, Corriere dello Sport, Eurosport"
    }
   },
   {
@@ -1138,11 +1138,11 @@
    },
    "refreshed": "2026-12-20 19:45 IST",
    "live": {
-    "status": "LIVE",
-    "minute": "90+'",
+    "status": "FT",
+    "minute": "90'",
     "score": "4-0",
-    "updated": "2026-12-20 21:26 IST",
-    "note": "Sources: Sport.ua live, WhoScored live"
+    "updated": "2026-12-20 22:24 IST",
+    "note": "Diego Gomez 2, Gross, Minteh. Sources: Sport.ua live, TNT Sports, ESPN"
    }
   },
   {
@@ -1284,11 +1284,11 @@
    },
    "refreshed": "2026-12-20 19:45 IST",
    "live": {
-    "status": "LIVE",
-    "minute": "90+'",
+    "status": "FT",
+    "minute": "90'",
     "score": "2-1",
-    "updated": "2026-12-20 21:26 IST",
-    "note": "Sources: Sport.ua live, WhoScored live"
+    "updated": "2026-12-20 22:24 IST",
+    "note": "Ndoye, Delap for Forest. Sources: Sport.ua live, ESPN, VAVEL"
    }
   },
   {
@@ -1452,11 +1452,11 @@
    },
    "refreshed": "2026-12-20 19:45 IST",
    "live": {
-    "status": "LIVE",
-    "minute": "90+'",
-    "score": "1-2",
-    "updated": "2026-12-20 21:26 IST",
-    "note": "Sources: Sport.ua live, WhoScored live"
+    "status": "FT",
+    "minute": "90'",
+    "score": "2-2",
+    "updated": "2026-12-20 22:24 IST",
+    "note": "Danso equalised for Sunderland in stoppage time. Sources: Sky Sports, ESPN, Sport.ua live"
    }
   },
   {
@@ -1501,11 +1501,11 @@
    },
    "league": "bundesliga",
    "live": {
-    "status": "LIVE",
-    "minute": "65'",
-    "score": "1-1",
-    "updated": "2026-12-20 21:26 IST",
-    "note": "Suzuki 16' (Freiburg); Mittelstadt 48' (Stuttgart). Sources: t-online ticker, WhoScored live (Sport.ua showed 2-1, unconfirmed)"
+    "status": "FT",
+    "minute": "90'",
+    "score": "2-1",
+    "updated": "2026-12-20 22:24 IST",
+    "note": "Suzuki 16' (Freiburg); Mittelstadt 48' (Stuttgart); Goto late winner. Sources: t-online, fussballdaten, Sport.ua live"
    }
   },
   {
@@ -1546,11 +1546,11 @@
    },
    "league": "belgian",
    "live": {
-    "status": "HT",
-    "minute": "HT",
-    "score": "2-0",
-    "updated": "2026-12-20 21:26 IST",
-    "note": "Sources: Sport.ua live, WhoScored live"
+    "status": "FT",
+    "minute": "90'",
+    "score": "5-1",
+    "updated": "2026-12-20 22:24 IST",
+    "note": "Sources: Sport.ua live, Sporza"
    }
   },
   {
@@ -1693,10 +1693,10 @@
    "refreshed": "2026-12-20 20:35 IST",
    "live": {
     "status": "LIVE",
-    "minute": "39'",
-    "score": "0-0",
-    "updated": "2026-12-20 21:26 IST",
-    "note": "Sources: Sport.ua live, WhoScored live"
+    "minute": "79'",
+    "score": "0-1",
+    "updated": "2026-12-20 22:24 IST",
+    "note": "Sources: Sport.ua live, VAVEL live"
    }
   },
   {
@@ -1738,10 +1738,10 @@
    "league": "primeira",
    "live": {
     "status": "LIVE",
-    "minute": "23'",
+    "minute": "60'",
     "score": "0-1",
-    "updated": "2026-12-20 21:26 IST",
-    "note": "Sources: Sport.ua live, WhoScored live"
+    "updated": "2026-12-20 22:24 IST",
+    "note": "Sources: Sport.ua live"
    }
   },
   {
@@ -1783,10 +1783,10 @@
    "league": "eredivisie",
    "live": {
     "status": "LIVE",
-    "minute": "8'",
+    "minute": "49'",
     "score": "0-0",
-    "updated": "2026-12-20 21:26 IST",
-    "note": "Sources: Sport.ua live, WhoScored live"
+    "updated": "2026-12-20 22:24 IST",
+    "note": "Sources: Sport.ua live"
    }
   },
   {
@@ -1930,7 +1930,14 @@
      ]
     }
    },
-   "refreshed": "2026-12-20 21:26 IST"
+   "refreshed": "2026-12-20 21:26 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": "23'",
+    "score": "1-0",
+    "updated": "2026-12-20 22:24 IST",
+    "note": "Sources: Sport.ua live"
+   }
   },
   {
    "id": "2026-12-20-union-hoffenheim",
@@ -2067,7 +2074,14 @@
      ]
     }
    },
-   "refreshed": "2026-12-20 21:26 IST"
+   "refreshed": "2026-12-20 21:26 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": "23'",
+    "score": "0-2",
+    "updated": "2026-12-20 22:24 IST",
+    "note": "Sources: Sport.ua live, sport.de ticker"
+   }
   },
   {
    "id": "2026-12-20-riviera-monaco",
@@ -2105,7 +2119,14 @@
     "home": null,
     "away": null
    },
-   "league": "cups"
+   "league": "cups",
+   "live": {
+    "status": "LIVE",
+    "minute": "21'",
+    "score": "0-1",
+    "updated": "2026-12-20 22:24 IST",
+    "note": "Sources: Sport.ua live"
+   }
   },
   {
    "id": "2026-12-20-genoa-udinese",
@@ -2143,7 +2164,108 @@
     "home": null,
     "away": null
    },
-   "league": "seriea"
+   "league": "seriea",
+   "lineups": {
+    "status": "confirmed",
+    "source": "Official XIs via Sportpress24, 20 Dec 22:24 IST",
+    "home": {
+     "formation": "3-4-2-1",
+     "rows": [
+      [
+       {
+        "name": "Bijlow"
+       }
+      ],
+      [
+       {
+        "name": "Ehizibue"
+       },
+       {
+        "name": "Marcandalli"
+       },
+       {
+        "name": "Vasquez"
+       }
+      ],
+      [
+       {
+        "name": "Ellertson"
+       },
+       {
+        "name": "Frendrup"
+       },
+       {
+        "name": "Sow"
+       },
+       {
+        "name": "Mitaj"
+       }
+      ],
+      [
+       {
+        "name": "Messias"
+       },
+       {
+        "name": "Traore"
+       }
+      ],
+      [
+       {
+        "name": "Osmajic"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "3-4-2-1",
+     "rows": [
+      [
+       {
+        "name": "Okoye"
+       }
+      ],
+      [
+       {
+        "name": "Palma"
+       },
+       {
+        "name": "Kabasele"
+       },
+       {
+        "name": "Solet"
+       }
+      ],
+      [
+       {
+        "name": "Abankwah"
+       },
+       {
+        "name": "Lovric"
+       },
+       {
+        "name": "Karlstrom"
+       },
+       {
+        "name": "Kamara"
+       }
+      ],
+      [
+       {
+        "name": "Zaniolo"
+       },
+       {
+        "name": "Ekkelenkamp"
+       }
+      ],
+      [
+       {
+        "name": "Bayo"
+       }
+      ]
+     ]
+    }
+   },
+   "refreshed": "2026-12-20 22:24 IST"
   },
   {
    "id": "2026-12-20-alaves-elche",
@@ -2162,7 +2284,7 @@
     "away": "Not found."
    },
    "injuries": {
-    "home": "Not found.",
+    "home": "Sivera suspended; Guevara out (RCDM, Comuniate).",
     "away": "Not found."
    },
    "style": {
@@ -2181,7 +2303,104 @@
     "home": null,
     "away": null
    },
-   "league": "laliga"
+   "league": "laliga",
+   "lineups": {
+    "status": "confirmed",
+    "source": "Confirmed XIs via Comuniate and RCDM, 20 Dec 22:24 IST (shirt numbers not published)",
+    "home": {
+     "formation": "4-4-2",
+     "rows": [
+      [
+       {
+        "name": "A. Rodriguez"
+       }
+      ],
+      [
+       {
+        "name": "Jonny"
+       },
+       {
+        "name": "Rebbach"
+       },
+       {
+        "name": "Tenaglia"
+       },
+       {
+        "name": "Koski"
+       }
+      ],
+      [
+       {
+        "name": "Ibanez"
+       },
+       {
+        "name": "A. Perez"
+       },
+       {
+        "name": "Blanco"
+       },
+       {
+        "name": "D. Suarez"
+       }
+      ],
+      [
+       {
+        "name": "Boye"
+       },
+       {
+        "name": "T. Martinez"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-3-3",
+     "rows": [
+      [
+       {
+        "name": "Dituro"
+       }
+      ],
+      [
+       {
+        "name": "Sangare"
+       },
+       {
+        "name": "Revivo"
+       },
+       {
+        "name": "Chust"
+       },
+       {
+        "name": "Bigas"
+       }
+      ],
+      [
+       {
+        "name": "Aguado"
+       },
+       {
+        "name": "Morcillo"
+       },
+       {
+        "name": "Neto"
+       }
+      ],
+      [
+       {
+        "name": "Nino"
+       },
+       {
+        "name": "Morente"
+       },
+       {
+        "name": "Valera"
+       }
+      ]
+     ]
+    }
+   },
+   "refreshed": "2026-12-20 22:24 IST"
   },
   {
    "id": "2026-12-20-getafe-levante",
@@ -2200,8 +2419,8 @@
     "away": "Not found."
    },
    "injuries": {
-    "home": "Not found.",
-    "away": "Not found."
+    "home": "Davinchi suspended. Carvajal, Djene and Mangala listed injured; Terrats a doubt (Comuniate, morning of 20 Dec).",
+    "away": "Requena suspended. Manu Sanchez, Toljan and Oriol Rey listed injured; Ivan Romero a doubt (Comuniate)."
    },
    "style": {
     "home": "Not found.",
@@ -2219,7 +2438,8 @@
     "home": null,
     "away": null
    },
-   "league": "laliga"
+   "league": "laliga",
+   "refreshed": "2026-12-20 22:24 IST"
   },
   {
    "id": "2026-12-20-unionsg-brugge",
@@ -3694,6 +3914,60 @@
    "status": "PEN",
    "score90": "2-2",
    "note": "No extra time; Lyon won 4-1 on penalties. Tacafred 13' (Nancy); Kluivert 25', Nakamura 46' (Lyon); Schnepp 90+ (Nancy). Sources: Sport.ua live, Footeo, Ouest-France, Olympique-et-Lyonnais"
+  },
+  "2026-12-20-torino-cagliari": {
+   "home": "Torino",
+   "away": "Cagliari",
+   "comp": "Serie A, matchday 16",
+   "date": "2026-12-20",
+   "score": "1-0",
+   "status": "FT",
+   "note": "Mandragora penalty. Sources: Sport.ua live, Corriere dello Sport, Eurosport"
+  },
+  "2026-12-20-brighton-ipswich": {
+   "home": "Brighton",
+   "away": "Ipswich Town",
+   "comp": "Premier League, matchday 16",
+   "date": "2026-12-20",
+   "score": "4-0",
+   "status": "FT",
+   "note": "Diego Gomez 2, Gross, Minteh. Sources: Sport.ua live, TNT Sports, ESPN"
+  },
+  "2026-12-20-forest-everton": {
+   "home": "Nottingham Forest",
+   "away": "Everton",
+   "comp": "Premier League, matchday 16",
+   "date": "2026-12-20",
+   "score": "2-1",
+   "status": "FT",
+   "note": "Ndoye, Delap for Forest. Sources: Sport.ua live, ESPN, VAVEL"
+  },
+  "2026-12-20-sunderland-palace": {
+   "home": "Sunderland",
+   "away": "Crystal Palace",
+   "comp": "Premier League, matchday 16",
+   "date": "2026-12-20",
+   "score": "2-2",
+   "status": "FT",
+   "note": "Danso equalised for Sunderland in stoppage time. Sources: Sky Sports, ESPN, Sport.ua live"
+  },
+  "2026-12-20-freiburg-stuttgart": {
+   "home": "Freiburg",
+   "away": "Stuttgart",
+   "comp": "Bundesliga, matchday 14",
+   "date": "2026-12-20",
+   "score": "2-1",
+   "status": "FT",
+   "note": "Suzuki 16' (Freiburg); Mittelstadt 48' (Stuttgart); Goto late winner. Sources: t-online, fussballdaten, Sport.ua live"
+  },
+  "2026-12-20-stvv-kortrijk": {
+   "home": "Sint-Truiden",
+   "away": "Kortrijk",
+   "comp": "Belgian Pro League, matchday 15",
+   "date": "2026-12-20",
+   "score": "5-1",
+   "status": "FT",
+   "note": "Sources: Sport.ua live, Sporza"
   }
  }
 }
