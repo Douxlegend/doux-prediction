@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-20 16:25 IST",
+ "updated": "2026-12-20 17:25 IST",
  "prematch_updated": "2026-12-20 09:15 IST",
  "date": "2026-12-20",
  "day_title": "Sunday 20 Dec: Arsenal v Man United, Atalanta v Napoli, Celta v Atletico, Deportivo v Real Madrid, Union SG v Brugge",
@@ -42,7 +42,14 @@
     "home": null,
     "away": null
    },
-   "league": "eredivisie"
+   "league": "eredivisie",
+   "live": {
+    "status": "LIVE",
+    "minute": "38'",
+    "score": "1-0",
+    "updated": "2026-12-20 17:25 IST",
+    "note": "Tadic 18'. Sources: NOS liveblog, Stadindex"
+   }
   },
   {
    "id": "2026-12-20-fiorentina-bologna",
@@ -183,7 +190,14 @@
      ]
     }
    },
-   "refreshed": "2026-12-20 16:25 IST"
+   "refreshed": "2026-12-20 16:25 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": "25'",
+    "score": "1-0",
+    "updated": "2026-12-20 17:25 IST",
+    "note": "Pellegrino 12'. Sources: Firenze Viola Supersport live, Virgilio"
+   }
   },
   {
    "id": "2026-12-20-standard-anderlecht",
@@ -202,8 +216,8 @@
     "away": "5th, 29 pts. Won 3 in a row, 3 clean sheets."
    },
    "injuries": {
-    "home": "Not found.",
-    "away": "Not found."
+    "home": "Ayensa not in the squad; Zeqiri leads the line. Out: Homawoo, Fossey, El Hankouri.",
+    "away": "Onia Seke drops out for Winkler. Out: Hey, Bentayeb (long-term)."
    },
    "style": {
     "home": "xG 1.9 for, 1.9 against; 11 shots for, 11 against.",
@@ -215,13 +229,114 @@
     {
      "name": "KickOff",
      "url": "https://www.kickoff.co.uk/belgian-pro-league-predictions-stats-odds/s-liege-vs-anderlecht/"
+    },
+    {
+     "name": "Walfoot, line-ups",
+     "url": "https://www.walfoot.be/news/2026-12-20/voici-les-compositions-du-clasico-une-grande-absence-au-standard"
     }
    ],
    "colors": {
     "home": null,
     "away": null
    },
-   "league": "belgian"
+   "league": "belgian",
+   "lineups": {
+    "status": "confirmed",
+    "source": "Starting XIs via Walfoot, 20 Dec 5:25 PM IST (no shirt numbers given)",
+    "home": {
+     "formation": "4-3-3",
+     "rows": [
+      [
+       {
+        "name": "Epolo"
+       }
+      ],
+      [
+       {
+        "name": "Lawrence"
+       },
+       {
+        "name": "Karamoko"
+       },
+       {
+        "name": "Hautekiet"
+       },
+       {
+        "name": "Mortensen"
+       }
+      ],
+      [
+       {
+        "name": "Fosso"
+       },
+       {
+        "name": "Trouillet"
+       },
+       {
+        "name": "Nielsen"
+       }
+      ],
+      [
+       {
+        "name": "Drammeh"
+       },
+       {
+        "name": "Zeqiri"
+       },
+       {
+        "name": "Abid"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-3-3",
+     "rows": [
+      [
+       {
+        "name": "Coosemans"
+       }
+      ],
+      [
+       {
+        "name": "Maamar"
+       },
+       {
+        "name": "Biancone"
+       },
+       {
+        "name": "Petrot"
+       },
+       {
+        "name": "Augustinsson"
+       }
+      ],
+      [
+       {
+        "name": "Ambros"
+       },
+       {
+        "name": "Stroeykens"
+       },
+       {
+        "name": "Aasgaard"
+       }
+      ],
+      [
+       {
+        "name": "Winkler"
+       },
+       {
+        "name": "Cvetkovic"
+       },
+       {
+        "name": "Bertaccini"
+       }
+      ]
+     ]
+    }
+   },
+   "refreshed": "2026-12-20 17:25 IST"
   },
   {
    "id": "2026-12-20-rayo-malaga",
@@ -230,18 +345,18 @@
    "home": "Rayo Vallecano",
    "away": "Malaga",
    "odds": {
-    "home": null,
-    "draw": null,
-    "away": null,
-    "where": "Not found"
+    "home": 1.6,
+    "draw": 4.0,
+    "away": 5.0,
+    "where": "William Hill via Football Faithful, 18 Dec"
    },
    "form": {
     "home": "Not found.",
     "away": "Not found."
    },
    "injuries": {
-    "home": "Not found.",
-    "away": "Not found."
+    "home": "Probable XI only so far. Pedro Diaz suspended; Batalla and Luiz Felipe out; Lejeune and Vertrouwd doubts.",
+    "away": "Probable XI only so far. Puga suspended; Dotor, Lobete, Ochoa, Murillo, Rafita out."
    },
    "style": {
     "home": "Not found.",
@@ -253,6 +368,10 @@
     {
      "name": "Score+90",
      "url": "https://scoreplus90.com/en/matches/2026-12-20"
+    },
+    {
+     "name": "Sports Mole preview",
+     "url": "https://www.sportsmole.co.uk/football/rayo-vallecano/preview/rayo-vallecano-vs-malaga-prediction-team-news-lineups_611491.html"
     }
    ],
    "colors": {
