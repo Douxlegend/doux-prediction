@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-20 18:35 IST",
+ "updated": "2026-12-20 19:45 IST",
  "prematch_updated": "2026-12-20 09:15 IST",
  "date": "2026-12-20",
  "day_title": "Sunday 20 Dec: Arsenal v Man United, Atalanta v Napoli, Celta v Atletico, Deportivo v Real Madrid, Union SG v Brugge",
@@ -44,11 +44,11 @@
    },
    "league": "eredivisie",
    "live": {
-    "status": "LIVE",
-    "minute": "77'",
+    "status": "FT",
+    "minute": "90'",
     "score": "3-0",
-    "updated": "2026-12-20 18:35 IST",
-    "note": "Tadic 18', Jamiru 73', Linssen 76'. ADO down to 10 (Kilo red card 36'). Sources: Sport.ua live, NOS liveblog (to half-time)"
+    "updated": "2026-12-20 19:45 IST",
+    "note": "Tadic 18', Jamiru 73', Linssen 76'. ADO down to 10 (Kilo red card 36'). Sources: Sport.ua, ADO Den Haag club site, Omroep West"
    }
   },
   {
@@ -192,11 +192,11 @@
    },
    "refreshed": "2026-12-20 16:25 IST",
    "live": {
-    "status": "LIVE",
-    "minute": "59'",
-    "score": "1-1",
-    "updated": "2026-12-20 18:35 IST",
-    "note": "Pellegrino 12'; Darmian 51'. Sources: Sport.ua live, Virgilio, Firenze Viola"
+    "status": "FT",
+    "minute": "90'",
+    "score": "1-3",
+    "updated": "2026-12-20 19:45 IST",
+    "note": "Pellegrino 12'; Darmian 51', Piccoli pen, Odgaard. Fiorentina's Oulai sent off. Sources: Goal.com, Stadiosport, VAVEL"
    }
   },
   {
@@ -339,10 +339,10 @@
    "refreshed": "2026-12-20 17:25 IST",
    "live": {
     "status": "LIVE",
-    "minute": "19'",
-    "score": "0-0",
-    "updated": "2026-12-20 18:35 IST",
-    "note": "Sources: Sport.ua live, Walfoot live"
+    "minute": "59'",
+    "score": "0-1",
+    "updated": "2026-12-20 19:45 IST",
+    "note": "Winkler (assist Coosemans) before half-time. Sources: Sport.ua live, Sporza, Walfoot"
    }
   },
   {
@@ -385,7 +385,14 @@
     "home": null,
     "away": null
    },
-   "league": "laliga"
+   "league": "laliga",
+   "live": {
+    "status": "HT",
+    "minute": "HT",
+    "score": "1-1",
+    "updated": "2026-12-20 19:45 IST",
+    "note": "Adrian Nino 3' (Malaga); Herrero own goal 23'. Malaga's Oscar Gonzalez reported sent off 25' (second yellow). Sources: Sport.ua live, Espacio Diario"
+   }
   },
   {
    "id": "2026-12-20-cambuur-groningen",
@@ -423,7 +430,14 @@
     "home": null,
     "away": null
    },
-   "league": "eredivisie"
+   "league": "eredivisie",
+   "live": {
+    "status": "LIVE",
+    "minute": "20'",
+    "score": "0-0",
+    "updated": "2026-12-20 19:45 IST",
+    "note": "Cambuur's Binder off injured early. Sources: Sport.ua live, NOS liveblog"
+   }
   },
   {
    "id": "2026-12-20-feyenoord-twente",
@@ -461,7 +475,14 @@
     "home": null,
     "away": null
    },
-   "league": "eredivisie"
+   "league": "eredivisie",
+   "live": {
+    "status": "LIVE",
+    "minute": "20'",
+    "score": "1-0",
+    "updated": "2026-12-20 19:45 IST",
+    "note": "Zechiel 9'. Sources: Sport.ua live, NOS liveblog"
+   }
   },
   {
    "id": "2026-12-20-lyon-nancy",
@@ -499,7 +520,14 @@
     "home": null,
     "away": null
    },
-   "league": "cups"
+   "league": "cups",
+   "live": {
+    "status": "LIVE",
+    "minute": "5'",
+    "score": "0-0",
+    "updated": "2026-12-20 19:45 IST",
+    "note": "Sources: Sport.ua live"
+   }
   },
   {
    "id": "2026-12-20-parisfc-sochaux",
@@ -537,7 +565,14 @@
     "home": null,
     "away": null
    },
-   "league": "cups"
+   "league": "cups",
+   "live": {
+    "status": "LIVE",
+    "minute": "5'",
+    "score": "0-0",
+    "updated": "2026-12-20 19:45 IST",
+    "note": "Sources: Sport.ua live"
+   }
   },
   {
    "id": "2026-12-20-sable-rennes",
@@ -575,7 +610,14 @@
     "home": null,
     "away": null
    },
-   "league": "cups"
+   "league": "cups",
+   "live": {
+    "status": "LIVE",
+    "minute": "5'",
+    "score": "0-0",
+    "updated": "2026-12-20 19:45 IST",
+    "note": "Sources: Sport.ua live"
+   }
   },
   {
    "id": "2026-12-20-castanet-marseille",
@@ -613,7 +655,14 @@
     "home": null,
     "away": null
    },
-   "league": "cups"
+   "league": "cups",
+   "live": {
+    "status": "LIVE",
+    "minute": "5'",
+    "score": "0-0",
+    "updated": "2026-12-20 19:45 IST",
+    "note": "Sources: Sport.ua live"
+   }
   },
   {
    "id": "2026-12-20-valenciennes-lille",
@@ -651,7 +700,14 @@
     "home": null,
     "away": null
    },
-   "league": "cups"
+   "league": "cups",
+   "live": {
+    "status": "LIVE",
+    "minute": "5'",
+    "score": "0-0",
+    "updated": "2026-12-20 19:45 IST",
+    "note": "Sources: Sport.ua live"
+   }
   },
   {
    "id": "2026-12-20-torino-cagliari",
@@ -689,7 +745,104 @@
     "home": null,
     "away": null
    },
-   "league": "seriea"
+   "league": "seriea",
+   "lineups": {
+    "status": "confirmed",
+    "source": "Confirmed XIs (Gianluca Di Marzio, Toro News, 20 Dec). Oristanio starts; Vlasic still out.",
+    "home": {
+     "formation": "3-5-2",
+     "rows": [
+      [
+       {
+        "name": "Perri"
+       }
+      ],
+      [
+       {
+        "name": "Coco"
+       },
+       {
+        "name": "Ismajli"
+       },
+       {
+        "name": "Patterson"
+       }
+      ],
+      [
+       {
+        "name": "Gineitis"
+       },
+       {
+        "name": "Casadei"
+       },
+       {
+        "name": "Mandragora"
+       },
+       {
+        "name": "Braganca"
+       },
+       {
+        "name": "Oristanio"
+       }
+      ],
+      [
+       {
+        "name": "Simeone"
+       },
+       {
+        "name": "Adams"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "3-5-2",
+     "rows": [
+      [
+       {
+        "name": "Caprile"
+       }
+      ],
+      [
+       {
+        "name": "Rodriguez"
+       },
+       {
+        "name": "Mina"
+       },
+       {
+        "name": "Ze Pedro"
+       }
+      ],
+      [
+       {
+        "name": "Obert"
+       },
+       {
+        "name": "Deiola"
+       },
+       {
+        "name": "Winks"
+       },
+       {
+        "name": "Adopo"
+       },
+       {
+        "name": "Sugawara"
+       }
+      ],
+      [
+       {
+        "name": "Nzola"
+       },
+       {
+        "name": "Maldini"
+       }
+      ]
+     ]
+    }
+   },
+   "refreshed": "2026-12-20 19:45 IST"
   },
   {
    "id": "2026-12-20-venezia-monza",
@@ -727,7 +880,106 @@
     "home": null,
     "away": null
    },
-   "league": "seriea"
+   "league": "seriea",
+   "lineups": {
+    "status": "confirmed",
+    "source": "Confirmed XIs (Tutto Venezia Sport, Gianluca Di Marzio, 20 Dec). Yeboah and Mota not in the Venezia XI.",
+    "home": {
+     "formation": "3-5-2",
+     "rows": [
+      [
+       {
+        "name": "Stankovic"
+       }
+      ],
+      [
+       {
+        "name": "Juan Jesus"
+       },
+       {
+        "name": "Moreno"
+       },
+       {
+        "name": "Halhal"
+       }
+      ],
+      [
+       {
+        "name": "Haps"
+       },
+       {
+        "name": "Busio"
+       },
+       {
+        "name": "Dagasso"
+       },
+       {
+        "name": "Basic"
+       },
+       {
+        "name": "Hainaut"
+       }
+      ],
+      [
+       {
+        "name": "Adams"
+       },
+       {
+        "name": "Fernandez"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "3-4-2-1",
+     "rows": [
+      [
+       {
+        "name": "Thiam"
+       }
+      ],
+      [
+       {
+        "name": "Carboni"
+       },
+       {
+        "name": "Ziolkowski"
+       },
+       {
+        "name": "Kouadio"
+       }
+      ],
+      [
+       {
+        "name": "Mangas"
+       },
+       {
+        "name": "Colombo"
+       },
+       {
+        "name": "Pessina"
+       },
+       {
+        "name": "Toure"
+       }
+      ],
+      [
+       {
+        "name": "Varela"
+       },
+       {
+        "name": "Akinsanmiro"
+       }
+      ],
+      [
+       {
+        "name": "Robinson"
+       }
+      ]
+     ]
+    }
+   },
+   "refreshed": "2026-12-20 19:45 IST"
   },
   {
    "id": "2026-12-20-brighton-ipswich",
@@ -771,8 +1023,8 @@
    },
    "league": "epl",
    "lineups": {
-    "status": "probable",
-    "source": "Predicted XIs, Squawka, 19 Dec",
+    "status": "confirmed",
+    "source": "Confirmed XIs (WhoScored, 20 Dec 7:30 PM IST kickoff). Wieffer, Rutter, Minteh on the Brighton bench; Clarke and Mehmeti on Ipswich's.",
     "home": {
      "formation": "4-2-3-1",
      "rows": [
@@ -783,16 +1035,16 @@
       ],
       [
        {
-        "name": "Boscagli"
+        "name": "Kadioglu"
        },
        {
         "name": "Struijk"
        },
        {
-        "name": "Vuskovic"
+        "name": "Boscagli"
        },
        {
-        "name": "Kadioglu"
+        "name": "Vuskovic"
        }
       ],
       [
@@ -800,7 +1052,7 @@
         "name": "Gross"
        },
        {
-        "name": "Wieffer"
+        "name": "Chema Andres"
        }
       ],
       [
@@ -808,10 +1060,10 @@
         "name": "De Cuyper"
        },
        {
-        "name": "Hinshelwood"
+        "name": "D. Gomez"
        },
        {
-        "name": "Gomez"
+        "name": "Hinshelwood"
        }
       ],
       [
@@ -845,10 +1097,10 @@
         "name": "Davis"
        },
        {
-        "name": "Florentino"
+        "name": "Matusiwa"
        },
        {
-        "name": "Lukic"
+        "name": "Florentino"
        },
        {
         "name": "Ouattara"
@@ -859,17 +1111,18 @@
         "name": "Enciso"
        },
        {
-        "name": "Fatawu"
+        "name": "Flemming"
        }
       ],
       [
        {
-        "name": "Emersonn"
+        "name": "Maeda"
        }
       ]
      ]
     }
-   }
+   },
+   "refreshed": "2026-12-20 19:45 IST"
   },
   {
    "id": "2026-12-20-forest-everton",
@@ -909,8 +1162,8 @@
    },
    "league": "epl",
    "lineups": {
-    "status": "probable",
-    "source": "Everton XI confirmed (Inside Futbol, ToffeeWeb, 20 Dec 6:30 PM IST; Grealish on the bench, shape not given). Forest XI still predicted (Squawka, 19 Dec).",
+    "status": "confirmed",
+    "source": "Confirmed XIs (WhoScored, ToffeeWeb, 20 Dec). Grealish on the Everton bench; Sangare and Netz start for Forest.",
     "home": {
      "formation": "3-4-2-1",
      "rows": [
@@ -932,13 +1185,13 @@
       ],
       [
        {
-        "name": "N. Williams"
+        "name": "Netz"
        },
        {
         "name": "Schlager"
        },
        {
-        "name": "R. Yates"
+        "name": "Sangare"
        },
        {
         "name": "D. Munoz"
@@ -1008,7 +1261,7 @@
      ]
     }
    },
-   "refreshed": "2026-12-20 18:35 IST"
+   "refreshed": "2026-12-20 19:45 IST"
   },
   {
    "id": "2026-12-20-sunderland-palace",
@@ -1048,52 +1301,63 @@
    },
    "league": "epl",
    "lineups": {
-    "status": "probable",
-    "source": "Predicted XIs, Squawka, 20 Dec",
+    "status": "confirmed",
+    "source": "Confirmed XIs (WhoScored, 20 Dec).",
     "home": {
      "formation": "3-4-2-1",
      "rows": [
       [
        {
-        "name": "Roefs"
+        "name": "Roefs",
+        "number": 22
        }
       ],
       [
        {
-        "name": "O'Nien"
+        "name": "Danso",
+        "number": 4
        },
        {
-        "name": "Danso"
+        "name": "O'Nien",
+        "number": 13
        },
        {
-        "name": "Mukiele"
+        "name": "Mukiele",
+        "number": 20
        }
       ],
       [
        {
-        "name": "Mandava"
+        "name": "Reinildo",
+        "number": 17
        },
        {
-        "name": "Rigg"
+        "name": "Ahoka",
+        "number": 29
        },
        {
-        "name": "Ahoka"
+        "name": "Diarra",
+        "number": 19
        },
        {
-        "name": "Hume"
+        "name": "Meunier",
+        "number": 12
        }
       ],
       [
        {
-        "name": "Talbi"
+        "name": "Angulo",
+        "number": 10
        },
        {
-        "name": "Angulo"
+        "name": "Tutierov",
+        "number": 57
        }
       ],
       [
        {
-        "name": "Isidor"
+        "name": "Hume",
+        "number": 32
        }
       ]
      ]
@@ -1103,50 +1367,62 @@
      "rows": [
       [
        {
-        "name": "Henderson"
+        "name": "Henderson",
+        "number": 1
        }
       ],
       [
        {
-        "name": "Canvot"
+        "name": "Richards",
+        "number": 26
        },
        {
-        "name": "Disasi"
+        "name": "Disasi",
+        "number": 5
        },
        {
-        "name": "Richards"
+        "name": "Lerma",
+        "number": 8
        }
       ],
       [
        {
-        "name": "Chilwell"
+        "name": "Chilwell",
+        "number": 33
        },
        {
-        "name": "Kamada"
+        "name": "Wharton",
+        "number": 20
        },
        {
-        "name": "Wharton"
+        "name": "Kamada",
+        "number": 18
        },
        {
-        "name": "Mingueza"
+        "name": "Mingueza",
+        "number": 30
        }
       ],
       [
        {
-        "name": "Pino"
+        "name": "Pino",
+        "number": 10
        },
        {
-        "name": "Osorio"
+        "name": "Osorio",
+        "number": 24
        }
       ],
       [
        {
-        "name": "Mateta"
+        "name": "Mateta",
+        "number": 14
        }
       ]
      ]
     }
-   }
+   },
+   "refreshed": "2026-12-20 19:45 IST"
   },
   {
    "id": "2026-12-20-freiburg-stuttgart",
@@ -3138,6 +3414,24 @@
    "score": "1-1",
    "status": "FT",
    "note": "Livolant pen 4' (Casa Pia), Barbero pen 14'. Sources: SAPO, Gazeta Esportiva"
+  },
+  "2026-12-20-nec-ado": {
+   "home": "NEC Nijmegen",
+   "away": "ADO Den Haag",
+   "comp": "Eredivisie",
+   "date": "2026-12-20",
+   "score": "3-0",
+   "status": "FT",
+   "note": "Tadic, Jamiru, Linssen. ADO had 10 men from 36'. Sources: ADO Den Haag club site, Omroep West"
+  },
+  "2026-12-20-fiorentina-bologna": {
+   "home": "Fiorentina",
+   "away": "Bologna",
+   "comp": "Serie A",
+   "date": "2026-12-20",
+   "score": "1-3",
+   "status": "FT",
+   "note": "Pellegrino; Darmian, Piccoli pen, Odgaard. Oulai sent off. Sources: Goal.com, Stadiosport"
   }
  }
 }
