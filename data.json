@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-20 20:35 IST",
+ "updated": "2026-12-20 21:26 IST",
  "prematch_updated": "2026-12-20 09:15 IST",
  "date": "2026-12-20",
  "day_title": "Sunday 20 Dec: Arsenal v Man United, Atalanta v Napoli, Celta v Atletico, Deportivo v Real Madrid, Union SG v Brugge",
@@ -387,11 +387,11 @@
    },
    "league": "laliga",
    "live": {
-    "status": "LIVE",
+    "status": "FT",
     "minute": "90'",
     "score": "3-2",
-    "updated": "2026-12-20 20:35 IST",
-    "note": "Nino 3' (Malaga); Herrero own goal 23'; Pedrosa 50'; De Frutos 52'; Nino 82'. Oscar Gonzalez booked 25'. Final whistle not yet confirmed by a second source. Sources: WhoScored live, Sport.ua live"
+    "updated": "2026-12-20 21:26 IST",
+    "note": "Nino 3' (Malaga); Herrero own goal 23'; Pedrosa 50'; De Frutos 52'; Nino 82'. Sources: Sport.ua live, WhoScored live"
    }
   },
   {
@@ -432,11 +432,11 @@
    },
    "league": "eredivisie",
    "live": {
-    "status": "LIVE",
-    "minute": "62'",
-    "score": "1-1",
-    "updated": "2026-12-20 20:35 IST",
-    "note": "Cambuur's Binder off injured early. Sources: WhoScored live, Sport.ua live"
+    "status": "FT",
+    "minute": "90'",
+    "score": "1-2",
+    "updated": "2026-12-20 21:26 IST",
+    "note": "Sources: Sport.ua live, WhoScored live"
    }
   },
   {
@@ -477,11 +477,11 @@
    },
    "league": "eredivisie",
    "live": {
-    "status": "LIVE",
-    "minute": "62'",
-    "score": "1-1",
-    "updated": "2026-12-20 20:35 IST",
-    "note": "Zechiel 9' for Feyenoord. Sources: WhoScored live, Sport.ua live"
+    "status": "FT",
+    "minute": "90'",
+    "score": "1-4",
+    "updated": "2026-12-20 21:26 IST",
+    "note": "Zechiel 9' for Feyenoord; Twente scored four. Sources: Sport.ua live, WhoScored live"
    }
   },
   {
@@ -522,11 +522,11 @@
    },
    "league": "cups",
    "live": {
-    "status": "LIVE",
-    "minute": "47'",
-    "score": "2-1",
-    "updated": "2026-12-20 20:35 IST",
-    "note": "Sources: WhoScored live, Sport.ua live"
+    "status": "PEN",
+    "minute": "90'",
+    "score": "2-2",
+    "updated": "2026-12-20 21:26 IST",
+    "note": "No extra time; Lyon won 4-1 on penalties. Tacafred 13' (Nancy); Kluivert 25', Nakamura 46' (Lyon); Schnepp 90+ (Nancy). Sources: Sport.ua live, Footeo, Ouest-France, Olympique-et-Lyonnais"
    }
   },
   {
@@ -567,11 +567,11 @@
    },
    "league": "cups",
    "live": {
-    "status": "LIVE",
-    "minute": "49'",
-    "score": "1-0",
-    "updated": "2026-12-20 20:35 IST",
-    "note": "Sources: WhoScored live, Sport.ua live"
+    "status": "FT",
+    "minute": "90'",
+    "score": "2-3",
+    "updated": "2026-12-20 21:26 IST",
+    "note": "Djoco 2 for Sochaux. Sources: Sport.ua live, Footeo"
    }
   },
   {
@@ -612,11 +612,11 @@
    },
    "league": "cups",
    "live": {
-    "status": "LIVE",
-    "minute": "49'",
-    "score": "0-4",
-    "updated": "2026-12-20 20:35 IST",
-    "note": "Sources: WhoScored live, Sport.ua live"
+    "status": "FT",
+    "minute": "90'",
+    "score": "0-6",
+    "updated": "2026-12-20 21:26 IST",
+    "note": "Lepaul hat-trick, Nagida. Sources: Sport.ua live, Footeo"
    }
   },
   {
@@ -657,11 +657,11 @@
    },
    "league": "cups",
    "live": {
-    "status": "LIVE",
-    "minute": "51'",
-    "score": "0-4",
-    "updated": "2026-12-20 20:35 IST",
-    "note": "Sources: WhoScored live, Sport.ua live"
+    "status": "FT",
+    "minute": "90'",
+    "score": "0-5",
+    "updated": "2026-12-20 21:26 IST",
+    "note": "Paixao, Gouiri, Harit among the scorers. Sources: Sport.ua live, Footeo"
    }
   },
   {
@@ -702,11 +702,11 @@
    },
    "league": "cups",
    "live": {
-    "status": "LIVE",
-    "minute": "49'",
-    "score": "0-1",
-    "updated": "2026-12-20 20:35 IST",
-    "note": "Sources: WhoScored live, Sport.ua live"
+    "status": "FT",
+    "minute": "90'",
+    "score": "1-3",
+    "updated": "2026-12-20 21:26 IST",
+    "note": "Giroud pen for Lille. Sources: Sport.ua live, Footeo"
    }
   },
   {
@@ -844,11 +844,11 @@
    },
    "refreshed": "2026-12-20 19:45 IST",
    "live": {
-    "status": "HT",
-    "minute": "HT",
+    "status": "LIVE",
+    "minute": "90+'",
     "score": "1-0",
-    "updated": "2026-12-20 20:35 IST",
-    "note": "Sources: WhoScored live, Sport.ua live"
+    "updated": "2026-12-20 21:26 IST",
+    "note": "Sources: Sport.ua live, WhoScored live"
    }
   },
   {
@@ -988,11 +988,11 @@
    },
    "refreshed": "2026-12-20 19:45 IST",
    "live": {
-    "status": "HT",
-    "minute": "HT",
-    "score": "1-1",
-    "updated": "2026-12-20 20:35 IST",
-    "note": "Sources: WhoScored live, Sport.ua live"
+    "status": "FT",
+    "minute": "90'",
+    "score": "1-2",
+    "updated": "2026-12-20 21:26 IST",
+    "note": "Sources: Sport.ua live, WhoScored live"
    }
   },
   {
@@ -1138,11 +1138,11 @@
    },
    "refreshed": "2026-12-20 19:45 IST",
    "live": {
-    "status": "HT",
-    "minute": "HT",
-    "score": "1-0",
-    "updated": "2026-12-20 20:35 IST",
-    "note": "Sources: WhoScored live, Sport.ua live"
+    "status": "LIVE",
+    "minute": "90+'",
+    "score": "4-0",
+    "updated": "2026-12-20 21:26 IST",
+    "note": "Sources: Sport.ua live, WhoScored live"
    }
   },
   {
@@ -1284,11 +1284,11 @@
    },
    "refreshed": "2026-12-20 19:45 IST",
    "live": {
-    "status": "HT",
-    "minute": "HT",
-    "score": "1-0",
-    "updated": "2026-12-20 20:35 IST",
-    "note": "Sources: WhoScored live, Sport.ua live"
+    "status": "LIVE",
+    "minute": "90+'",
+    "score": "2-1",
+    "updated": "2026-12-20 21:26 IST",
+    "note": "Sources: Sport.ua live, WhoScored live"
    }
   },
   {
@@ -1452,11 +1452,11 @@
    },
    "refreshed": "2026-12-20 19:45 IST",
    "live": {
-    "status": "HT",
-    "minute": "HT",
-    "score": "0-2",
-    "updated": "2026-12-20 20:35 IST",
-    "note": "Sources: WhoScored live, Sport.ua live"
+    "status": "LIVE",
+    "minute": "90+'",
+    "score": "1-2",
+    "updated": "2026-12-20 21:26 IST",
+    "note": "Sources: Sport.ua live, WhoScored live"
    }
   },
   {
@@ -1502,10 +1502,10 @@
    "league": "bundesliga",
    "live": {
     "status": "LIVE",
-    "minute": "23'",
-    "score": "1-0",
-    "updated": "2026-12-20 20:35 IST",
-    "note": "Sources: WhoScored live, Sport.ua live"
+    "minute": "65'",
+    "score": "1-1",
+    "updated": "2026-12-20 21:26 IST",
+    "note": "Suzuki 16' (Freiburg); Mittelstadt 48' (Stuttgart). Sources: t-online ticker, WhoScored live (Sport.ua showed 2-1, unconfirmed)"
    }
   },
   {
@@ -1544,7 +1544,14 @@
     "home": null,
     "away": null
    },
-   "league": "belgian"
+   "league": "belgian",
+   "live": {
+    "status": "HT",
+    "minute": "HT",
+    "score": "2-0",
+    "updated": "2026-12-20 21:26 IST",
+    "note": "Sources: Sport.ua live, WhoScored live"
+   }
   },
   {
    "id": "2026-12-20-celta-atletico",
@@ -1683,7 +1690,14 @@
      ]
     }
    },
-   "refreshed": "2026-12-20 20:35 IST"
+   "refreshed": "2026-12-20 20:35 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": "39'",
+    "score": "0-0",
+    "updated": "2026-12-20 21:26 IST",
+    "note": "Sources: Sport.ua live, WhoScored live"
+   }
   },
   {
    "id": "2026-12-20-nacional-moreirense",
@@ -1721,7 +1735,14 @@
     "home": null,
     "away": null
    },
-   "league": "primeira"
+   "league": "primeira",
+   "live": {
+    "status": "LIVE",
+    "minute": "23'",
+    "score": "0-1",
+    "updated": "2026-12-20 21:26 IST",
+    "note": "Sources: Sport.ua live, WhoScored live"
+   }
   },
   {
    "id": "2026-12-20-goaheadeagles-ajax",
@@ -1759,7 +1780,14 @@
     "home": null,
     "away": null
    },
-   "league": "eredivisie"
+   "league": "eredivisie",
+   "live": {
+    "status": "LIVE",
+    "minute": "8'",
+    "score": "0-0",
+    "updated": "2026-12-20 21:26 IST",
+    "note": "Sources: Sport.ua live, WhoScored live"
+   }
   },
   {
    "id": "2026-12-20-arsenal-manutd",
@@ -1778,8 +1806,8 @@
     "away": "19th, 11 pts (19-32). Lost 2-1 to Palace; no away league win."
    },
    "injuries": {
-    "home": "Saka out (quad). Zubimendi back in contention.",
-    "away": "Out: Baleba, Sesko, Yoro, Ugarte. Doubtful: De Ligt, Cunha, L. Martinez."
+    "home": "Saliba dropped to the bench. Saka out (quad). Zubimendi back in contention.",
+    "away": "De Ligt and Martinez not fit; Cunha only on the bench after a knock. Out: Baleba, Sesko, Yoro, Ugarte. Doubtful: De Ligt, Cunha, L. Martinez."
    },
    "style": {
     "home": "25 scored, 12 conceded; conceded in 7 straight.",
@@ -1803,8 +1831,8 @@
    },
    "league": "epl",
    "lineups": {
-    "status": "probable",
-    "source": "Predicted XIs, The Football Faithful, 19 Dec",
+    "status": "confirmed",
+    "source": "Official XIs via Sports Mole, 20 Dec 21:26 IST",
     "home": {
      "formation": "4-2-3-1",
      "rows": [
@@ -1818,21 +1846,21 @@
         "name": "White"
        },
        {
-        "name": "Saliba"
+        "name": "Konsa"
        },
        {
         "name": "Gabriel"
        },
        {
-        "name": "Calafiori"
+        "name": "Hincapie"
        }
       ],
       [
        {
-        "name": "Rice"
+        "name": "Guimaraes"
        },
        {
-        "name": "Guimaraes"
+        "name": "Rice"
        }
       ],
       [
@@ -1866,42 +1894,43 @@
         "name": "Dalot"
        },
        {
+        "name": "Shaw"
+       },
+       {
         "name": "Maguire"
        },
        {
-        "name": "Heaven"
-       },
-       {
-        "name": "Shaw"
+        "name": "Mazraoui"
        }
       ],
       [
-       {
-        "name": "Tielemans"
-       },
        {
         "name": "Santos"
+       },
+       {
+        "name": "Mainoo"
        }
       ],
       [
        {
-        "name": "Mbeumo"
+        "name": "Mount"
        },
        {
         "name": "Fernandes"
        },
        {
-        "name": "Mount"
+        "name": "Mbeumo"
        }
       ],
       [
        {
-        "name": "Zirkzee"
+        "name": "Rashford"
        }
       ]
      ]
     }
-   }
+   },
+   "refreshed": "2026-12-20 21:26 IST"
   },
   {
    "id": "2026-12-20-union-hoffenheim",
@@ -1939,7 +1968,106 @@
     "home": null,
     "away": null
    },
-   "league": "bundesliga"
+   "league": "bundesliga",
+   "lineups": {
+    "status": "confirmed",
+    "source": "Official XIs via WhoScored, 20 Dec 21:26 IST",
+    "home": {
+     "formation": "3-5-2",
+     "rows": [
+      [
+       {
+        "name": "Ronnow"
+       }
+      ],
+      [
+       {
+        "name": "Friedrich"
+       },
+       {
+        "name": "Van den Bosch"
+       },
+       {
+        "name": "Querfeld"
+       }
+      ],
+      [
+       {
+        "name": "Trimmel"
+       },
+       {
+        "name": "Kemlein"
+       },
+       {
+        "name": "Aebischer"
+       },
+       {
+        "name": "Jeong"
+       },
+       {
+        "name": "Rothe"
+       }
+      ],
+      [
+       {
+        "name": "Latte Lath"
+       },
+       {
+        "name": "Ilic"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-1-3-2",
+     "rows": [
+      [
+       {
+        "name": "Baumann"
+       }
+      ],
+      [
+       {
+        "name": "Coufal"
+       },
+       {
+        "name": "Machida"
+       },
+       {
+        "name": "Hranac"
+       },
+       {
+        "name": "Rots"
+       }
+      ],
+      [
+       {
+        "name": "Avdullahu"
+       }
+      ],
+      [
+       {
+        "name": "Conte"
+       },
+       {
+        "name": "Daghim"
+       },
+       {
+        "name": "Wimmer"
+       }
+      ],
+      [
+       {
+        "name": "Asllani"
+       },
+       {
+        "name": "Hlozek"
+       }
+      ]
+     ]
+    }
+   },
+   "refreshed": "2026-12-20 21:26 IST"
   },
   {
    "id": "2026-12-20-riviera-monaco",
@@ -3484,6 +3612,88 @@
    "score": "0-2",
    "status": "FT",
    "note": "Winkler and one more. Sources: WhoScored live, Sport.ua live"
+  },
+  "2026-12-20-rayo-malaga": {
+   "home": "Rayo Vallecano",
+   "away": "Malaga",
+   "comp": "La Liga, matchday 17",
+   "date": "2026-12-20",
+   "score": "3-2",
+   "status": "FT",
+   "note": "Nino 3' (Malaga); Herrero own goal 23'; Pedrosa 50'; De Frutos 52'; Nino 82'. Sources: Sport.ua live, WhoScored live"
+  },
+  "2026-12-20-cambuur-groningen": {
+   "home": "Cambuur",
+   "away": "Groningen",
+   "comp": "Eredivisie, matchday 17",
+   "date": "2026-12-20",
+   "score": "1-2",
+   "status": "FT",
+   "note": "Sources: Sport.ua live, WhoScored live"
+  },
+  "2026-12-20-feyenoord-twente": {
+   "home": "Feyenoord",
+   "away": "Twente",
+   "comp": "Eredivisie, matchday 17",
+   "date": "2026-12-20",
+   "score": "1-4",
+   "status": "FT",
+   "note": "Zechiel 9' for Feyenoord; Twente scored four. Sources: Sport.ua live, WhoScored live"
+  },
+  "2026-12-20-venezia-monza": {
+   "home": "Venezia",
+   "away": "Monza",
+   "comp": "Serie A, matchday 16",
+   "date": "2026-12-20",
+   "score": "1-2",
+   "status": "FT",
+   "note": "Sources: Sport.ua live, WhoScored live"
+  },
+  "2026-12-20-castanet-marseille": {
+   "home": "Castanet",
+   "away": "Marseille",
+   "comp": "Coupe de France, round of 64",
+   "date": "2026-12-20",
+   "score": "0-5",
+   "status": "FT",
+   "note": "Paixao, Gouiri, Harit among the scorers. Sources: Sport.ua live, Footeo"
+  },
+  "2026-12-20-sable-rennes": {
+   "home": "Sable",
+   "away": "Rennes",
+   "comp": "Coupe de France, round of 64",
+   "date": "2026-12-20",
+   "score": "0-6",
+   "status": "FT",
+   "note": "Lepaul hat-trick, Nagida. Sources: Sport.ua live, Footeo"
+  },
+  "2026-12-20-parisfc-sochaux": {
+   "home": "Paris FC",
+   "away": "Sochaux",
+   "comp": "Coupe de France, round of 64",
+   "date": "2026-12-20",
+   "score": "2-3",
+   "status": "FT",
+   "note": "Djoco 2 for Sochaux. Sources: Sport.ua live, Footeo"
+  },
+  "2026-12-20-valenciennes-lille": {
+   "home": "Valenciennes",
+   "away": "Lille",
+   "comp": "Coupe de France, round of 64",
+   "date": "2026-12-20",
+   "score": "1-3",
+   "status": "FT",
+   "note": "Giroud pen for Lille. Sources: Sport.ua live, Footeo"
+  },
+  "2026-12-20-lyon-nancy": {
+   "home": "Lyon",
+   "away": "Nancy",
+   "comp": "Coupe de France, round of 64",
+   "date": "2026-12-20",
+   "score": "2-2",
+   "status": "PEN",
+   "score90": "2-2",
+   "note": "No extra time; Lyon won 4-1 on penalties. Tacafred 13' (Nancy); Kluivert 25', Nakamura 46' (Lyon); Schnepp 90+ (Nancy). Sources: Sport.ua live, Footeo, Ouest-France, Olympique-et-Lyonnais"
   }
  }
 }
