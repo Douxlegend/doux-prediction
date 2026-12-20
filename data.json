@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-20 19:45 IST",
+ "updated": "2026-12-20 20:35 IST",
  "prematch_updated": "2026-12-20 09:15 IST",
  "date": "2026-12-20",
  "day_title": "Sunday 20 Dec: Arsenal v Man United, Atalanta v Napoli, Celta v Atletico, Deportivo v Real Madrid, Union SG v Brugge",
@@ -338,11 +338,11 @@
    },
    "refreshed": "2026-12-20 17:25 IST",
    "live": {
-    "status": "LIVE",
-    "minute": "59'",
-    "score": "0-1",
-    "updated": "2026-12-20 19:45 IST",
-    "note": "Winkler (assist Coosemans) before half-time. Sources: Sport.ua live, Sporza, Walfoot"
+    "status": "FT",
+    "minute": "90'",
+    "score": "0-2",
+    "updated": "2026-12-20 20:35 IST",
+    "note": "Winkler (assist Coosemans) before half-time, second goal after the break. Sources: WhoScored live, Sport.ua live"
    }
   },
   {
@@ -387,11 +387,11 @@
    },
    "league": "laliga",
    "live": {
-    "status": "HT",
-    "minute": "HT",
-    "score": "1-1",
-    "updated": "2026-12-20 19:45 IST",
-    "note": "Adrian Nino 3' (Malaga); Herrero own goal 23'. Malaga's Oscar Gonzalez reported sent off 25' (second yellow). Sources: Sport.ua live, Espacio Diario"
+    "status": "LIVE",
+    "minute": "90'",
+    "score": "3-2",
+    "updated": "2026-12-20 20:35 IST",
+    "note": "Nino 3' (Malaga); Herrero own goal 23'; Pedrosa 50'; De Frutos 52'; Nino 82'. Oscar Gonzalez booked 25'. Final whistle not yet confirmed by a second source. Sources: WhoScored live, Sport.ua live"
    }
   },
   {
@@ -433,10 +433,10 @@
    "league": "eredivisie",
    "live": {
     "status": "LIVE",
-    "minute": "20'",
-    "score": "0-0",
-    "updated": "2026-12-20 19:45 IST",
-    "note": "Cambuur's Binder off injured early. Sources: Sport.ua live, NOS liveblog"
+    "minute": "62'",
+    "score": "1-1",
+    "updated": "2026-12-20 20:35 IST",
+    "note": "Cambuur's Binder off injured early. Sources: WhoScored live, Sport.ua live"
    }
   },
   {
@@ -478,10 +478,10 @@
    "league": "eredivisie",
    "live": {
     "status": "LIVE",
-    "minute": "20'",
-    "score": "1-0",
-    "updated": "2026-12-20 19:45 IST",
-    "note": "Zechiel 9'. Sources: Sport.ua live, NOS liveblog"
+    "minute": "62'",
+    "score": "1-1",
+    "updated": "2026-12-20 20:35 IST",
+    "note": "Zechiel 9' for Feyenoord. Sources: WhoScored live, Sport.ua live"
    }
   },
   {
@@ -523,10 +523,10 @@
    "league": "cups",
    "live": {
     "status": "LIVE",
-    "minute": "5'",
-    "score": "0-0",
-    "updated": "2026-12-20 19:45 IST",
-    "note": "Sources: Sport.ua live"
+    "minute": "47'",
+    "score": "2-1",
+    "updated": "2026-12-20 20:35 IST",
+    "note": "Sources: WhoScored live, Sport.ua live"
    }
   },
   {
@@ -568,10 +568,10 @@
    "league": "cups",
    "live": {
     "status": "LIVE",
-    "minute": "5'",
-    "score": "0-0",
-    "updated": "2026-12-20 19:45 IST",
-    "note": "Sources: Sport.ua live"
+    "minute": "49'",
+    "score": "1-0",
+    "updated": "2026-12-20 20:35 IST",
+    "note": "Sources: WhoScored live, Sport.ua live"
    }
   },
   {
@@ -613,10 +613,10 @@
    "league": "cups",
    "live": {
     "status": "LIVE",
-    "minute": "5'",
-    "score": "0-0",
-    "updated": "2026-12-20 19:45 IST",
-    "note": "Sources: Sport.ua live"
+    "minute": "49'",
+    "score": "0-4",
+    "updated": "2026-12-20 20:35 IST",
+    "note": "Sources: WhoScored live, Sport.ua live"
    }
   },
   {
@@ -658,10 +658,10 @@
    "league": "cups",
    "live": {
     "status": "LIVE",
-    "minute": "5'",
-    "score": "0-0",
-    "updated": "2026-12-20 19:45 IST",
-    "note": "Sources: Sport.ua live"
+    "minute": "51'",
+    "score": "0-4",
+    "updated": "2026-12-20 20:35 IST",
+    "note": "Sources: WhoScored live, Sport.ua live"
    }
   },
   {
@@ -703,10 +703,10 @@
    "league": "cups",
    "live": {
     "status": "LIVE",
-    "minute": "5'",
-    "score": "0-0",
-    "updated": "2026-12-20 19:45 IST",
-    "note": "Sources: Sport.ua live"
+    "minute": "49'",
+    "score": "0-1",
+    "updated": "2026-12-20 20:35 IST",
+    "note": "Sources: WhoScored live, Sport.ua live"
    }
   },
   {
@@ -842,7 +842,14 @@
      ]
     }
    },
-   "refreshed": "2026-12-20 19:45 IST"
+   "refreshed": "2026-12-20 19:45 IST",
+   "live": {
+    "status": "HT",
+    "minute": "HT",
+    "score": "1-0",
+    "updated": "2026-12-20 20:35 IST",
+    "note": "Sources: WhoScored live, Sport.ua live"
+   }
   },
   {
    "id": "2026-12-20-venezia-monza",
@@ -979,7 +986,14 @@
      ]
     }
    },
-   "refreshed": "2026-12-20 19:45 IST"
+   "refreshed": "2026-12-20 19:45 IST",
+   "live": {
+    "status": "HT",
+    "minute": "HT",
+    "score": "1-1",
+    "updated": "2026-12-20 20:35 IST",
+    "note": "Sources: WhoScored live, Sport.ua live"
+   }
   },
   {
    "id": "2026-12-20-brighton-ipswich",
@@ -1122,7 +1136,14 @@
      ]
     }
    },
-   "refreshed": "2026-12-20 19:45 IST"
+   "refreshed": "2026-12-20 19:45 IST",
+   "live": {
+    "status": "HT",
+    "minute": "HT",
+    "score": "1-0",
+    "updated": "2026-12-20 20:35 IST",
+    "note": "Sources: WhoScored live, Sport.ua live"
+   }
   },
   {
    "id": "2026-12-20-forest-everton",
@@ -1261,7 +1282,14 @@
      ]
     }
    },
-   "refreshed": "2026-12-20 19:45 IST"
+   "refreshed": "2026-12-20 19:45 IST",
+   "live": {
+    "status": "HT",
+    "minute": "HT",
+    "score": "1-0",
+    "updated": "2026-12-20 20:35 IST",
+    "note": "Sources: WhoScored live, Sport.ua live"
+   }
   },
   {
    "id": "2026-12-20-sunderland-palace",
@@ -1422,7 +1450,14 @@
      ]
     }
    },
-   "refreshed": "2026-12-20 19:45 IST"
+   "refreshed": "2026-12-20 19:45 IST",
+   "live": {
+    "status": "HT",
+    "minute": "HT",
+    "score": "0-2",
+    "updated": "2026-12-20 20:35 IST",
+    "note": "Sources: WhoScored live, Sport.ua live"
+   }
   },
   {
    "id": "2026-12-20-freiburg-stuttgart",
@@ -1464,7 +1499,14 @@
     "home": null,
     "away": null
    },
-   "league": "bundesliga"
+   "league": "bundesliga",
+   "live": {
+    "status": "LIVE",
+    "minute": "23'",
+    "score": "1-0",
+    "updated": "2026-12-20 20:35 IST",
+    "note": "Sources: WhoScored live, Sport.ua live"
+   }
   },
   {
    "id": "2026-12-20-stvv-kortrijk",
@@ -1521,8 +1563,8 @@
     "away": "3rd, 35 pts (37-22). Won last two incl. 5-0 cup win."
    },
    "injuries": {
-    "home": "Out: Aspas, Alvaro Nunez; Febas suspended. Borja Iglesias 50/50.",
-    "away": "Out: Hjulmand, Baena, Sorloth; Lookman knee. Julian Alvarez 50/50."
+    "home": "Out: Aspas, Borja Iglesias, Caceres, Alvaro Nunez; Febas suspended.",
+    "away": "Out: Julian Alvarez (not in squad), Hjulmand, Baena, Sorloth, Lookman, Jorge Dominguez."
    },
    "style": {
     "home": "10.7 shots a game, 3.6 on target.",
@@ -1546,8 +1588,8 @@
    },
    "league": "laliga",
    "lineups": {
-    "status": "probable",
-    "source": "Predicted XIs, The Football Faithful, 19 Dec",
+    "status": "confirmed",
+    "source": "Confirmed XIs (WhoScored, World Soccer Talk, 20 Dec, 8:45 PM IST kickoff). Julian Alvarez not in Atletico's squad; Jonathan David and Le Normand on the bench. Marcos Alonso, Jutgla and Galan on Celta's bench.",
     "home": {
      "formation": "3-4-3",
      "rows": [
@@ -1558,13 +1600,13 @@
       ],
       [
        {
-        "name": "Javi Rodriguez"
+        "name": "Starfelt"
        },
        {
         "name": "Lago"
        },
        {
-        "name": "Marcos Alonso"
+        "name": "Javi Rodriguez"
        }
       ],
       [
@@ -1572,30 +1614,30 @@
         "name": "Carreira"
        },
        {
-        "name": "Burcio"
-       },
-       {
         "name": "Moriba"
        },
        {
-        "name": "Galan"
+        "name": "Burcio"
+       },
+       {
+        "name": "Javi Rueda"
        }
       ],
       [
        {
-        "name": "Jutgla"
+        "name": "Arcos"
+       },
+       {
+        "name": "H. Alvarez"
        },
        {
         "name": "Duran"
-       },
-       {
-        "name": "Alvarez"
        }
       ]
      ]
     },
     "away": {
-     "formation": "4-3-3",
+     "formation": "4-4-2",
      "rows": [
       [
        {
@@ -1613,10 +1655,13 @@
         "name": "Hancko"
        },
        {
-        "name": "Martinez"
+        "name": "Grimaldo"
        }
       ],
       [
+       {
+        "name": "G. Simeone"
+       },
        {
         "name": "Cardoso"
        },
@@ -1629,18 +1674,16 @@
       ],
       [
        {
-        "name": "G. Simeone"
-       },
-       {
-        "name": "David"
-       },
-       {
         "name": "Kang-in Lee"
+       },
+       {
+        "name": "Arnau Ortiz"
        }
       ]
      ]
     }
-   }
+   },
+   "refreshed": "2026-12-20 20:35 IST"
   },
   {
    "id": "2026-12-20-nacional-moreirense",
@@ -3432,6 +3475,15 @@
    "score": "1-3",
    "status": "FT",
    "note": "Pellegrino; Darmian, Piccoli pen, Odgaard. Oulai sent off. Sources: Goal.com, Stadiosport"
+  },
+  "2026-12-20-standard-anderlecht": {
+   "home": "Standard Liege",
+   "away": "Anderlecht",
+   "comp": "Belgian Pro League",
+   "date": "2026-12-20",
+   "score": "0-2",
+   "status": "FT",
+   "note": "Winkler and one more. Sources: WhoScored live, Sport.ua live"
   }
  }
 }
