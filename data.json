@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-22 02:25 IST",
+ "updated": "2026-12-22 03:35 IST",
  "prematch_updated": "2026-12-22 01:35 IST",
  "date": "2026-12-21",
  "day_title": "Monday 21 Dec: Chelsea v Aston Villa, Athletic v Betis, Rio Ave v Benfica, Famalicao v Porto",
@@ -446,9 +446,10 @@
    "refreshed": "2026-12-22 01:35 IST",
    "live": {
     "status": "LIVE",
-    "minute": null,
+    "minute": 88,
     "score": "0-2",
-    "updated": "2026-12-22 02:25 IST"
+    "updated": "2026-12-22 03:35 IST",
+    "note": "Alysson 9 and 37 for Villa; a Welbeck goal was ruled out by VAR. Final whistle not yet confirmed. Sources: theScore, VAVEL"
    }
   },
   {
@@ -599,9 +600,10 @@
    "refreshed": "2026-12-22 01:35 IST",
    "live": {
     "status": "LIVE",
-    "minute": null,
-    "score": "0-1",
-    "updated": "2026-12-22 02:25 IST"
+    "minute": 72,
+    "score": "2-1",
+    "updated": "2026-12-22 03:35 IST",
+    "note": "Deossa 10 for Betis; Navarro 49 and Nico Williams 66 for Athletic. Last confirmed at 72 minutes; final not yet confirmed. Source: VAVEL"
    }
   },
   {
@@ -743,7 +745,14 @@
      ]
     }
    },
-   "refreshed": "2026-12-22 01:35 IST"
+   "refreshed": "2026-12-22 01:35 IST",
+   "live": {
+    "status": "HT",
+    "minute": 45,
+    "score": "1-3",
+    "updated": "2026-12-22 03:35 IST",
+    "note": "Samu 15 and 30, Borja Sainz 45+2 for Porto; Aranda 26 for Famalicao. Sources: Maisfutebol, VAVEL"
+   }
   }
  ],
  "fan_note": "Fan views from Reddit, X and YouTube could not be read today, so the crowd line uses tipsters, previews and betting-model numbers. Lineups confirmed for tonight's games except Braga v Viseu (Tuesday). Portuguese odds came from one site and may be off.",
