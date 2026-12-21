@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-22 00:25 IST",
- "prematch_updated": "2026-12-21 23:30 IST",
+ "updated": "2026-12-22 01:35 IST",
+ "prematch_updated": "2026-12-22 01:35 IST",
  "date": "2026-12-21",
  "day_title": "Monday 21 Dec: Chelsea v Aston Villa, Athletic v Betis, Rio Ave v Benfica, Famalicao v Porto",
  "day_note": "Four games kick off late tonight India time, from 12:15 AM to 2:15 AM Tuesday: one Premier League game, one in La Liga and two in Portugal. Braga v Academico de Viseu is on Tuesday night instead (12:15 AM Wednesday IST). No Serie A, Bundesliga, Ligue 1, Eredivisie, Belgian or cup games found for today. Odds were read on 20 Dec; check them again before you bet. Yesterday's final scores are in the results list.",
@@ -154,9 +154,9 @@
    "refreshed": "2026-12-21 23:30 IST",
    "live": {
     "status": "LIVE",
-    "minute": 1,
-    "score": "0-0",
-    "updated": "2026-12-22 00:18 IST"
+    "minute": 46,
+    "score": "1-2",
+    "updated": "2026-12-22 01:35 IST"
    }
   },
   {
@@ -319,8 +319,8 @@
     "away": "9th, 22 pts (27-23). D D W D W: won 6-0 at Coventry; three draws in five."
    },
    "injuries": {
-    "home": "Out: Reece James, Anselmino, Hato, Emegha. Doubtful: Joao Pedro, Caicedo.",
-    "away": "Out: Onana, Goretzka, Lindelof. Doubtful: Mings, Ruggeri."
+    "home": "Out: Reece James, Anselmino, Hato, Emegha. Palmer and Joao Pedro on the bench; Caicedo starts.",
+    "away": "Out: Onana, Goretzka, Lindelof. Mings fit, Ruggeri available."
    },
    "style": {
     "home": "12.5 shots, 5.5 on target a game; Palmer 30 chances created.",
@@ -342,7 +342,108 @@
     "home": null,
     "away": null
    },
-   "league": "epl"
+   "league": "epl",
+   "lineups": {
+    "status": "confirmed",
+    "source": "The False 9, WhoScored, 101 Great Goals, 21 Dec",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Martinez"
+       }
+      ],
+      [
+       {
+        "name": "Gusto"
+       },
+       {
+        "name": "Acheampong"
+       },
+       {
+        "name": "Colwill"
+       },
+       {
+        "name": "Chavarria"
+       }
+      ],
+      [
+       {
+        "name": "Lavia"
+       },
+       {
+        "name": "Caicedo"
+       }
+      ],
+      [
+       {
+        "name": "Estevao"
+       },
+       {
+        "name": "Rogers"
+       },
+       {
+        "name": "Pedro Neto"
+       }
+      ],
+      [
+       {
+        "name": "Welbeck"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Suzuki"
+       }
+      ],
+      [
+       {
+        "name": "Cash"
+       },
+       {
+        "name": "Harwood-Bellis"
+       },
+       {
+        "name": "Torres"
+       },
+       {
+        "name": "Maatsen"
+       }
+      ],
+      [
+       {
+        "name": "Kamara"
+       },
+       {
+        "name": "Joao Gomes"
+       }
+      ],
+      [
+       {
+        "name": "Alysson"
+       },
+       {
+        "name": "McGinn"
+       },
+       {
+        "name": "Manzambi"
+       }
+      ],
+      [
+       {
+        "name": "Jackson"
+       }
+      ]
+     ]
+    }
+   },
+   "refreshed": "2026-12-22 01:35 IST"
   },
   {
    "id": "2026-12-21-athletic-betis",
@@ -390,10 +491,10 @@
    },
    "league": "laliga",
    "lineups": {
-    "status": "probable",
-    "source": "Comuniate and El Gol Digital, 18-20 Dec",
+    "status": "confirmed",
+    "source": "Comuniate, El Pespunte, 21 Dec",
     "home": {
-     "formation": "4-3-3",
+     "formation": "4-2-3-1",
      "rows": [
       [
        {
@@ -402,10 +503,10 @@
       ],
       [
        {
-        "name": "Areso"
+        "name": "Hugo Rincon"
        },
        {
-        "name": "Paredes"
+        "name": "Vivian"
        },
        {
         "name": "Laporte"
@@ -419,27 +520,29 @@
         "name": "Ruiz de Galarreta"
        },
        {
-        "name": "Sancet"
-       },
-       {
         "name": "Gerenabarrena"
        }
       ],
       [
        {
-        "name": "Nico Williams"
+        "name": "Robert Navarro"
        },
+       {
+        "name": "Sancet"
+       },
+       {
+        "name": "Nico Williams"
+       }
+      ],
+      [
        {
         "name": "Inaki Williams"
-       },
-       {
-        "name": "Berenguer"
        }
       ]
      ]
     },
     "away": {
-     "formation": "4-3-3",
+     "formation": "4-2-3-1",
      "rows": [
       [
        {
@@ -448,7 +551,7 @@
       ],
       [
        {
-        "name": "Ortiz"
+        "name": "Bellerin"
        },
        {
         "name": "Bartra"
@@ -457,7 +560,7 @@
         "name": "Natan"
        },
        {
-        "name": "Fran Garcia"
+        "name": "Firpo"
        }
       ],
       [
@@ -466,25 +569,28 @@
        },
        {
         "name": "Marc Roca"
-       },
-       {
-        "name": "Isco"
        }
       ],
       [
        {
-        "name": "Riquelme"
+        "name": "Ruibal"
        },
        {
-        "name": "Cucho Hernandez"
+        "name": "Isco"
        },
        {
         "name": "Abde"
        }
+      ],
+      [
+       {
+        "name": "Cucho Hernandez"
+       }
       ]
      ]
     }
-   }
+   },
+   "refreshed": "2026-12-22 01:35 IST"
   },
   {
    "id": "2026-12-21-famalicao-porto",
@@ -528,25 +634,25 @@
    },
    "league": "primeira",
    "lineups": {
-    "status": "probable",
-    "source": "RatingBet, 20 Dec",
+    "status": "confirmed",
+    "source": "SPORT TV, A Bola, 21 Dec",
     "home": {
      "formation": "4-2-3-1",
      "rows": [
       [
        {
-        "name": "Karevich"
+        "name": "Carevic"
        }
       ],
       [
        {
-        "name": "Pinheiro"
+        "name": "Rodrigo Pinheiro"
        },
        {
         "name": "Rofino"
        },
        {
-        "name": "van Breemen"
+        "name": "Realpe"
        },
        {
         "name": "Bondo"
@@ -554,10 +660,10 @@
       ],
       [
        {
-        "name": "van de Looi"
+        "name": "De Amorim"
        },
        {
-        "name": "Paulo Moreira"
+        "name": "Van de Looi"
        }
       ],
       [
@@ -573,7 +679,7 @@
       ],
       [
        {
-        "name": "Kutsa"
+        "name": "Koutsias"
        }
       ]
      ]
@@ -588,7 +694,7 @@
       ],
       [
        {
-        "name": "Martim Fernandes"
+        "name": "Alberto Costa"
        },
        {
         "name": "Bednarek"
@@ -613,21 +719,22 @@
       ],
       [
        {
-        "name": "William Gomes"
+        "name": "Pepe"
        },
        {
         "name": "Samu"
        },
        {
-        "name": "Pepe"
+        "name": "Borja Sainz"
        }
       ]
      ]
     }
-   }
+   },
+   "refreshed": "2026-12-22 01:35 IST"
   }
  ],
- "fan_note": "Fan views from Reddit, X and YouTube could not be read today, so the crowd line uses tipsters, previews and betting-model numbers. Lineups are probable, not confirmed. Portuguese odds came from one site and may be off.",
+ "fan_note": "Fan views from Reddit, X and YouTube could not be read today, so the crowd line uses tipsters, previews and betting-model numbers. Lineups confirmed for tonight's games except Braga v Viseu (Tuesday). Portuguese odds came from one site and may be off.",
  "picks": [
   {
    "id": "s-2026-12-16-liverpool",
