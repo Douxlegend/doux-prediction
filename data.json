@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated": "2026-12-21 09:00 IST",
- "prematch_updated": "2026-12-21 09:00 IST",
+ "updated": "2026-12-21 23:30 IST",
+ "prematch_updated": "2026-12-21 23:30 IST",
  "date": "2026-12-21",
  "day_title": "Monday 21 Dec: Chelsea v Aston Villa, Athletic v Betis, Rio Ave v Benfica, Famalicao v Porto",
- "day_note": "All five games kick off late tonight India time, from 12:15 AM to 2:15 AM Tuesday: one Premier League game, one in La Liga and three in Portugal. No Serie A, Bundesliga, Ligue 1, Eredivisie, Belgian or cup games found for today. Odds were read on 20 Dec; check them again before you bet. Yesterday's final scores are in the results list.",
+ "day_note": "Four games kick off late tonight India time, from 12:15 AM to 2:15 AM Tuesday: one Premier League game, one in La Liga and two in Portugal. Braga v Academico de Viseu is on Tuesday night instead (12:15 AM Wednesday IST). No Serie A, Bundesliga, Ligue 1, Eredivisie, Belgian or cup games found for today. Odds were read on 20 Dec; check them again before you bet. Yesterday's final scores are in the results list.",
  "matches": [
   {
    "id": "2026-12-21-rioave-benfica",
@@ -24,7 +24,7 @@
    },
    "injuries": {
     "home": "None reported.",
-    "away": "None reported."
+    "away": "None reported. Tomas Araujo back from suspension; Aursnes starts in place of Sudakov."
    },
    "style": {
     "home": "xG 0.8 for, 1.7 against; 6 shots a game, 12 conceded.",
@@ -52,44 +52,44 @@
    },
    "league": "primeira",
    "lineups": {
-    "status": "probable",
-    "source": "RatingBet, 20 Dec",
+    "status": "confirmed",
+    "source": "SPORT TV, A Bola, Noticias ao Minuto, 21 Dec",
     "home": {
-     "formation": "4-1-4-1",
+     "formation": "4-2-3-1",
      "rows": [
       [
        {
-        "name": "van der Gouw"
+        "name": "Van der Gouw"
        }
       ],
       [
        {
-        "name": "Ndoye"
+        "name": "Joao Tome"
        },
        {
-        "name": "Lomboto"
+        "name": "Ntoi"
        },
        {
-        "name": "Abbey"
+        "name": "Gustavo Mancha"
        },
        {
-        "name": "Petrasso"
+        "name": "Nelson Abbey"
        }
       ],
       [
        {
         "name": "Liavas"
+       },
+       {
+        "name": "Diogo Nascimento"
        }
       ],
       [
        {
-        "name": "Galchik"
+        "name": "Clemmensen"
        },
        {
-        "name": "Ryan Guilherme"
-       },
-       {
-        "name": "Diogo Nascimento"
+        "name": "Brandon Aguilera"
        },
        {
         "name": "Diogo Bezerra"
@@ -97,7 +97,7 @@
       ],
       [
        {
-        "name": "Tamble"
+        "name": "Tamble Monteiro"
        }
       ]
      ]
@@ -126,10 +126,10 @@
       ],
       [
        {
-        "name": "Palhinha"
+        "name": "Aursnes"
        },
        {
-        "name": "Sudakov"
+        "name": "Palhinha"
        }
       ],
       [
@@ -150,19 +150,20 @@
       ]
      ]
     }
-   }
+   },
+   "refreshed": "2026-12-21 23:30 IST"
   },
   {
    "id": "2026-12-21-braga-viseu",
    "comp": "Primeira Liga, matchday 15",
-   "kickoff_ist": "2026-12-22T00:15",
+   "kickoff_ist": "2026-12-23T00:15",
    "home": "Braga",
    "away": "Academico de Viseu",
    "odds": {
     "home": 1.44,
-    "draw": 4.74,
-    "away": 7.85,
-    "where": "Linebet via RatingBet, 20 Dec"
+    "draw": 4.8,
+    "away": 6.5,
+    "where": "Ladbrokes/Coral via ToffeeWeb, 21 Dec"
    },
    "form": {
     "home": "Won 3 of last 5 league games; lost 3-2 at Benfica last round.",
@@ -177,7 +178,7 @@
     "away": "1.29 scored, 1.36 conceded a game."
    },
    "attack": "Braga stronger, but the gap is smaller than the odds suggest.",
-   "crowd": "RatingBet: Braga -1 handicap. Kickoff time from RTP (Monday, about two hours before Porto); one site lists 22 Dec, so check it.",
+   "crowd": "RatingBet: Braga -1 handicap. Kickoff moved: Tuesday 22 Dec, 18:45 Portugal time, which is 12:15 AM Wednesday 23 Dec IST (ToffeeWeb, Infobetting, RatingBet).",
    "sources": [
     {
      "name": "RatingBet",
@@ -292,7 +293,8 @@
       ]
      ]
     }
-   }
+   },
+   "refreshed": "2026-12-21 23:30 IST"
   },
   {
    "id": "2026-12-21-chelsea-astonvilla",
