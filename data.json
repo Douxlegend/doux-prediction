@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-22 01:35 IST",
+ "updated": "2026-12-22 02:25 IST",
  "prematch_updated": "2026-12-22 01:35 IST",
  "date": "2026-12-21",
  "day_title": "Monday 21 Dec: Chelsea v Aston Villa, Athletic v Betis, Rio Ave v Benfica, Famalicao v Porto",
@@ -153,10 +153,10 @@
    },
    "refreshed": "2026-12-21 23:30 IST",
    "live": {
-    "status": "LIVE",
-    "minute": 46,
-    "score": "1-2",
-    "updated": "2026-12-22 01:35 IST"
+    "status": "FT",
+    "minute": 90,
+    "score": "2-5",
+    "updated": "2026-12-22 02:25 IST"
    }
   },
   {
@@ -443,7 +443,13 @@
      ]
     }
    },
-   "refreshed": "2026-12-22 01:35 IST"
+   "refreshed": "2026-12-22 01:35 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": null,
+    "score": "0-2",
+    "updated": "2026-12-22 02:25 IST"
+   }
   },
   {
    "id": "2026-12-21-athletic-betis",
@@ -590,7 +596,13 @@
      ]
     }
    },
-   "refreshed": "2026-12-22 01:35 IST"
+   "refreshed": "2026-12-22 01:35 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": null,
+    "score": "0-1",
+    "updated": "2026-12-22 02:25 IST"
+   }
   },
   {
    "id": "2026-12-21-famalicao-porto",
@@ -1894,6 +1906,15 @@
    "score": "1-1",
    "status": "FT",
    "note": "Gustavo Silva 63' (Vitoria); Santa Clara equalised with a penalty at 90+6. Sources: Observador, SAPO"
+  },
+  "2026-12-21-rioave-benfica": {
+   "home": "Rio Ave",
+   "away": "Benfica",
+   "comp": "Primeira Liga, matchday 15",
+   "date": "2026-12-21",
+   "score": "2-5",
+   "status": "FT",
+   "note": "Decided in 90 minutes. Tamble Monteiro 11' and Sellouki for Rio Ave; Bah, Pavlidis 2 (both penalties), Echeverri and Sudakov for Benfica. Sources: Maisfutebol, Observador"
   }
  }
 }
