@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-23 00:25 IST",
- "prematch_updated": "2026-12-23 00:25 IST",
+ "updated": "2026-12-23 01:25 IST",
+ "prematch_updated": "2026-12-23 01:25 IST",
  "date": "2026-12-22",
  "day_title": "Tuesday 22 Dec: Inter v Lazio (Super Cup final), Braga v Viseu, Sporting v Estoril",
  "day_note": "Three games late tonight India time, from 12:15 AM to 2:15 AM Wednesday: the Italian Super Cup final at San Siro and two Portuguese league games. No Premier League, La Liga, Bundesliga, Ligue 1, Eredivisie, Belgian or UEFA games today; the Premier League returns on 26 Dec. Odds were read on 21 Dec; check them again before you bet. Last night's final scores are in the results list.",
@@ -173,9 +173,10 @@
    "refreshed": "2026-12-22 23:35 IST",
    "live": {
     "status": "LIVE",
-    "minute": "10'",
-    "score": "0-0",
-    "updated": "2026-12-23 00:25 IST"
+    "minute": "50'",
+    "score": "1-0",
+    "updated": "2026-12-23 01:25 IST",
+    "note": "Gabriel Silva 44' (assist Moutinho). Sources: Sporting Life live, Dia de Jogo"
    }
   },
   {
@@ -338,7 +339,7 @@
     "away": "18th (bottom), 6 pts; 8 scored, 23 conceded. Last five LLLDW."
    },
    "injuries": {
-    "home": "Nuno Santos injured; Debast and Alexandropoulos suspended (one report also lists Maxi Araujo).",
+    "home": "Nuno Santos injured; Alexandropoulos suspended. Fonseca made eight changes before the derby: Catamo, Joao Simoes, Debast and Quaresma on the bench (official XI, Noticias ao Minuto, A Bola).",
     "away": "None reported."
    },
    "style": {
@@ -359,8 +360,8 @@
    },
    "league": "primeira",
    "lineups": {
-    "status": "probable",
-    "source": "Football Faithful, 21 Dec",
+    "status": "confirmed",
+    "source": "Official XIs via Noticias ao Minuto and A Bola, 22 Dec (positions inferred from listing order; no shirt numbers published)",
     "home": {
      "formation": "4-3-3",
      "rows": [
@@ -380,29 +381,29 @@
         "name": "Goncalo Inacio"
        },
        {
-        "name": "Maxi Araujo"
+        "name": "Blopa"
        }
       ],
       [
-       {
-        "name": "Joao Simoes"
-       },
        {
         "name": "Altimira"
        },
        {
         "name": "Silas Andersen"
+       },
+       {
+        "name": "Zalazar"
        }
       ],
       [
        {
-        "name": "Geny Catamo"
+        "name": "Flavio Goncalves"
        },
        {
         "name": "Luis Suarez"
        },
        {
-        "name": "Flavio Goncalves"
+        "name": "Luis Guilherme"
        }
       ]
      ]
@@ -423,18 +424,18 @@
         "name": "Ferro"
        },
        {
-        "name": "Amissah"
+        "name": "Tsoungui"
        }
       ],
       [
        {
-        "name": "Ricard Sanchez"
+        "name": "Ricard Sendra"
        },
        {
         "name": "Holsgrove"
        },
        {
-        "name": "Tiago Araujo"
+        "name": "Amissah"
        },
        {
         "name": "Camblan"
@@ -456,7 +457,7 @@
      ]
     }
    },
-   "refreshed": "2026-12-22 08:55 IST"
+   "refreshed": "2026-12-23 01:25 IST"
   }
  ],
  "fan_note": "Fan views from Reddit, X and YouTube could not be read today, so the crowd line uses tipsters and previews. Lineups are probable, not confirmed. Portuguese odds came from one site and may be off.",
