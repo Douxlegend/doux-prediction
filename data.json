@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-22 23:35 IST",
- "prematch_updated": "2026-12-22 23:35 IST",
+ "updated": "2026-12-23 00:25 IST",
+ "prematch_updated": "2026-12-23 00:25 IST",
  "date": "2026-12-22",
  "day_title": "Tuesday 22 Dec: Inter v Lazio (Super Cup final), Braga v Viseu, Sporting v Estoril",
  "day_note": "Three games late tonight India time, from 12:15 AM to 2:15 AM Wednesday: the Italian Super Cup final at San Siro and two Portuguese league games. No Premier League, La Liga, Bundesliga, Ligue 1, Eredivisie, Belgian or UEFA games today; the Premier League returns on 26 Dec. Odds were read on 21 Dec; check them again before you bet. Last night's final scores are in the results list.",
@@ -52,8 +52,8 @@
    },
    "league": "primeira",
    "lineups": {
-    "status": "probable",
-    "source": "FotMob and VAVEL predicted XIs, 22 Dec; official lineups not out at 23:35 IST",
+    "status": "confirmed",
+    "source": "Official XIs via A Bola, 22 Dec",
     "home": {
      "formation": "4-2-3-1",
      "rows": [
@@ -73,8 +73,7 @@
         "num": 22
        },
        {
-        "name": "Arrey-Mbi",
-        "num": 26
+        "name": "Bajrami"
        },
        {
         "name": "Travassos",
@@ -93,8 +92,7 @@
       ],
       [
        {
-        "name": "Gabri Martinez",
-        "num": 11
+        "name": "Gabriel Silva"
        },
        {
         "name": "Horta",
@@ -107,8 +105,7 @@
       ],
       [
        {
-        "name": "Milosevic",
-        "num": 17
+        "name": "Fran Navarro"
        }
       ]
      ]
@@ -173,7 +170,13 @@
      ]
     }
    },
-   "refreshed": "2026-12-22 23:35 IST"
+   "refreshed": "2026-12-22 23:35 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": "10'",
+    "score": "0-0",
+    "updated": "2026-12-23 00:25 IST"
+   }
   },
   {
    "id": "2026-12-22-inter-lazio",
@@ -192,7 +195,7 @@
     "away": "Serie A leaders, 42 pts, unbeaten (13W 3D), 40 scored, 15 conceded; unbeaten in 18. Last five: 6-2 at Frosinone, 2-2 Atalanta, 3-0 Lecce, 1-1 Napoli, 2-1 Cagliari."
    },
    "injuries": {
-    "home": "Carlos Augusto out; Diouf doubtful. Thuram and Bastoni back; Calhanoglu and Zielinski back in training.",
+    "home": "Carlos Augusto out. Thuram, Bastoni and Zielinski start; Calhanoglu and Pio Esposito on the bench (official XI).",
     "away": "Sutalo likely out; Pedraza doubtful. Marusic fit; Dele-Bashiru back (reports differ)."
    },
    "style": {
@@ -221,8 +224,8 @@
    },
    "league": "cups",
    "lineups": {
-    "status": "probable",
-    "source": "KhelNow, 22 Dec",
+    "status": "confirmed",
+    "source": "Official XIs via Virgilio Sport, 22 Dec",
     "home": {
      "formation": "3-5-2",
      "rows": [
@@ -233,13 +236,13 @@
       ],
       [
        {
-        "name": "Pavard"
+        "name": "Bisseck"
        },
        {
         "name": "Akanji"
        },
        {
-        "name": "Bisseck"
+        "name": "Bastoni"
        }
       ],
       [
@@ -250,10 +253,10 @@
         "name": "Barella"
        },
        {
-        "name": "Stankovic"
+        "name": "Zielinski"
        },
        {
-        "name": "Mkhitaryan"
+        "name": "Sucic"
        },
        {
         "name": "Dimarco"
@@ -261,7 +264,7 @@
       ],
       [
        {
-        "name": "Esposito"
+        "name": "Thuram"
        },
        {
         "name": "Lautaro Martinez"
@@ -296,7 +299,7 @@
         "name": "Frattesi"
        },
        {
-        "name": "Belahyane"
+        "name": "Taylor"
        },
        {
         "name": "Rovella"
@@ -316,7 +319,7 @@
      ]
     }
    },
-   "refreshed": "2026-12-22 08:55 IST"
+   "refreshed": "2026-12-23 00:25 IST"
   },
   {
    "id": "2026-12-22-sporting-estoril",
