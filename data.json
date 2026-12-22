@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-22 08:55 IST",
- "prematch_updated": "2026-12-22 08:55 IST",
+ "updated": "2026-12-22 23:35 IST",
+ "prematch_updated": "2026-12-22 23:35 IST",
  "date": "2026-12-22",
  "day_title": "Tuesday 22 Dec: Inter v Lazio (Super Cup final), Braga v Viseu, Sporting v Estoril",
  "day_note": "Three games late tonight India time, from 12:15 AM to 2:15 AM Wednesday: the Italian Super Cup final at San Siro and two Portuguese league games. No Premier League, La Liga, Bundesliga, Ligue 1, Eredivisie, Belgian or UEFA games today; the Premier League returns on 26 Dec. Odds were read on 21 Dec; check them again before you bet. Last night's final scores are in the results list.",
@@ -23,8 +23,8 @@
     "away": "Promoted; level on 21 pts. Last five WLLLD; 1.0 scored, 1.6 conceded a game lately."
    },
    "injuries": {
-    "home": "Niakate out injured.",
-    "away": "None reported."
+    "home": "Out injured: Barisic, Lagerbielke, Niakate, Tomas Marques, Jonas Wind (FotMob, VAVEL, SportsGambler).",
+    "away": "Captain Luis Silva suspended; Miguel Brau injured (FotMob, VAVEL)."
    },
    "style": {
     "home": "1.31 scored, 1.08 conceded a game.",
@@ -53,51 +53,62 @@
    "league": "primeira",
    "lineups": {
     "status": "probable",
-    "source": "RatingBet, 20 Dec",
+    "source": "FotMob and VAVEL predicted XIs, 22 Dec; official lineups not out at 23:35 IST",
     "home": {
-     "formation": "3-4-1-2",
+     "formation": "4-2-3-1",
      "rows": [
       [
        {
-        "name": "Bernardo"
+        "name": "Bernardo Fontes",
+        "num": 31
        }
       ],
       [
        {
-        "name": "Arrey-Mbi"
+        "name": "Victor Gomez",
+        "num": 2
        },
        {
-        "name": "Lagerbielke"
+        "name": "Barcia",
+        "num": 22
        },
        {
-        "name": "Barisic"
+        "name": "Arrey-Mbi",
+        "num": 26
+       },
+       {
+        "name": "Travassos",
+        "num": 7
        }
       ],
       [
        {
-        "name": "Gabri Martinez"
+        "name": "Moutinho",
+        "num": 8
        },
        {
-        "name": "Moutinho"
-       },
-       {
-        "name": "Gorby"
-       },
-       {
-        "name": "Dorgeles"
+        "name": "Gorby",
+        "num": 29
        }
       ],
       [
        {
-        "name": "Horta"
+        "name": "Gabri Martinez",
+        "num": 11
+       },
+       {
+        "name": "Horta",
+        "num": 21
+       },
+       {
+        "name": "Pau Victor",
+        "num": 10
        }
       ],
       [
        {
-        "name": "Pau Victor"
-       },
-       {
-        "name": "Fran Navarro"
+        "name": "Milosevic",
+        "num": 17
        }
       ]
      ]
@@ -107,51 +118,62 @@
      "rows": [
       [
        {
-        "name": "Everton"
+        "name": "Ewerton",
+        "num": 98
        }
       ],
       [
        {
-        "name": "Robinho"
+        "name": "Tomas Domingos",
+        "num": 21
        },
        {
-        "name": "Gamboa"
+        "name": "Anthony Correia",
+        "num": 41
        },
        {
-        "name": "Michelis"
+        "name": "Michelis",
+        "num": 2
        },
        {
-        "name": "Gustavo Costa"
+        "name": "Gu Costa",
+        "num": 57
        }
       ],
       [
        {
-        "name": "Messeguem"
+        "name": "Messeguem",
+        "num": 14
        },
        {
-        "name": "Luis Silva"
+        "name": "Ceitil",
+        "num": 6
        }
       ],
       [
        {
-        "name": "Mortimer"
+        "name": "Joao Guilherme",
+        "num": 31
        },
        {
-        "name": "Kahraman"
+        "name": "Kahraman",
+        "num": 8
        },
        {
-        "name": "Joao Guilherme"
+        "name": "Alvaro Zamora",
+        "num": 10
        }
       ],
       [
        {
-        "name": "Andre Clovis"
+        "name": "Andre Clovis",
+        "num": 33
        }
       ]
      ]
     }
    },
-   "refreshed": "2026-12-22 08:55 IST"
+   "refreshed": "2026-12-22 23:35 IST"
   },
   {
    "id": "2026-12-22-inter-lazio",
