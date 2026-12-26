@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-26 19:25 IST",
- "prematch_updated": "2026-12-26 08:55 IST",
+ "updated": "2026-12-26 20:30 IST",
+ "prematch_updated": "2026-12-26 20:30 IST",
  "date": "2026-12-26",
  "day_title": "Saturday 26 Dec: Boxing Day, Premier League and Belgian Pro League",
  "day_note": "Seven Premier League games (first kickoff Aston Villa v Leeds at 6:00 PM IST, last Newcastle v Man City at 1:30 AM) and five Belgian Pro League games. No other covered league or cup plays today; nothing was played yesterday, so no results to add. Team xG figures were not published in the previews I read, so style uses shots and chances. Probable lineups were not out yet; I add them about an hour before kickoff. Belgian games are short entries.",
@@ -169,11 +169,11 @@
    },
    "refreshed": "2026-12-26 17:35 IST",
    "live": {
-    "status": "LIVE",
-    "minute": "2nd half",
+    "status": "FT",
+    "minute": "FT",
     "score": "2-0",
-    "updated": "2026-12-26 19:25 IST",
-    "note": "Nicolas Jackson 16' (assist Manzambi), then an Ilia Gruev own goal. Exact minute not confirmed. Sources: VAVEL live, TNT Sports live commentary"
+    "updated": "2026-12-26 20:30 IST",
+    "note": "Nicolas Jackson 16', Ilia Gruev own goal 28'. Sources: Sky Sports report, MySportsTab match report"
    }
   },
   {
@@ -218,14 +218,118 @@
     {
      "name": "Wincomparator odds",
      "url": "https://www.wincomparator.com/predictions/everton-sunderland-8558976/"
+    },
+    {
+     "name": "WhoScored confirmed lineups",
+     "url": "https://www.whoscored.com/news/PFeIS7is_EKZdLnc9u1Gvg/show/everton-vs-sunderland-confirmed-lineups"
     }
    ],
-   "lineups": {},
-   "lineups_checked": "2026-12-26 08:50",
+   "lineups": {
+    "status": "confirmed",
+    "source": "Confirmed XIs from WhoScored; shirt numbers not published there",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Jordan Pickford"
+       }
+      ],
+      [
+       {
+        "name": "Vitalii Mykolenko"
+       },
+       {
+        "name": "Jarrad Branthwaite"
+       },
+       {
+        "name": "James Tarkowski"
+       },
+       {
+        "name": "Merlin Rohl"
+       }
+      ],
+      [
+       {
+        "name": "Hayden Hackney"
+       },
+       {
+        "name": "Harrison Armstrong"
+       }
+      ],
+      [
+       {
+        "name": "Jack Grealish"
+       },
+       {
+        "name": "Kiernan Dewsbury-Hall"
+       },
+       {
+        "name": "Tyler Dibling"
+       }
+      ],
+      [
+       {
+        "name": "Thierno Barry"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "3-1-4-2",
+     "rows": [
+      [
+       {
+        "name": "Robin Roefs"
+       }
+      ],
+      [
+       {
+        "name": "Kevin Danso"
+       },
+       {
+        "name": "Nordi Mukiele"
+       },
+       {
+        "name": "Luke O'Nien"
+       }
+      ],
+      [
+       {
+        "name": "Jules Ahoka"
+       }
+      ],
+      [
+       {
+        "name": "Reinildo Mandava"
+       },
+       {
+        "name": "Habib Diarra"
+       },
+       {
+        "name": "Noah Sadiki"
+       },
+       {
+        "name": "Trai Hume"
+       }
+      ],
+      [
+       {
+        "name": "Tymur Tutierov"
+       },
+       {
+        "name": "Nilson Angulo"
+       }
+      ]
+     ]
+    }
+   },
+   "lineups_checked": "2026-12-26 20:30",
    "colors": {
     "home": "#003399",
     "away": "#EB172B"
-   }
+   },
+   "refreshed": "2026-12-26 20:30 IST"
   },
   {
    "id": "2026-12-26-fulham-brighton",
@@ -244,8 +348,8 @@
     "away": "3rd, 30 pts, goal difference +21. Won last two at home (4-0 Ipswich, 2-1 Everton); scored once in last five away games. 10 clean sheets, most in the league."
    },
    "injuries": {
-    "home": "Robinson and Charles suspended; Smith Rowe, Larsson, King, Sessegnon, Lecomte out; Bobb doubtful.",
-    "away": "Mitoma, Ferguson, Yalcouye, Yohanna out; Dunk doubtful (hip)."
+    "home": "Robinson and Charles suspended; King, Sessegnon, Bobb, Lecomte out. Castagne at left wing-back, Tete starts; Smith Rowe and Larsson on the bench.",
+    "away": "Dunk, Mitoma, Ferguson, Yalcouye, Yohanna out. Kostoulas leads the line; Rutter and Minteh on the bench."
    },
    "style": {
     "home": "204 shots (72 on target), 154 chances, 15 scored: second-fewest in the league.",
@@ -269,14 +373,122 @@
     {
      "name": "Wincomparator odds",
      "url": "https://www.wincomparator.com/predictions/fulham-brighton-8558977/"
+    },
+    {
+     "name": "WhoScored confirmed lineups",
+     "url": "https://www.whoscored.com/news/fOAKmzvVoUulVaKNy8D4CA/show/cng112-20261226-fulham-vs-brighton-confirmed-lineup-1798293513"
+    },
+    {
+     "name": "bet365 News team news",
+     "url": "https://news.bet365.com/en-gb/article/fulham-v-brighton-confirmed-lineups-and-team-news/2026122613202582833"
     }
    ],
-   "lineups": {},
-   "lineups_checked": "2026-12-26 08:50",
+   "lineups": {
+    "status": "confirmed",
+    "source": "Confirmed XIs from WhoScored, matching bet365 News; shirt numbers not published there",
+    "home": {
+     "formation": "3-4-2-1",
+     "rows": [
+      [
+       {
+        "name": "Bernd Leno"
+       }
+      ],
+      [
+       {
+        "name": "Calvin Bassey"
+       },
+       {
+        "name": "David Affengruber"
+       },
+       {
+        "name": "Kenny Tete"
+       }
+      ],
+      [
+       {
+        "name": "Timothy Castagne"
+       },
+       {
+        "name": "Sander Berge"
+       },
+       {
+        "name": "Harrison Reed"
+       },
+       {
+        "name": "Manuel Angel"
+       }
+      ],
+      [
+       {
+        "name": "Alex Iwobi"
+       },
+       {
+        "name": "Macaulay Zepa"
+       }
+      ],
+      [
+       {
+        "name": "Rodrigo Muniz"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Bart Verbruggen"
+       }
+      ],
+      [
+       {
+        "name": "Olivier Boscagli"
+       },
+       {
+        "name": "Luka Vuskovic"
+       },
+       {
+        "name": "Pascal Struijk"
+       },
+       {
+        "name": "Ferdi Kadioglu"
+       }
+      ],
+      [
+       {
+        "name": "Chema Andres"
+       },
+       {
+        "name": "Pascal Gross"
+       }
+      ],
+      [
+       {
+        "name": "Maxim De Cuyper"
+       },
+       {
+        "name": "Jack Hinshelwood"
+       },
+       {
+        "name": "Diego Gomez"
+       }
+      ],
+      [
+       {
+        "name": "Charalampos Kostoulas"
+       }
+      ]
+     ]
+    }
+   },
+   "lineups_checked": "2026-12-26 20:30",
    "colors": {
     "home": "#FFFFFF",
     "away": "#0057B8"
-   }
+   },
+   "refreshed": "2026-12-26 20:30 IST"
   },
   {
    "id": "2026-12-26-ipswich-brentford",
@@ -295,8 +507,8 @@
     "away": "6th, 25 pts (7 draws). Lost 4-1 at home to Newcastle (with a man down) but won 4-0 at Man United and 2-0 at Fulham in their last two away games."
    },
    "injuries": {
-    "home": "Davis, Lukic, Philogene (illness), Furlong, Palacios out.",
-    "away": "Kelleher suspended; Collins, Henry, Hickey, Wilson out; Schuster doubtful."
+    "home": "Palacios and Furlong out. Davis and Lukic start; Lukic and Fatawu back in the XI, Enciso and Philogene on the bench.",
+    "away": "Kelleher suspended after last week's red card, so Balcombe starts in goal. Collins, Henry, Hickey, Schuster, Wilson injured. Yarmoliuk starts, Sangare and Schade on the bench."
    },
    "style": {
     "home": "10.8 shots a game, 137 chances; 18 scored, 35 conceded; failed to score in 6 of 16.",
@@ -320,14 +532,122 @@
     {
      "name": "Wincomparator odds",
      "url": "https://www.wincomparator.com/predictions/ipswich-town-brentford-8558979/"
+    },
+    {
+     "name": "WhoScored confirmed lineups",
+     "url": "https://www.whoscored.com/news/XDiFkFOkEE6Uo94bTrI1sg/show/ipswich-vs-brentford-confirmed-lineups"
+    },
+    {
+     "name": "bet365 News team news",
+     "url": "https://news.bet365.com/en-gb/article/ipswich-v-brentford-confirmed-lineups-and-team-news/2026122613311791003"
     }
    ],
-   "lineups": {},
-   "lineups_checked": "2026-12-26 08:50",
+   "lineups": {
+    "status": "confirmed",
+    "source": "Confirmed XIs from WhoScored and bet365 News; shirt numbers not published there. WhoScored lists Ipswich as 3-4-2-1",
+    "home": {
+     "formation": "3-4-2-1",
+     "rows": [
+      [
+       {
+        "name": "Christian Walton"
+       }
+      ],
+      [
+       {
+        "name": "Azor Matusiwa"
+       },
+       {
+        "name": "Issa Diop"
+       },
+       {
+        "name": "Dara O'Shea"
+       }
+      ],
+      [
+       {
+        "name": "Leif Davis"
+       },
+       {
+        "name": "Florentino"
+       },
+       {
+        "name": "Sasa Lukic"
+       },
+       {
+        "name": "Abdoul Ouattara"
+       }
+      ],
+      [
+       {
+        "name": "Jack Clarke"
+       },
+       {
+        "name": "Abdul Fatawu Issahaku"
+       }
+      ],
+      [
+       {
+        "name": "Zian Flemming"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Ellery Balcombe"
+       }
+      ],
+      [
+       {
+        "name": "Keane Lewis-Potter"
+       },
+       {
+        "name": "Sepp van den Berg"
+       },
+       {
+        "name": "Kristoffer Ajer"
+       },
+       {
+        "name": "Michael Kayode"
+       }
+      ],
+      [
+       {
+        "name": "Yehor Yarmoliuk"
+       },
+       {
+        "name": "Vitaly Janelt"
+       }
+      ],
+      [
+       {
+        "name": "Jaidon Anthony"
+       },
+       {
+        "name": "Mikkel Damsgaard"
+       },
+       {
+        "name": "Dango Ouattara"
+       }
+      ],
+      [
+       {
+        "name": "Igor Thiago"
+       }
+      ]
+     ]
+    }
+   },
+   "lineups_checked": "2026-12-26 20:30",
    "colors": {
     "home": "#0044A9",
     "away": "#E30613"
-   }
+   },
+   "refreshed": "2026-12-26 20:30 IST"
   },
   {
    "id": "2026-12-26-spurs-bournemouth",
@@ -371,14 +691,118 @@
     {
      "name": "Wincomparator odds",
      "url": "https://www.wincomparator.com/predictions/tottenham-bournemouth-8558982/"
+    },
+    {
+     "name": "WhoScored confirmed lineups",
+     "url": "https://www.whoscored.com/news/dv1Tih6ynE6CJAww4NJFLw/show/cng112-20261226-tottenham-vs-bournemouth-confirmed-lineup-1798293379"
     }
    ],
-   "lineups": {},
-   "lineups_checked": "2026-12-26 08:50",
+   "lineups": {
+    "status": "confirmed",
+    "source": "Confirmed XIs from WhoScored; shirt numbers not published there",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Antonin Kinsky"
+       }
+      ],
+      [
+       {
+        "name": "Destiny Udogie"
+       },
+       {
+        "name": "Micky van de Ven"
+       },
+       {
+        "name": "Jan Paul van Hecke"
+       },
+       {
+        "name": "Pedro Porro"
+       }
+      ],
+      [
+       {
+        "name": "Mateus Fernandes"
+       },
+       {
+        "name": "Sandro Tonali"
+       }
+      ],
+      [
+       {
+        "name": "Luca Williams-Barnett"
+       },
+       {
+        "name": "James Maddison"
+       },
+       {
+        "name": "Mohammed Kudus"
+       }
+      ],
+      [
+       {
+        "name": "Dominic Solanke"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Djordje Petrovic"
+       }
+      ],
+      [
+       {
+        "name": "Adrien Truffert"
+       },
+       {
+        "name": "Antonio Silva"
+       },
+       {
+        "name": "James Hill"
+       },
+       {
+        "name": "Adam Smith"
+       }
+      ],
+      [
+       {
+        "name": "Alex Scott"
+       },
+       {
+        "name": "Tyler Adams"
+       }
+      ],
+      [
+       {
+        "name": "Rayan"
+       },
+       {
+        "name": "Justin Kluivert"
+       },
+       {
+        "name": "Marcus Tavernier"
+       }
+      ],
+      [
+       {
+        "name": "Junior Kroupi"
+       }
+      ]
+     ]
+    }
+   },
+   "lineups_checked": "2026-12-26 20:30",
    "colors": {
     "home": "#FFFFFF",
     "away": "#DA291C"
-   }
+   },
+   "refreshed": "2026-12-26 20:30 IST"
   },
   {
    "id": "2026-12-26-hull-liverpool",
@@ -530,11 +954,11 @@
    },
    "refreshed": "2026-12-26 17:35 IST (confirmed lineups not found yet)",
    "live": {
-    "status": "LIVE",
-    "minute": "2nd half",
-    "score": "2-0",
-    "updated": "2026-12-26 19:25 IST",
-    "note": "Brugge led at half-time (after a penalty award), Seys made it 2-0 just after the restart. Yellow cards for Tsawa 15' and Potts 20' (Brugge). Exact minute not confirmed. Sources: Sporza live, Voetbalkrant live"
+    "status": "FT",
+    "minute": "FT",
+    "score": "2-2",
+    "updated": "2026-12-26 20:30 IST",
+    "note": "Tresoldi pen 42', Seys 51' for Brugge; Scheidler 66' and a late equaliser for Charleroi. Sources: Sporza, Voetbalprimeur, Voetbalkrant"
    }
   },
   {
@@ -574,11 +998,12 @@
     }
    ],
    "lineups": {},
-   "lineups_checked": "2026-12-26 08:50",
+   "lineups_checked": "2026-12-26 20:30",
    "colors": {
     "home": "#E30613",
     "away": "#00A650"
-   }
+   },
+   "refreshed": "2026-12-26 20:30 IST (confirmed lineups not found yet)"
   },
   {
    "id": "2026-12-26-leuven-westerlo",
@@ -861,6 +1286,24 @@
  "rules": "Straight team wins only, never draws or draw-no-bet. Odds at least 1.5, underdogs up to about 5.0 if they have a real chance. At most 2 picks a day. Team goals over/under allowed for La Liga and Premier League.",
  "how_to_update": "Change only this file, on the main branch of the doux-prediction repository; the site picks it up within a few minutes. Format: DATA-FORMAT.md. This file is public: suggestions only, never Doux's own bets or old_log. Never delete suggestions or results.",
  "results": {
+  "2026-12-26-villa-leeds": {
+   "home": "Aston Villa",
+   "away": "Leeds United",
+   "comp": "Premier League, matchday 17",
+   "date": "2026-12-26",
+   "score": "2-0",
+   "status": "FT",
+   "note": "Jackson 16', Gruev own goal 28'. Sources: Sky Sports, MySportsTab"
+  },
+  "2026-12-26-brugge-charleroi": {
+   "home": "Club Brugge",
+   "away": "Charleroi",
+   "comp": "Belgian Pro League, matchday 16",
+   "date": "2026-12-26",
+   "score": "2-2",
+   "status": "FT",
+   "note": "Brugge led 2-0; Charleroi equalised late. Sources: Sporza, Voetbalprimeur, Voetbalkrant"
+  },
   "2026-12-22-braga-viseu": {
    "home": "Braga",
    "away": "Academico de Viseu",
