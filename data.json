@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-27 01:30 IST",
+ "updated": "2026-12-27 02:25 IST",
  "prematch_updated": "2026-12-27 00:35 IST",
  "date": "2026-12-26",
  "day_title": "Saturday 26 Dec: Boxing Day, Premier League and Belgian Pro League",
@@ -1137,7 +1137,14 @@
     "home": "#241F20",
     "away": "#6CABDD"
    },
-   "refreshed": "2026-12-27 01:25 IST"
+   "refreshed": "2026-12-27 01:25 IST",
+   "live": {
+    "status": "HT",
+    "minute": "HT",
+    "score": "1-2",
+    "updated": "2026-12-27 02:25 IST",
+    "note": "Haaland 17', Doku 44' for City; Murphy 41' for Newcastle. Sources: 101 Great Goals live blog, VAVEL live page. Second half not yet confirmed."
+   }
   },
   {
    "id": "2026-12-26-brugge-charleroi",
@@ -1339,11 +1346,11 @@
     "away": "#FFD700"
    },
    "live": {
-    "status": "live",
-    "minute": "1st half",
+    "status": "HT",
+    "minute": "HT",
     "score": "0-0",
-    "updated": "2026-12-27 01:30 IST",
-    "note": "Kicked off 1:15 AM IST. 0-0 early on per L'Avenir's live blog; not confirmed by a second source yet."
+    "updated": "2026-12-27 02:25 IST",
+    "note": "0-0 around half-time; a Union goal was ruled out for a foul. Sources: Sporza live, L'Avenir live blog."
    }
   },
   {
@@ -1389,11 +1396,11 @@
     "away": "#FFD100"
    },
    "live": {
-    "status": "live",
-    "minute": "7'",
+    "status": "HT",
+    "minute": "HT",
     "score": "0-0",
-    "updated": "2026-12-27 01:30 IST",
-    "note": "Kicked off 1:15 AM IST. 0-0 at 7' per Sporty live page; not confirmed by a second source yet."
+    "updated": "2026-12-27 02:25 IST",
+    "note": "0-0 at half-time. Sources: AiScore, Sporza live."
    }
   }
  ],
