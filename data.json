@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-26 23:35 IST",
- "prematch_updated": "2026-12-26 22:25 IST",
+ "updated": "2026-12-27 00:35 IST",
+ "prematch_updated": "2026-12-27 00:35 IST",
  "date": "2026-12-26",
  "day_title": "Saturday 26 Dec: Boxing Day, Premier League and Belgian Pro League",
  "day_note": "Seven Premier League games (first kickoff Aston Villa v Leeds at 6:00 PM IST, last Newcastle v Man City at 1:30 AM) and five Belgian Pro League games. No other covered league or cup plays today; nothing was played yesterday, so no results to add. Team xG figures were not published in the previews I read, so style uses shots and chances. Probable lineups were not out yet; I add them about an hour before kickoff. Belgian games are short entries.",
@@ -982,10 +982,10 @@
    "refreshed": "2026-12-26 22:25 IST",
    "live": {
     "status": "live",
-    "minute": "",
-    "score": "0-0",
-    "updated": "2026-12-26 23:35 IST",
-    "note": "0-0 in beIN Sports' live blog at its last entry (7th minute, Isak miss); not confirmed by a second source yet. Source: beIN Sports"
+    "minute": "HT",
+    "score": "0-1",
+    "updated": "2026-12-27 00:35 IST",
+    "note": "Mac Allister 45+1' header (Szoboszlai assist). 0-1 at half time in FotMob and TNT Sports; a third page (extratime) shows 1-1, not confirmed by a second source yet. Second half under way."
    }
   },
   {
@@ -1005,8 +1005,8 @@
     "away": "D W D D W, unbeaten in 4; beat Hull 2-1. Winless in last four away games in all competitions."
    },
    "injuries": {
-    "home": "Wissa suspended; Dedic, Livramento out; Burn and Botman doubtful.",
-    "away": "Kovacic out."
+    "home": "Wissa suspended; Dedic, Livramento out; Burn and Botman doubtful. Reported XI (101 Great Goals): Hornicek; Hall, Thiaw, Burn, Ramsey, Miley, Joelinton, Murphy, Barnes, Gonzalez, Fernandez-Pardo. Botman and Dedic on the bench.",
+    "away": "Kovacic out. Reported XI (101 Great Goals): Donnarumma; Khusanov, Dias, Guehi, Gvardiol; Bouaddi, Anderson, Fernandez; Semenyo, Doku, Haaland. Foden and Cherki on the bench."
    },
    "style": {
     "home": "203 shots, 49% possession; 25 scored, 21 conceded. Barnes 8 goals from 5.2 xG.",
@@ -1033,11 +1033,12 @@
     }
    ],
    "lineups": {},
-   "lineups_checked": "2026-12-26 08:50",
+   "lineups_checked": "2026-12-27 00:35 IST (XIs reported by one source, 101 Great Goals, not yet matched by a second; pitch view waits for confirmation)",
    "colors": {
     "home": "#241F20",
     "away": "#6CABDD"
-   }
+   },
+   "refreshed": "2026-12-27 00:35 IST"
   },
   {
    "id": "2026-12-26-brugge-charleroi",
@@ -1187,7 +1188,14 @@
     "home": "#FFFFFF",
     "away": "#FFD200"
    },
-   "refreshed": "2026-12-26 22:25 IST (confirmed lineups not found yet)"
+   "refreshed": "2026-12-26 22:25 IST (confirmed lineups not found yet)",
+   "live": {
+    "status": "live",
+    "minute": "2nd half",
+    "score": "0-0",
+    "updated": "2026-12-27 00:35 IST",
+    "note": "Goalless late in the second half per Sporza's live report; not confirmed by a second source yet. Source: Sporza"
+   }
   },
   {
    "id": "2026-12-27-standard-union",
