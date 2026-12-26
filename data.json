@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-26 21:25 IST",
- "prematch_updated": "2026-12-26 20:30 IST",
+ "updated": "2026-12-26 22:25 IST",
+ "prematch_updated": "2026-12-26 22:25 IST",
  "date": "2026-12-26",
  "day_title": "Saturday 26 Dec: Boxing Day, Premier League and Belgian Pro League",
  "day_note": "Seven Premier League games (first kickoff Aston Villa v Leeds at 6:00 PM IST, last Newcastle v Man City at 1:30 AM) and five Belgian Pro League games. No other covered league or cup plays today; nothing was played yesterday, so no results to add. Team xG figures were not published in the previews I read, so style uses shots and chances. Probable lineups were not out yet; I add them about an hour before kickoff. Belgian games are short entries.",
@@ -332,10 +332,10 @@
    "refreshed": "2026-12-26 20:30 IST",
    "live": {
     "status": "live",
-    "minute": "",
-    "score": "0-1",
-    "updated": "2026-12-26 21:25 IST",
-    "note": "Nilson Angulo for Sunderland. First half, around half-time. Sources: Sky Sports live scores, VAVEL"
+    "minute": "81",
+    "score": "0-2",
+    "updated": "2026-12-26 22:25 IST",
+    "note": "Nilson Angulo 41', Noah Sadiki 70' for Sunderland. Sources: ESPN (81'), VAVEL (76')"
    }
   },
   {
@@ -499,9 +499,9 @@
    "live": {
     "status": "live",
     "minute": "",
-    "score": "0-1",
-    "updated": "2026-12-26 21:25 IST",
-    "note": "Jack Hinshelwood 6' for Brighton. Late first half. Sources: ESPN, Sky Sports live scores"
+    "score": "0-4",
+    "updated": "2026-12-26 22:25 IST",
+    "note": "Brighton 4 up in the second half; scorers after Hinshelwood 6' not confirmed yet. Sources: Sportschau, Flashscore"
    }
   },
   {
@@ -664,10 +664,10 @@
    "refreshed": "2026-12-26 20:30 IST",
    "live": {
     "status": "live",
-    "minute": "",
+    "minute": "89",
     "score": "0-0",
-    "updated": "2026-12-26 21:25 IST",
-    "note": "Goalless, around half-time. Sources: Sky Sports live scores, VAVEL"
+    "updated": "2026-12-26 22:25 IST",
+    "note": "Goalless late on. Sources: theScore (89' event), Brentford FC live (76')"
    }
   },
   {
@@ -826,10 +826,10 @@
    "refreshed": "2026-12-26 20:30 IST",
    "live": {
     "status": "live",
-    "minute": "",
+    "minute": "75",
     "score": "1-0",
-    "updated": "2026-12-26 21:25 IST",
-    "note": "James Maddison for Spurs. Around half-time. Sources: Sky Sports live scores, TNT Sports, VAVEL"
+    "updated": "2026-12-26 22:25 IST",
+    "note": "James Maddison 12' for Spurs. Sources: ESPN (75'), VAVEL"
    }
   },
   {
@@ -849,8 +849,8 @@
     "away": "D W L D W in last five; 4W 2D 1L away. Beat Spurs 2-1, lost 3-0 at Chelsea."
    },
    "injuries": {
-    "home": "Coyle, Giles, Stroud, Iroegbunam, Morita, Matazo out; McBurnie and Targett unclear.",
-    "away": "Van Dijk, Endo, Gravenberch, Ekitike out; Araujo suspended; Munoz doubtful."
+    "home": "McBurnie (thigh), Coyle (concussion), Giles (calf), Iroegbunam, Morita, Stroud, Targett out.",
+    "away": "Van Dijk (knee) left out; Araujo suspended; Endo, Ekitike, Gravenberch out. Wirtz on the bench; Barcola and Gakpo not in the XI; Leoni back on the bench."
    },
    "style": {
     "home": "31.5% possession (lowest), 165 shots, concede 16 a game; 22 scored, 16 conceded.",
@@ -876,12 +876,110 @@
      "url": "https://www.wincomparator.com/predictions/hull-liverpool-8558978/"
     }
    ],
-   "lineups": {},
-   "lineups_checked": "2026-12-26 08:50",
+   "lineups": {
+    "status": "confirmed",
+    "source": "Confirmed XIs from Liverpool FC, bet365 News and Sports Mole; shape from Sports Mole; shirt numbers not published there",
+    "home": {
+     "formation": "5-3-2",
+     "rows": [
+      [
+       {
+        "name": "Konstantinos Tzolakis"
+       }
+      ],
+      [
+       {
+        "name": "Sorba Thomas"
+       },
+       {
+        "name": "Nobel Mendy"
+       },
+       {
+        "name": "John Egan"
+       },
+       {
+        "name": "Semi Ajayi"
+       },
+       {
+        "name": "Brooke Norton-Cuffy"
+       }
+      ],
+      [
+       {
+        "name": "Regan Slater"
+       },
+       {
+        "name": "Matt Crooks"
+       },
+       {
+        "name": "Lucas Gourna-Douath"
+       }
+      ],
+      [
+       {
+        "name": "Ilyas Ansah"
+       },
+       {
+        "name": "Mohamed Belloumi"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Alisson"
+       }
+      ],
+      [
+       {
+        "name": "Milos Kerkez"
+       },
+       {
+        "name": "Jeremy Jacquet"
+       },
+       {
+        "name": "Joe Gomez"
+       },
+       {
+        "name": "Jeremie Frimpong"
+       }
+      ],
+      [
+       {
+        "name": "Alexis Mac Allister"
+       },
+       {
+        "name": "Trey Nyoni"
+       }
+      ],
+      [
+       {
+        "name": "Rio Ngumoha"
+       },
+       {
+        "name": "Dominik Szoboszlai"
+       },
+       {
+        "name": "Victor Munoz"
+       }
+      ],
+      [
+       {
+        "name": "Alexander Isak"
+       }
+      ]
+     ]
+    }
+   },
+   "lineups_checked": "2026-12-26 22:25",
    "colors": {
     "home": "#F5A12D",
     "away": "#C8102E"
-   }
+   },
+   "refreshed": "2026-12-26 22:25 IST"
   },
   {
    "id": "2026-12-27-newcastle-mancity",
@@ -1077,11 +1175,12 @@
     }
    ],
    "lineups": {},
-   "lineups_checked": "2026-12-26 08:50",
+   "lineups_checked": "2026-12-26 22:25",
    "colors": {
     "home": "#FFFFFF",
     "away": "#FFD200"
-   }
+   },
+   "refreshed": "2026-12-26 22:25 IST (confirmed lineups not found yet)"
   },
   {
    "id": "2026-12-27-standard-union",
