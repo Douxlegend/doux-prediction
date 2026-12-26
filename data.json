@@ -1,12 +1,593 @@
 {
  "schema": 1,
- "updated": "2026-12-25 08:55 IST",
- "prematch_updated": "2026-12-25 08:55 IST",
- "date": "2026-12-25",
- "day_title": "Friday 25 Dec: Christmas Day, no big-league games",
- "day_note": "Merry Christmas. No games today in any of the leagues or cups this board covers, and nothing was played yesterday either. The Premier League and the Belgian Pro League return on Saturday 26 Dec (Boxing Day): the first kickoffs are Aston Villa v Leeds and Club Brugge v Charleroi at 6:00 PM IST, and tomorrow's board will cover them. Sources: Betfred Insights and Football Web Pages fixture lists.",
- "matches": [],
- "fan_note": "No matches today, so no fan or tipster views were gathered.",
+ "updated": "2026-12-26 08:55 IST",
+ "prematch_updated": "2026-12-26 08:55 IST",
+ "date": "2026-12-26",
+ "day_title": "Saturday 26 Dec: Boxing Day, Premier League and Belgian Pro League",
+ "day_note": "Seven Premier League games (first kickoff Aston Villa v Leeds at 6:00 PM IST, last Newcastle v Man City at 1:30 AM) and five Belgian Pro League games. No other covered league or cup plays today; nothing was played yesterday, so no results to add. Team xG figures were not published in the previews I read, so style uses shots and chances. Probable lineups were not out yet; I add them about an hour before kickoff. Belgian games are short entries.",
+ "matches": [
+  {
+   "id": "2026-12-26-villa-leeds",
+   "league": "epl",
+   "comp": "Premier League, matchday 17",
+   "home": "Aston Villa",
+   "away": "Leeds United",
+   "kickoff_ist": "2026-12-26 18:00",
+   "odds": {
+    "home": 2.15,
+    "draw": 3.5,
+    "away": 3.25
+   },
+   "form": {
+    "home": "7th, 25 pts (6W 7D 3L). Unbeaten in 10 league games; won 2-0 at Chelsea and 6-0 at Coventry. 4 of 8 home games drawn.",
+    "away": "5th, 27 pts (7W 6D 3L). Beat Fulham 3-0 after 0-0 at Liverpool. Two wins in 8 away; 6 of 8 away games under 2.5 goals."
+   },
+   "injuries": {
+    "home": "Joao Gomes suspended (2 games); Onana out long-term; Goretzka and Lindelof out until January.",
+    "away": "Ampadu suspended; Stach, Bahoya, Gudmundsson out; Aaronson (foot) doubtful; Okafor late test."
+   },
+   "style": {
+    "home": "221 shots (70 on target), 29 scored, 23 conceded. No team xG figure found.",
+    "away": "209 shots (63 on target), 12 conceded: second-best defence and second for xG conceded; 7 clean sheets."
+   },
+   "attack": "Close: Villa take slightly more shots (13.8 v 13.1 a game). Leeds defend very well, so a tight, low-scoring game is likely.",
+   "crowd": "Opta: Villa 48.6%, draw 26.8%, Leeds 25.6%. Squawka predicts 1-1 and tips the draw; Betfair and RotoWire tip under 2.5 goals. Draw risk is high, so no pick.",
+   "sources": [
+    {
+     "name": "Squawka",
+     "url": "https://www.squawka.com/en/news/previews/aston-villa-vs-leeds-predictions-betting-tips-26-12-26/"
+    },
+    {
+     "name": "The Analyst (Opta)",
+     "url": "https://theanalyst.com/articles/aston-villa-vs-leeds-united-prediction-premier-league-preview-12-2026"
+    },
+    {
+     "name": "Betfair",
+     "url": "https://betting.betfair.com/football/premier-league/premier-league-boxing-day-tipsheet-bets-for-saturday-december-26-from-mark-stinchcombe-including-19-2-acca-221226-1329.html"
+    },
+    {
+     "name": "Wincomparator odds",
+     "url": "https://www.wincomparator.com/predictions/aston-villa-leeds-8558973/"
+    },
+    {
+     "name": "Premier League fixtures",
+     "url": "https://www.premierleague.com/en/news/4713230"
+    }
+   ],
+   "lineups": {},
+   "lineups_checked": "2026-12-26 08:50",
+   "colors": {
+    "home": "#670E36",
+    "away": "#FFFFFF"
+   }
+  },
+  {
+   "id": "2026-12-26-everton-sunderland",
+   "league": "epl",
+   "comp": "Premier League, matchday 17",
+   "home": "Everton",
+   "away": "Sunderland",
+   "kickoff_ist": "2026-12-26 20:30",
+   "odds": {
+    "home": 1.85,
+    "draw": 3.4,
+    "away": 4.33
+   },
+   "form": {
+    "home": "Winless in 6 league games (2D 3L in last five); conceded twice in each of the last 4. 18 scored, 23 conceded.",
+    "away": "D D W L L in last five. Lowest scorers in the league (14). Only away win was 1-0 at Newcastle."
+   },
+   "injuries": {
+    "home": "Norgaard out (Achilles); Garner suspended.",
+    "away": "Nine out or doubtful, including Brobbey, Isidor, Le Fee, Xhaka and Alderete (illness)."
+   },
+   "style": {
+    "home": "13.3 shots and 4.4 on target a game; 164 chances created. Barry has 7 of their 18 goals.",
+    "away": "11.3 shots and 3.2 on target a game; 124 chances created; 25 conceded."
+   },
+   "attack": "Everton create more (164 chances v 124) and Sunderland are badly hit by injuries up front.",
+   "crowd": "Squawka tips Everton (1-0, 61% on its bar); RotoWire backs Everton; Betfair tips under 2.5; Racing Post tips over 2.5.",
+   "sources": [
+    {
+     "name": "Squawka",
+     "url": "https://www.squawka.com/en/news/previews/everton-vs-sunderland-predictions-betting-tips-26-12-26/"
+    },
+    {
+     "name": "Racing Post",
+     "url": "https://www.racingpost.com/sport/football-tips/premier-league/premier-league-match-predictions-odds-tips-for-boxing-day-aMuN63D5Qm3I/"
+    },
+    {
+     "name": "Betfair",
+     "url": "https://betting.betfair.com/football/premier-league/premier-league-boxing-day-tipsheet-bets-for-saturday-december-26-from-mark-stinchcombe-including-19-2-acca-221226-1329.html"
+    },
+    {
+     "name": "Wincomparator odds",
+     "url": "https://www.wincomparator.com/predictions/everton-sunderland-8558976/"
+    }
+   ],
+   "lineups": {},
+   "lineups_checked": "2026-12-26 08:50",
+   "colors": {
+    "home": "#003399",
+    "away": "#EB172B"
+   }
+  },
+  {
+   "id": "2026-12-26-fulham-brighton",
+   "league": "epl",
+   "comp": "Premier League, matchday 17",
+   "home": "Fulham",
+   "away": "Brighton",
+   "kickoff_ist": "2026-12-26 20:30",
+   "odds": {
+    "home": 4.1,
+    "draw": 3.75,
+    "away": 1.85
+   },
+   "form": {
+    "home": "17th, 13 pts. Winless in 8 league games; 1W 2D 4L at home, conceding 12. Lost 3-0 at Leeds.",
+    "away": "3rd, 30 pts, goal difference +21. Won last two at home (4-0 Ipswich, 2-1 Everton); scored once in last five away games. 10 clean sheets, most in the league."
+   },
+   "injuries": {
+    "home": "Robinson and Charles suspended; Smith Rowe, Larsson, King, Sessegnon, Lecomte out; Bobb doubtful.",
+    "away": "Mitoma, Ferguson, Yalcouye, Yohanna out; Dunk doubtful (hip)."
+   },
+   "style": {
+    "home": "204 shots (72 on target), 154 chances, 15 scored: second-fewest in the league.",
+    "away": "285 shots (87 on target), 207 chances, 32 scored, 11 conceded (best defence)."
+   },
+   "attack": "Brighton clearly: 17.8 shots a game to Fulham 12.8, and Fulham are missing much of their midfield and left side.",
+   "crowd": "Racing Post, Squawka (0-2) and RotoWire all back Brighton; Betfair prefers under 2.5 goals because Brighton away games are tight.",
+   "sources": [
+    {
+     "name": "Squawka",
+     "url": "https://www.squawka.com/en/news/previews/fulham-vs-brighton-predictions-betting-tips-26-12-26/"
+    },
+    {
+     "name": "Racing Post",
+     "url": "https://www.racingpost.com/sport/football-tips/premier-league/premier-league-match-predictions-odds-tips-for-boxing-day-aMuN63D5Qm3I/"
+    },
+    {
+     "name": "Betfair",
+     "url": "https://betting.betfair.com/football/premier-league/premier-league-boxing-day-tipsheet-bets-for-saturday-december-26-from-mark-stinchcombe-including-19-2-acca-221226-1329.html"
+    },
+    {
+     "name": "Wincomparator odds",
+     "url": "https://www.wincomparator.com/predictions/fulham-brighton-8558977/"
+    }
+   ],
+   "lineups": {},
+   "lineups_checked": "2026-12-26 08:50",
+   "colors": {
+    "home": "#FFFFFF",
+    "away": "#0057B8"
+   }
+  },
+  {
+   "id": "2026-12-26-ipswich-brentford",
+   "league": "epl",
+   "comp": "Premier League, matchday 17",
+   "home": "Ipswich Town",
+   "away": "Brentford",
+   "kickoff_ist": "2026-12-26 20:30",
+   "odds": {
+    "home": 4.75,
+    "draw": 4.1,
+    "away": 1.65
+   },
+   "form": {
+    "home": "19th, 12 pts. Winless in 10, four defeats in a row (lost 4-0 at Brighton). Conceded 35 in 16. Reports say the club may sack Gary O'Neil.",
+    "away": "6th, 25 pts (7 draws). Lost 4-1 at home to Newcastle (with a man down) but won 4-0 at Man United and 2-0 at Fulham in their last two away games."
+   },
+   "injuries": {
+    "home": "Davis, Lukic, Philogene (illness), Furlong, Palacios out.",
+    "away": "Kelleher suspended; Collins, Henry, Hickey, Wilson out; Schuster doubtful."
+   },
+   "style": {
+    "home": "10.8 shots a game, 137 chances; 18 scored, 35 conceded; failed to score in 6 of 16.",
+    "away": "13.7 shots a game, 153 chances; 29 scored, 17 conceded."
+   },
+   "attack": "Brentford create more and Ipswich concede 2.2 a game.",
+   "crowd": "Racing Post and Squawka (1-2) back Brentford; Betfair calls the price too short; RotoWire skips the result market.",
+   "sources": [
+    {
+     "name": "Squawka",
+     "url": "https://www.squawka.com/en/news/previews/ipswich-vs-brentford-predictions-betting-tips-26-12-26/"
+    },
+    {
+     "name": "Racing Post",
+     "url": "https://www.racingpost.com/sport/football-tips/premier-league/premier-league-match-predictions-odds-tips-for-boxing-day-aMuN63D5Qm3I/"
+    },
+    {
+     "name": "Betfair",
+     "url": "https://betting.betfair.com/football/premier-league/premier-league-boxing-day-tipsheet-bets-for-saturday-december-26-from-mark-stinchcombe-including-19-2-acca-221226-1329.html"
+    },
+    {
+     "name": "Wincomparator odds",
+     "url": "https://www.wincomparator.com/predictions/ipswich-town-brentford-8558979/"
+    }
+   ],
+   "lineups": {},
+   "lineups_checked": "2026-12-26 08:50",
+   "colors": {
+    "home": "#0044A9",
+    "away": "#E30613"
+   }
+  },
+  {
+   "id": "2026-12-26-spurs-bournemouth",
+   "league": "epl",
+   "comp": "Premier League, matchday 17",
+   "home": "Tottenham",
+   "away": "Bournemouth",
+   "kickoff_ist": "2026-12-26 20:30",
+   "odds": {
+    "home": 2.25,
+    "draw": 3.6,
+    "away": 3.0
+   },
+   "form": {
+    "home": "12th, 20 pts. Lost last two (2-1 at Liverpool, 2-0 v Hull); winless in 4. Unbeaten in 5 at home.",
+    "away": "11th. Six games without a win after an 11-game unbeaten run ended in late November. 3W 1D 3L away."
+   },
+   "injuries": {
+    "home": "Simons, Odobert, Mudryk, Savio, Adarabioyo out.",
+    "away": "Juanlu Sanchez and Toth out; Alex Scott fit."
+   },
+   "style": {
+    "home": "62% possession, 15.4 shots a game but seventh-lowest xG; 17 scored, 17 conceded.",
+    "away": "249 shots (85 on target), 22 scored, 22 conceded; fifth by expected points (Betfair)."
+   },
+   "attack": "Even. Bournemouth match Spurs for shots with less of the ball and put more on target.",
+   "crowd": "Squawka tips Spurs 2-1; Betfair backs Bournemouth +0.5; Racing Post tips both to score and over 2.5. No clear side.",
+   "sources": [
+    {
+     "name": "Squawka",
+     "url": "https://www.squawka.com/en/news/previews/tottenham-vs-bournemouth-predictions-betting-tips-26-12-26/"
+    },
+    {
+     "name": "Racing Post",
+     "url": "https://www.racingpost.com/sport/football-tips/premier-league/premier-league-match-predictions-odds-tips-for-boxing-day-aMuN63D5Qm3I/"
+    },
+    {
+     "name": "Betfair",
+     "url": "https://betting.betfair.com/football/premier-league/premier-league-boxing-day-tipsheet-bets-for-saturday-december-26-from-mark-stinchcombe-including-19-2-acca-221226-1329.html"
+    },
+    {
+     "name": "Wincomparator odds",
+     "url": "https://www.wincomparator.com/predictions/tottenham-bournemouth-8558982/"
+    }
+   ],
+   "lineups": {},
+   "lineups_checked": "2026-12-26 08:50",
+   "colors": {
+    "home": "#FFFFFF",
+    "away": "#DA291C"
+   }
+  },
+  {
+   "id": "2026-12-26-hull-liverpool",
+   "league": "epl",
+   "comp": "Premier League, matchday 17",
+   "home": "Hull City",
+   "away": "Liverpool",
+   "kickoff_ist": "2026-12-26 23:00",
+   "odds": {
+    "home": 5.75,
+    "draw": 4.5,
+    "away": 1.53
+   },
+   "form": {
+    "home": "W D W W L in last five; unbeaten in 8 at home (3W 5D); beat Spurs 2-0.",
+    "away": "D W L D W in last five; 4W 2D 1L away. Beat Spurs 2-1, lost 3-0 at Chelsea."
+   },
+   "injuries": {
+    "home": "Coyle, Giles, Stroud, Iroegbunam, Morita, Matazo out; McBurnie and Targett unclear.",
+    "away": "Van Dijk, Endo, Gravenberch, Ekitike out; Araujo suspended; Munoz doubtful."
+   },
+   "style": {
+    "home": "31.5% possession (lowest), 165 shots, concede 16 a game; 22 scored, 16 conceded.",
+    "away": "284 shots (84 on target), 214 chances; 23 scored, 16 conceded."
+   },
+   "attack": "Liverpool by a lot on shots (17.8 v 10.3 a game), but Hull defend deep and draw often at home.",
+   "crowd": "Squawka tips Liverpool 1-2; RotoWire leans under 2.5 and Hull double chance. Odds too short for the draw risk, so no pick.",
+   "sources": [
+    {
+     "name": "Squawka",
+     "url": "https://www.squawka.com/en/news/previews/hull-vs-liverpool-predictions-betting-tips-26-12-26/"
+    },
+    {
+     "name": "Betfair",
+     "url": "https://betting.betfair.com/football/premier-league/premier-league-boxing-day-tipsheet-bets-for-saturday-december-26-from-mark-stinchcombe-including-19-2-acca-221226-1329.html"
+    },
+    {
+     "name": "RotoWire",
+     "url": "https://www.rotowire.com/soccer/article/premier-league-boxing-day-predictions-best-bets-gameweek-17-153322"
+    },
+    {
+     "name": "Wincomparator odds",
+     "url": "https://www.wincomparator.com/predictions/hull-liverpool-8558978/"
+    }
+   ],
+   "lineups": {},
+   "lineups_checked": "2026-12-26 08:50",
+   "colors": {
+    "home": "#F5A12D",
+    "away": "#C8102E"
+   }
+  },
+  {
+   "id": "2026-12-27-newcastle-mancity",
+   "league": "epl",
+   "comp": "Premier League, matchday 17",
+   "home": "Newcastle United",
+   "away": "Manchester City",
+   "kickoff_ist": "2026-12-27 01:30",
+   "odds": {
+    "home": 3.8,
+    "draw": 3.9,
+    "away": 1.9
+   },
+   "form": {
+    "home": "W W L W W; 12 pts from last 5, most in the league. 8th. Home 2W 3D 3L.",
+    "away": "D W D D W, unbeaten in 4; beat Hull 2-1. Winless in last four away games in all competitions."
+   },
+   "injuries": {
+    "home": "Wissa suspended; Dedic, Livramento out; Burn and Botman doubtful.",
+    "away": "Kovacic out."
+   },
+   "style": {
+    "home": "203 shots, 49% possession; 25 scored, 21 conceded. Barnes 8 goals from 5.2 xG.",
+    "away": "248 shots (83 on target), 62.5% possession; 32 scored, 21 conceded. Haaland scored in last 5."
+   },
+   "attack": "City create more, but Newcastle are in better form.",
+   "crowd": "Opta: City 40.9%, draw 25.6%, Newcastle 33.5%. Squawka tips City 1-2; Football365 and RotoWire expect a score draw. Too close for a pick.",
+   "sources": [
+    {
+     "name": "The Analyst (Opta)",
+     "url": "https://theanalyst.com/articles/newcastle-vs-man-city-prediction-premier-league-preview-12-2026"
+    },
+    {
+     "name": "Squawka",
+     "url": "https://www.squawka.com/en/news/previews/newcastle-vs-manchester-city-predictions-betting-tips-26-12-26/"
+    },
+    {
+     "name": "Betfair",
+     "url": "https://betting.betfair.com/football/premier-league/premier-league-boxing-day-tipsheet-bets-for-saturday-december-26-from-mark-stinchcombe-including-19-2-acca-221226-1329.html"
+    },
+    {
+     "name": "Wincomparator odds",
+     "url": "https://www.wincomparator.com/predictions/newcastle-manchester-city-8558981/"
+    }
+   ],
+   "lineups": {},
+   "lineups_checked": "2026-12-26 08:50",
+   "colors": {
+    "home": "#241F20",
+    "away": "#6CABDD"
+   }
+  },
+  {
+   "id": "2026-12-26-brugge-charleroi",
+   "league": "belgian",
+   "comp": "Belgian Pro League, matchday 16",
+   "home": "Club Brugge",
+   "away": "Charleroi",
+   "kickoff_ist": "2026-12-26 18:00",
+   "odds": {
+    "home": 1.33,
+    "draw": 5.0,
+    "away": 7.5
+   },
+   "form": {
+    "home": "2nd, 35 pts from 15 (11W 2D 2L). Drew 2-2 at Union last time.",
+    "away": "5th, 29 pts. Lost last two (2-3 v Genk, 0-3 at Anderlecht)."
+   },
+   "injuries": {
+    "home": "Not checked in detail.",
+    "away": "Not checked in detail."
+   },
+   "style": {
+    "home": "Short entry: no shot data gathered.",
+    "away": "Short entry: no shot data gathered."
+   },
+   "attack": "Brugge, at home.",
+   "crowd": "Model sites back Brugge (about 60%); FootballPredictions says 3-1. Odds below 1.5, so no pick.",
+   "sources": [
+    {
+     "name": "FootballPredictions.com",
+     "url": "https://footballpredictions.com/footballpredictions/belgium-pro-league-predictions/?matchday=16-2026"
+    },
+    {
+     "name": "Sport-flash fixtures",
+     "url": "https://www.sport-flash.com/sports/football/nl/calendar/2026-12-26/jupiler-pro-league-2026-2027"
+    },
+    {
+     "name": "Wincomparator",
+     "url": "https://www.wincomparator.com/predictions/club-brugge-charleroi-8577788/"
+    }
+   ],
+   "lineups": {},
+   "lineups_checked": "2026-12-26 08:50",
+   "colors": {
+    "home": "#0078C1",
+    "away": "#000000"
+   }
+  },
+  {
+   "id": "2026-12-26-kortrijk-cercle",
+   "league": "belgian",
+   "comp": "Belgian Pro League, matchday 16",
+   "home": "Kortrijk",
+   "away": "Cercle Brugge",
+   "kickoff_ist": "2026-12-26 20:30",
+   "odds": {
+    "home": 2.5,
+    "draw": 3.7,
+    "away": 2.5
+   },
+   "form": {
+    "home": "18th, L L D D L.",
+    "away": "15th, W W W L D."
+   },
+   "injuries": {
+    "home": "Not checked in detail.",
+    "away": "Not checked in detail."
+   },
+   "style": {
+    "home": "Short entry: no shot data gathered.",
+    "away": "Short entry: no shot data gathered."
+   },
+   "attack": "Even.",
+   "crowd": "FootballPredictions says 1-2 Cercle.",
+   "sources": [
+    {
+     "name": "FootballPredictions.com",
+     "url": "https://footballpredictions.com/footballpredictions/belgium-pro-league-predictions/?matchday=16-2026"
+    },
+    {
+     "name": "Sport-flash fixtures",
+     "url": "https://www.sport-flash.com/sports/football/nl/calendar/2026-12-26/jupiler-pro-league-2026-2027"
+    }
+   ],
+   "lineups": {},
+   "lineups_checked": "2026-12-26 08:50",
+   "colors": {
+    "home": "#E30613",
+    "away": "#00A650"
+   }
+  },
+  {
+   "id": "2026-12-26-leuven-westerlo",
+   "league": "belgian",
+   "comp": "Belgian Pro League, matchday 16",
+   "home": "OH Leuven",
+   "away": "Westerlo",
+   "kickoff_ist": "2026-12-26 22:45",
+   "odds": {
+    "home": 1.91,
+    "draw": 3.8,
+    "away": 3.4
+   },
+   "form": {
+    "home": "13th, W L D W L.",
+    "away": "11th, L L L L W."
+   },
+   "injuries": {
+    "home": "Not checked in detail.",
+    "away": "Not checked in detail."
+   },
+   "style": {
+    "home": "Short entry: no shot data gathered.",
+    "away": "Short entry: no shot data gathered."
+   },
+   "attack": "Leuven slightly.",
+   "crowd": "FootballPredictions says 2-0 Leuven.",
+   "sources": [
+    {
+     "name": "FootballPredictions.com",
+     "url": "https://footballpredictions.com/footballpredictions/belgium-pro-league-predictions/?matchday=16-2026"
+    },
+    {
+     "name": "Sport-flash fixtures",
+     "url": "https://www.sport-flash.com/sports/football/nl/calendar/2026-12-26/jupiler-pro-league-2026-2027"
+    }
+   ],
+   "lineups": {},
+   "lineups_checked": "2026-12-26 08:50",
+   "colors": {
+    "home": "#FFFFFF",
+    "away": "#FFD200"
+   }
+  },
+  {
+   "id": "2026-12-27-standard-union",
+   "league": "belgian",
+   "comp": "Belgian Pro League, matchday 16",
+   "home": "Standard Liege",
+   "away": "Union Saint-Gilloise",
+   "kickoff_ist": "2026-12-27 01:15",
+   "odds": {
+    "home": 5.75,
+    "draw": 4.2,
+    "away": 1.5
+   },
+   "form": {
+    "home": "7th, W W W L L.",
+    "away": "1st, W W W W D."
+   },
+   "injuries": {
+    "home": "Not checked in detail.",
+    "away": "Not checked in detail."
+   },
+   "style": {
+    "home": "Short entry: no shot data gathered.",
+    "away": "Short entry: no shot data gathered."
+   },
+   "attack": "Union.",
+   "crowd": "FootballPredictions says 0-3 Union.",
+   "sources": [
+    {
+     "name": "FootballPredictions.com",
+     "url": "https://footballpredictions.com/footballpredictions/belgium-pro-league-predictions/?matchday=16-2026"
+    },
+    {
+     "name": "Sport-flash fixtures",
+     "url": "https://www.sport-flash.com/sports/football/nl/calendar/2026-12-26/jupiler-pro-league-2026-2027"
+    }
+   ],
+   "lineups": {},
+   "lineups_checked": "2026-12-26 08:50",
+   "colors": {
+    "home": "#D7141A",
+    "away": "#FFD700"
+   }
+  },
+  {
+   "id": "2026-12-27-louviere-beveren",
+   "league": "belgian",
+   "comp": "Belgian Pro League, matchday 16",
+   "home": "La Louviere",
+   "away": "Beveren",
+   "kickoff_ist": "2026-12-27 01:15",
+   "odds": {
+    "home": 2.75,
+    "draw": 3.5,
+    "away": 2.35
+   },
+   "form": {
+    "home": "17th, L L W D D.",
+    "away": "9th, L W D W D."
+   },
+   "injuries": {
+    "home": "Not checked in detail.",
+    "away": "Not checked in detail."
+   },
+   "style": {
+    "home": "Short entry: no shot data gathered.",
+    "away": "Short entry: no shot data gathered."
+   },
+   "attack": "Even.",
+   "crowd": "FootballPredictions says 2-2.",
+   "sources": [
+    {
+     "name": "FootballPredictions.com",
+     "url": "https://footballpredictions.com/footballpredictions/belgium-pro-league-predictions/?matchday=16-2026"
+    },
+    {
+     "name": "Sport-flash fixtures",
+     "url": "https://www.sport-flash.com/sports/football/nl/calendar/2026-12-26/jupiler-pro-league-2026-2027"
+    }
+   ],
+   "lineups": {},
+   "lineups_checked": "2026-12-26 08:50",
+   "colors": {
+    "home": "#00843D",
+    "away": "#FFD100"
+   }
+  }
+ ],
+ "fan_note": "Views are from tipsters, bookmaker previews and Opta. Reddit, X and YouTube were not read this run.",
  "picks": [
   {
    "id": "s-2026-12-16-liverpool",
@@ -124,6 +705,30 @@
    "status": "lost",
    "note": "Inter have the league's top attack and have beaten Lazio in 5 of the last 6, at home at San Siro; Lazio are scoring about 10 goals above their xG and have kept one clean sheet in 9. Both sides score freely, which lowers the draw risk, but it is a final, so a draw at 90 minutes is possible (settles on 90 minutes). Odds bet365 1.72, 21 Dec.",
    "result": "Lazio won 1-2 (Sky Sport, ANSA)"
+  },
+  {
+   "id": "s-2026-12-26-brighton",
+   "kind": "suggestion",
+   "date": "2026-12-26",
+   "match": "Fulham v Brighton",
+   "match_id": "2026-12-26-fulham-brighton",
+   "pick": "Brighton to win",
+   "odds": 1.91,
+   "stake": 100,
+   "status": "open",
+   "note": "Brighton create far more (17.8 shots and 12.9 chances a game v Fulham 12.8 and 9.6), have the best defence, and Fulham are winless in 8 with Robinson, Charles, Smith Rowe and Larsson out. Brighton away games are tight, so a draw is the main risk. Odds William Hill 10/11, 25 Dec."
+  },
+  {
+   "id": "s-2026-12-26-brentford",
+   "kind": "suggestion",
+   "date": "2026-12-26",
+   "match": "Ipswich v Brentford",
+   "match_id": "2026-12-26-ipswich-brentford",
+   "pick": "Brentford to win",
+   "odds": 1.67,
+   "stake": 100,
+   "status": "open",
+   "note": "Ipswich are winless in 10, have lost 4 in a row, concede 2.2 a game and are missing Davis, Lukic, Philogene and Palacios; Brentford take more shots (13.7 v 10.8). Brentford draw a lot (7 of 16), so this is the riskier one. Odds William Hill 4/6, 25 Dec."
   }
  ],
  "log": {
