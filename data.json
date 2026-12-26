@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-26 20:30 IST",
+ "updated": "2026-12-26 21:25 IST",
  "prematch_updated": "2026-12-26 20:30 IST",
  "date": "2026-12-26",
  "day_title": "Saturday 26 Dec: Boxing Day, Premier League and Belgian Pro League",
@@ -329,7 +329,14 @@
     "home": "#003399",
     "away": "#EB172B"
    },
-   "refreshed": "2026-12-26 20:30 IST"
+   "refreshed": "2026-12-26 20:30 IST",
+   "live": {
+    "status": "live",
+    "minute": "",
+    "score": "0-1",
+    "updated": "2026-12-26 21:25 IST",
+    "note": "Nilson Angulo for Sunderland. First half, around half-time. Sources: Sky Sports live scores, VAVEL"
+   }
   },
   {
    "id": "2026-12-26-fulham-brighton",
@@ -488,7 +495,14 @@
     "home": "#FFFFFF",
     "away": "#0057B8"
    },
-   "refreshed": "2026-12-26 20:30 IST"
+   "refreshed": "2026-12-26 20:30 IST",
+   "live": {
+    "status": "live",
+    "minute": "",
+    "score": "0-1",
+    "updated": "2026-12-26 21:25 IST",
+    "note": "Jack Hinshelwood 6' for Brighton. Late first half. Sources: ESPN, Sky Sports live scores"
+   }
   },
   {
    "id": "2026-12-26-ipswich-brentford",
@@ -647,7 +661,14 @@
     "home": "#0044A9",
     "away": "#E30613"
    },
-   "refreshed": "2026-12-26 20:30 IST"
+   "refreshed": "2026-12-26 20:30 IST",
+   "live": {
+    "status": "live",
+    "minute": "",
+    "score": "0-0",
+    "updated": "2026-12-26 21:25 IST",
+    "note": "Goalless, around half-time. Sources: Sky Sports live scores, VAVEL"
+   }
   },
   {
    "id": "2026-12-26-spurs-bournemouth",
@@ -802,7 +823,14 @@
     "home": "#FFFFFF",
     "away": "#DA291C"
    },
-   "refreshed": "2026-12-26 20:30 IST"
+   "refreshed": "2026-12-26 20:30 IST",
+   "live": {
+    "status": "live",
+    "minute": "",
+    "score": "1-0",
+    "updated": "2026-12-26 21:25 IST",
+    "note": "James Maddison for Spurs. Around half-time. Sources: Sky Sports live scores, TNT Sports, VAVEL"
+   }
   },
   {
    "id": "2026-12-26-hull-liverpool",
@@ -1003,7 +1031,14 @@
     "home": "#E30613",
     "away": "#00A650"
    },
-   "refreshed": "2026-12-26 20:30 IST (confirmed lineups not found yet)"
+   "refreshed": "2026-12-26 20:30 IST (confirmed lineups not found yet)",
+   "live": {
+    "status": "live",
+    "minute": "",
+    "score": "0-0",
+    "updated": "2026-12-26 21:25 IST",
+    "note": "0-0 in ESPN's last snapshot (14th minute); not confirmed by a second source yet. Source: ESPN"
+   }
   },
   {
    "id": "2026-12-26-leuven-westerlo",
