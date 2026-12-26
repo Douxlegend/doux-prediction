@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-26 18:27 IST",
+ "updated": "2026-12-26 19:25 IST",
  "prematch_updated": "2026-12-26 08:55 IST",
  "date": "2026-12-26",
  "day_title": "Saturday 26 Dec: Boxing Day, Premier League and Belgian Pro League",
@@ -170,10 +170,10 @@
    "refreshed": "2026-12-26 17:35 IST",
    "live": {
     "status": "LIVE",
-    "minute": "22'",
-    "score": "1-0",
-    "updated": "2026-12-26 18:27 IST",
-    "note": "Nicolas Jackson 16' (assist Manzambi). Sources: ESPN, Sky Sports"
+    "minute": "2nd half",
+    "score": "2-0",
+    "updated": "2026-12-26 19:25 IST",
+    "note": "Nicolas Jackson 16' (assist Manzambi), then an Ilia Gruev own goal. Exact minute not confirmed. Sources: VAVEL live, TNT Sports live commentary"
    }
   },
   {
@@ -531,10 +531,10 @@
    "refreshed": "2026-12-26 17:35 IST (confirmed lineups not found yet)",
    "live": {
     "status": "LIVE",
-    "minute": "20'",
-    "score": "0-0",
-    "updated": "2026-12-26 18:27 IST",
-    "note": "Yellow cards for Tsawa 15' and Potts 20' (Brugge). Sources: Sky Sports, ESPN"
+    "minute": "2nd half",
+    "score": "2-0",
+    "updated": "2026-12-26 19:25 IST",
+    "note": "Brugge led at half-time (after a penalty award), Seys made it 2-0 just after the restart. Yellow cards for Tsawa 15' and Potts 20' (Brugge). Exact minute not confirmed. Sources: Sporza live, Voetbalkrant live"
    }
   },
   {
