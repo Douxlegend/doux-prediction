@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-26 08:55 IST",
+ "updated": "2026-12-26 17:35 IST",
  "prematch_updated": "2026-12-26 08:55 IST",
  "date": "2026-12-26",
  "day_title": "Saturday 26 Dec: Boxing Day, Premier League and Belgian Pro League",
@@ -23,8 +23,8 @@
     "away": "5th, 27 pts (7W 6D 3L). Beat Fulham 3-0 after 0-0 at Liverpool. Two wins in 8 away; 6 of 8 away games under 2.5 goals."
    },
    "injuries": {
-    "home": "Joao Gomes suspended (2 games); Onana out long-term; Goretzka and Lindelof out until January.",
-    "away": "Ampadu suspended; Stach, Bahoya, Gudmundsson out; Aaronson (foot) doubtful; Okafor late test."
+    "home": "Joao Gomes suspended (Barkley starts); Alysson out with a knock; Onana out long-term; Goretzka and Lindelof out until January. Mings starts ahead of Torres.",
+    "away": "Ampadu suspended (Gruev starts); Gudmundsson out (Bard starts); Stach out; Okafor and Bahoya on the bench."
    },
    "style": {
     "home": "221 shots (70 on target), 29 scored, 23 conceded. No team xG figure found.",
@@ -52,14 +52,122 @@
     {
      "name": "Premier League fixtures",
      "url": "https://www.premierleague.com/en/news/4713230"
+    },
+    {
+     "name": "WhoScored confirmed lineups",
+     "url": "https://www.whoscored.com/news/X03p5zwxwECE1-SzGnn6-g/show/aston-villa-vs-leeds-confirmed-lineups"
+    },
+    {
+     "name": "Fantasy Football Scout team news",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/26/aston-villa-v-leeds-team-news-no-alysson-or-gudmundsson"
     }
    ],
-   "lineups": {},
-   "lineups_checked": "2026-12-26 08:50",
+   "lineups": {
+    "status": "confirmed",
+    "source": "Confirmed XIs from WhoScored and bet365 News, matching Fantasy Football Scout; shirt numbers not published there",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Zion Suzuki"
+       }
+      ],
+      [
+       {
+        "name": "Ian Maatsen"
+       },
+       {
+        "name": "Tyrone Mings"
+       },
+       {
+        "name": "Taylor Harwood-Bellis"
+       },
+       {
+        "name": "Matty Cash"
+       }
+      ],
+      [
+       {
+        "name": "Ross Barkley"
+       },
+       {
+        "name": "Boubacar Kamara"
+       }
+      ],
+      [
+       {
+        "name": "Johan Manzambi"
+       },
+       {
+        "name": "Emiliano Buendia"
+       },
+       {
+        "name": "John McGinn"
+       }
+      ],
+      [
+       {
+        "name": "Nicolas Jackson"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "3-4-2-1",
+     "rows": [
+      [
+       {
+        "name": "James Trafford"
+       }
+      ],
+      [
+       {
+        "name": "James Justin"
+       },
+       {
+        "name": "Nico Elvedi"
+       },
+       {
+        "name": "Tarik Muharemovic"
+       }
+      ],
+      [
+       {
+        "name": "Jayden Bogle"
+       },
+       {
+        "name": "Ao Tanaka"
+       },
+       {
+        "name": "Ilia Gruev"
+       },
+       {
+        "name": "Melvin Bard"
+       }
+      ],
+      [
+       {
+        "name": "Harry Wilson"
+       },
+       {
+        "name": "Sean Longstaff"
+       }
+      ],
+      [
+       {
+        "name": "Dominic Calvert-Lewin"
+       }
+      ]
+     ]
+    }
+   },
+   "lineups_checked": "2026-12-26 17:35",
    "colors": {
     "home": "#670E36",
     "away": "#FFFFFF"
-   }
+   },
+   "refreshed": "2026-12-26 17:35 IST"
   },
   {
    "id": "2026-12-26-everton-sunderland",
@@ -384,8 +492,8 @@
     "away": "5th, 29 pts. Lost last two (2-3 v Genk, 0-3 at Anderlecht)."
    },
    "injuries": {
-    "home": "Not checked in detail.",
-    "away": "Not checked in detail."
+    "home": "Ordonez (foot) doubtful (FotMob).",
+    "away": "Nzita (muscle) out until early January (FotMob)."
    },
    "style": {
     "home": "Short entry: no shot data gathered.",
@@ -408,11 +516,12 @@
     }
    ],
    "lineups": {},
-   "lineups_checked": "2026-12-26 08:50",
+   "lineups_checked": "2026-12-26 17:35",
    "colors": {
     "home": "#0078C1",
     "away": "#000000"
-   }
+   },
+   "refreshed": "2026-12-26 17:35 IST (confirmed lineups not found yet)"
   },
   {
    "id": "2026-12-26-kortrijk-cercle",
