@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-27 02:25 IST",
+ "updated": "2026-12-27 03:40 IST",
  "prematch_updated": "2026-12-27 00:35 IST",
  "date": "2026-12-26",
  "day_title": "Saturday 26 Dec: Boxing Day, Premier League and Belgian Pro League",
@@ -1139,11 +1139,11 @@
    },
    "refreshed": "2026-12-27 01:25 IST",
    "live": {
-    "status": "HT",
-    "minute": "HT",
+    "status": "LIVE",
+    "minute": "85'",
     "score": "1-2",
-    "updated": "2026-12-27 02:25 IST",
-    "note": "Haaland 17', Doku 44' for City; Murphy 41' for Newcastle. Sources: 101 Great Goals live blog, VAVEL live page. Second half not yet confirmed."
+    "updated": "2026-12-27 03:40 IST",
+    "note": "Haaland 17', Doku 44' for City; Murphy 41' for Newcastle. Sources: theScore live (85'), Sky Sports live page. Full time not confirmed yet."
    }
   },
   {
@@ -1346,11 +1346,11 @@
     "away": "#FFD700"
    },
    "live": {
-    "status": "HT",
-    "minute": "HT",
-    "score": "0-0",
-    "updated": "2026-12-27 02:25 IST",
-    "note": "0-0 around half-time; a Union goal was ruled out for a foul. Sources: Sporza live, L'Avenir live blog."
+    "status": "FT",
+    "minute": "FT",
+    "score": "0-3",
+    "updated": "2026-12-27 03:40 IST",
+    "note": "Massiré Sylla 80', Ilan Hurtevent 89', Dylan Aquino 90+2' for Union. Sources: Walfoot match report (final), Walfoot live (2-0 at 89'), Sporza report (Union win, 6 points clear)."
    }
   },
   {
@@ -1396,11 +1396,11 @@
     "away": "#FFD100"
    },
    "live": {
-    "status": "HT",
-    "minute": "HT",
-    "score": "0-0",
-    "updated": "2026-12-27 02:25 IST",
-    "note": "0-0 at half-time. Sources: AiScore, Sporza live."
+    "status": "FT",
+    "minute": "FT",
+    "score": "0-1",
+    "updated": "2026-12-27 03:40 IST",
+    "note": "Jearl Margaritha 65' for Beveren. Sources: Walfoot report, Voetbalprimeur report."
    }
   }
  ],
@@ -2746,6 +2746,24 @@
    "score": "0-0",
    "status": "FT",
    "note": "Sources: Sporza, Voetbalkrant"
+  },
+  "2026-12-27-standard-union": {
+   "home": "Standard Liege",
+   "away": "Union Saint-Gilloise",
+   "comp": "Belgian Pro League, matchday 16",
+   "date": "2026-12-26",
+   "score": "0-3",
+   "status": "FT",
+   "note": "Sylla 80', Hurtevent 89', Aquino 90+2'. Sources: Walfoot, Sporza"
+  },
+  "2026-12-27-louviere-beveren": {
+   "home": "La Louviere",
+   "away": "Beveren",
+   "comp": "Belgian Pro League, matchday 16",
+   "date": "2026-12-26",
+   "score": "0-1",
+   "status": "FT",
+   "note": "Margaritha 65'. Sources: Walfoot, Voetbalprimeur"
   }
  }
 }
