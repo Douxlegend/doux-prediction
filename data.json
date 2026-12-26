@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-27 00:35 IST",
+ "updated": "2026-12-27 01:30 IST",
  "prematch_updated": "2026-12-27 00:35 IST",
  "date": "2026-12-26",
  "day_title": "Saturday 26 Dec: Boxing Day, Premier League and Belgian Pro League",
@@ -981,11 +981,11 @@
    },
    "refreshed": "2026-12-26 22:25 IST",
    "live": {
-    "status": "live",
-    "minute": "HT",
-    "score": "0-1",
-    "updated": "2026-12-27 00:35 IST",
-    "note": "Mac Allister 45+1' header (Szoboszlai assist). 0-1 at half time in FotMob and TNT Sports; a third page (extratime) shows 1-1, not confirmed by a second source yet. Second half under way."
+    "status": "FT",
+    "minute": "FT",
+    "score": "1-1",
+    "updated": "2026-12-27 01:30 IST",
+    "note": "Mac Allister 45+2' header (Szoboszlai corner) for Liverpool; John Egan 61' for Hull. Sources: theScore, Liverpool FC match report"
    }
   },
   {
@@ -1005,8 +1005,8 @@
     "away": "D W D D W, unbeaten in 4; beat Hull 2-1. Winless in last four away games in all competitions."
    },
    "injuries": {
-    "home": "Wissa suspended; Dedic, Livramento out; Burn and Botman doubtful. Reported XI (101 Great Goals): Hornicek; Hall, Thiaw, Burn, Ramsey, Miley, Joelinton, Murphy, Barnes, Gonzalez, Fernandez-Pardo. Botman and Dedic on the bench.",
-    "away": "Kovacic out. Reported XI (101 Great Goals): Donnarumma; Khusanov, Dias, Guehi, Gvardiol; Bouaddi, Anderson, Fernandez; Semenyo, Doku, Haaland. Foden and Cherki on the bench."
+    "home": "Wissa suspended; Dedic, Livramento out of the XI. Confirmed XI: Hornicek; Hall, Burn, Thiaw, Miley; Ramsey, Gonzalez; Barnes, Joelinton, Murphy; Fernandez-Pardo. Bench includes Pope, Botman, Schar, Elanga, Willock, Osula, Dedic.",
+    "away": "Kovacic out. Confirmed XI: Donnarumma; Khusanov, Dias, Guehi, Gvardiol; Bouaddi, Anderson, Fernandez; Semenyo, Doku, Haaland. Bench includes Foden, Cherki, Nunes, Reis, O'Reilly."
    },
    "style": {
     "home": "203 shots, 49% possession; 25 scored, 21 conceded. Barnes 8 goals from 5.2 xG.",
@@ -1032,13 +1032,112 @@
      "url": "https://www.wincomparator.com/predictions/newcastle-manchester-city-8558981/"
     }
    ],
-   "lineups": {},
-   "lineups_checked": "2026-12-27 00:35 IST (XIs reported by one source, 101 Great Goals, not yet matched by a second; pitch view waits for confirmation)",
+   "lineups": {
+    "status": "confirmed",
+    "source": "Confirmed XIs from NBC Sports and 101 Great Goals; shape from Sports Mole's preview; shirt numbers not published there",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Hornicek"
+       }
+      ],
+      [
+       {
+        "name": "Lewis Hall"
+       },
+       {
+        "name": "Dan Burn"
+       },
+       {
+        "name": "Malick Thiaw"
+       },
+       {
+        "name": "Lewis Miley"
+       }
+      ],
+      [
+       {
+        "name": "Jacob Ramsey"
+       },
+       {
+        "name": "Gonzalez"
+       }
+      ],
+      [
+       {
+        "name": "Harvey Barnes"
+       },
+       {
+        "name": "Joelinton"
+       },
+       {
+        "name": "Jacob Murphy"
+       }
+      ],
+      [
+       {
+        "name": "Fernandez-Pardo"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Gianluigi Donnarumma"
+       }
+      ],
+      [
+       {
+        "name": "Josko Gvardiol"
+       },
+       {
+        "name": "Marc Guehi"
+       },
+       {
+        "name": "Ruben Dias"
+       },
+       {
+        "name": "Abdukodir Khusanov"
+       }
+      ],
+      [
+       {
+        "name": "Enzo Fernandez"
+       },
+       {
+        "name": "Anderson"
+       }
+      ],
+      [
+       {
+        "name": "Jeremy Doku"
+       },
+       {
+        "name": "Bouaddi"
+       },
+       {
+        "name": "Antoine Semenyo"
+       }
+      ],
+      [
+       {
+        "name": "Erling Haaland"
+       }
+      ]
+     ]
+    }
+   },
+   "lineups_checked": "2026-12-27 01:25 IST",
    "colors": {
     "home": "#241F20",
     "away": "#6CABDD"
    },
-   "refreshed": "2026-12-27 00:35 IST"
+   "refreshed": "2026-12-27 01:25 IST"
   },
   {
    "id": "2026-12-26-brugge-charleroi",
@@ -1190,11 +1289,11 @@
    },
    "refreshed": "2026-12-26 22:25 IST (confirmed lineups not found yet)",
    "live": {
-    "status": "live",
-    "minute": "2nd half",
+    "status": "FT",
+    "minute": "FT",
     "score": "0-0",
-    "updated": "2026-12-27 00:35 IST",
-    "note": "Goalless late in the second half per Sporza's live report; not confirmed by a second source yet. Source: Sporza"
+    "updated": "2026-12-27 01:30 IST",
+    "note": "Goalless. Sources: Sporza report, Voetbalkrant report"
    }
   },
   {
@@ -1238,6 +1337,13 @@
    "colors": {
     "home": "#D7141A",
     "away": "#FFD700"
+   },
+   "live": {
+    "status": "live",
+    "minute": "1st half",
+    "score": "0-0",
+    "updated": "2026-12-27 01:30 IST",
+    "note": "Kicked off 1:15 AM IST. 0-0 early on per L'Avenir's live blog; not confirmed by a second source yet."
    }
   },
   {
@@ -1281,6 +1387,13 @@
    "colors": {
     "home": "#00843D",
     "away": "#FFD100"
+   },
+   "live": {
+    "status": "live",
+    "minute": "7'",
+    "score": "0-0",
+    "updated": "2026-12-27 01:30 IST",
+    "note": "Kicked off 1:15 AM IST. 0-0 at 7' per Sporty live page; not confirmed by a second source yet."
    }
   }
  ],
@@ -2608,6 +2721,24 @@
    "score": "0-1",
    "status": "FT",
    "note": "Akinsola 63'. Sources: KV Kortrijk, Sporza"
+  },
+  "2026-12-26-hull-liverpool": {
+   "home": "Hull City",
+   "away": "Liverpool",
+   "comp": "Premier League, matchday 17",
+   "date": "2026-12-26",
+   "score": "1-1",
+   "status": "FT",
+   "note": "Mac Allister 45+2', Egan 61'. Sources: theScore, Liverpool FC"
+  },
+  "2026-12-26-leuven-westerlo": {
+   "home": "OH Leuven",
+   "away": "Westerlo",
+   "comp": "Belgian Pro League, matchday 16",
+   "date": "2026-12-26",
+   "score": "0-0",
+   "status": "FT",
+   "note": "Sources: Sporza, Voetbalkrant"
   }
  }
 }
