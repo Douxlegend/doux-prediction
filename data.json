@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-26 17:35 IST",
+ "updated": "2026-12-26 18:27 IST",
  "prematch_updated": "2026-12-26 08:55 IST",
  "date": "2026-12-26",
  "day_title": "Saturday 26 Dec: Boxing Day, Premier League and Belgian Pro League",
@@ -167,7 +167,14 @@
     "home": "#670E36",
     "away": "#FFFFFF"
    },
-   "refreshed": "2026-12-26 17:35 IST"
+   "refreshed": "2026-12-26 17:35 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": "22'",
+    "score": "1-0",
+    "updated": "2026-12-26 18:27 IST",
+    "note": "Nicolas Jackson 16' (assist Manzambi). Sources: ESPN, Sky Sports"
+   }
   },
   {
    "id": "2026-12-26-everton-sunderland",
@@ -521,7 +528,14 @@
     "home": "#0078C1",
     "away": "#000000"
    },
-   "refreshed": "2026-12-26 17:35 IST (confirmed lineups not found yet)"
+   "refreshed": "2026-12-26 17:35 IST (confirmed lineups not found yet)",
+   "live": {
+    "status": "LIVE",
+    "minute": "20'",
+    "score": "0-0",
+    "updated": "2026-12-26 18:27 IST",
+    "note": "Yellow cards for Tsawa 15' and Potts 20' (Brugge). Sources: Sky Sports, ESPN"
+   }
   },
   {
    "id": "2026-12-26-kortrijk-cercle",
