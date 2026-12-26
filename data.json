@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-26 22:25 IST",
+ "updated": "2026-12-26 23:35 IST",
  "prematch_updated": "2026-12-26 22:25 IST",
  "date": "2026-12-26",
  "day_title": "Saturday 26 Dec: Boxing Day, Premier League and Belgian Pro League",
@@ -331,11 +331,11 @@
    },
    "refreshed": "2026-12-26 20:30 IST",
    "live": {
-    "status": "live",
-    "minute": "81",
+    "status": "FT",
+    "minute": "FT",
     "score": "0-2",
-    "updated": "2026-12-26 22:25 IST",
-    "note": "Nilson Angulo 41', Noah Sadiki 70' for Sunderland. Sources: ESPN (81'), VAVEL (76')"
+    "updated": "2026-12-26 23:35 IST",
+    "note": "Nilson Angulo 41', Noah Sadiki 70' for Sunderland. Sources: Yahoo Sports (Reuters) report, Mozzart Sport Boxing Day wrap"
    }
   },
   {
@@ -497,11 +497,11 @@
    },
    "refreshed": "2026-12-26 20:30 IST",
    "live": {
-    "status": "live",
-    "minute": "",
+    "status": "FT",
+    "minute": "FT",
     "score": "0-4",
-    "updated": "2026-12-26 22:25 IST",
-    "note": "Brighton 4 up in the second half; scorers after Hinshelwood 6' not confirmed yet. Sources: Sportschau, Flashscore"
+    "updated": "2026-12-26 23:35 IST",
+    "note": "Jack Hinshelwood 6' and 50', Charalampos Kostoulas 57', Yasin Ayari 90' for Brighton. Sources: Yahoo Sports (Reuters) report, Mozzart Sport Boxing Day wrap"
    }
   },
   {
@@ -663,11 +663,11 @@
    },
    "refreshed": "2026-12-26 20:30 IST",
    "live": {
-    "status": "live",
-    "minute": "89",
+    "status": "FT",
+    "minute": "FT",
     "score": "0-0",
-    "updated": "2026-12-26 22:25 IST",
-    "note": "Goalless late on. Sources: theScore (89' event), Brentford FC live (76')"
+    "updated": "2026-12-26 23:35 IST",
+    "note": "Goalless. Sources: Yahoo Sports (Reuters) report, Mozzart Sport Boxing Day wrap"
    }
   },
   {
@@ -825,11 +825,11 @@
    },
    "refreshed": "2026-12-26 20:30 IST",
    "live": {
-    "status": "live",
-    "minute": "75",
+    "status": "FT",
+    "minute": "FT",
     "score": "1-0",
-    "updated": "2026-12-26 22:25 IST",
-    "note": "James Maddison 12' for Spurs. Sources: ESPN (75'), VAVEL"
+    "updated": "2026-12-26 23:35 IST",
+    "note": "James Maddison 12' for Spurs. Sources: Yahoo Sports (Reuters) report, Mozzart Sport Boxing Day wrap"
    }
   },
   {
@@ -979,7 +979,14 @@
     "home": "#F5A12D",
     "away": "#C8102E"
    },
-   "refreshed": "2026-12-26 22:25 IST"
+   "refreshed": "2026-12-26 22:25 IST",
+   "live": {
+    "status": "live",
+    "minute": "",
+    "score": "0-0",
+    "updated": "2026-12-26 23:35 IST",
+    "note": "0-0 in beIN Sports' live blog at its last entry (7th minute, Isak miss); not confirmed by a second source yet. Source: beIN Sports"
+   }
   },
   {
    "id": "2026-12-27-newcastle-mancity",
@@ -1131,11 +1138,11 @@
    },
    "refreshed": "2026-12-26 20:30 IST (confirmed lineups not found yet)",
    "live": {
-    "status": "live",
-    "minute": "",
-    "score": "0-0",
-    "updated": "2026-12-26 21:25 IST",
-    "note": "0-0 in ESPN's last snapshot (14th minute); not confirmed by a second source yet. Source: ESPN"
+    "status": "FT",
+    "minute": "FT",
+    "score": "0-1",
+    "updated": "2026-12-26 23:35 IST",
+    "note": "Akinsola 63' for Cercle Brugge. Sources: KV Kortrijk match report, Sporza report"
    }
   },
   {
@@ -2548,6 +2555,51 @@
    "score": "3-1",
    "status": "FT",
    "note": "Decided in 90 minutes. Begraoui 36' put Estoril ahead; Sporting turned it round in the second half. Sources: O Jogo, RTP, Observador, Liga Portugal summary"
+  },
+  "2026-12-26-everton-sunderland": {
+   "home": "Everton",
+   "away": "Sunderland",
+   "comp": "Premier League, matchday 17",
+   "date": "2026-12-26",
+   "score": "0-2",
+   "status": "FT",
+   "note": "Angulo 41', Sadiki 70'. Sources: Yahoo Sports, Mozzart Sport"
+  },
+  "2026-12-26-fulham-brighton": {
+   "home": "Fulham",
+   "away": "Brighton",
+   "comp": "Premier League, matchday 17",
+   "date": "2026-12-26",
+   "score": "0-4",
+   "status": "FT",
+   "note": "Hinshelwood 6', 50', Kostoulas 57', Ayari 90'. Sources: Yahoo Sports, Mozzart Sport"
+  },
+  "2026-12-26-ipswich-brentford": {
+   "home": "Ipswich Town",
+   "away": "Brentford",
+   "comp": "Premier League, matchday 17",
+   "date": "2026-12-26",
+   "score": "0-0",
+   "status": "FT",
+   "note": "Goalless. Sources: Yahoo Sports, Mozzart Sport"
+  },
+  "2026-12-26-spurs-bournemouth": {
+   "home": "Tottenham",
+   "away": "Bournemouth",
+   "comp": "Premier League, matchday 17",
+   "date": "2026-12-26",
+   "score": "1-0",
+   "status": "FT",
+   "note": "Maddison 12'. Sources: Yahoo Sports, Mozzart Sport"
+  },
+  "2026-12-26-kortrijk-cercle": {
+   "home": "Kortrijk",
+   "away": "Cercle Brugge",
+   "comp": "Belgian Pro League, matchday 16",
+   "date": "2026-12-26",
+   "score": "0-1",
+   "status": "FT",
+   "note": "Akinsola 63'. Sources: KV Kortrijk, Sporza"
   }
  }
 }
