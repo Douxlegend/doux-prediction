@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-28 02:35 IST",
+ "updated": "2026-12-28 03:35 IST",
  "prematch_updated": "2026-12-27 23:30 IST",
  "date": "2026-12-27",
  "day_title": "Sunday 27 Dec: Premier League, Belgian Pro League and Primeira Liga",
@@ -486,11 +486,11 @@
    "lineups_checked": "2026-12-27 23:30",
    "refreshed": "2026-12-27 23:30 IST",
    "live": {
-    "status": "LIVE",
-    "minute": 46,
+    "status": "FT",
+    "minute": 90,
     "score": "1-1",
-    "updated": "2026-12-28 02:35 IST",
-    "note": "Second half (minute not readable), 1-1: Havertz put Arsenal ahead, Disasi equalised for Palace (TNT Sports and VAVEL live headlines). Exact minute and final score not readable this run; next refresh will update"
+    "updated": "2026-12-28 03:35 IST",
+    "note": "Full time, 1-1. Havertz scored for Arsenal, Disasi equalised for Palace. Sources: ESPN and NBC Sports final-score pages"
    }
   },
   {
@@ -2407,6 +2407,15 @@
    "score": "2-1",
    "status": "FT",
    "note": "Michez, Lohunanu-Mbasi; Akpa Chukwu late reply. Sources: Sofascore, Flashscore"
+  },
+  "2026-12-28-palace-arsenal": {
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "comp": "Premier League, matchday 17",
+   "date": "2026-12-27",
+   "score": "1-1",
+   "status": "FT",
+   "note": "Havertz; Disasi equaliser. Sources: ESPN, NBC Sports"
   }
  }
 }
