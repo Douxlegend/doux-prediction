@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-27 22:30 IST",
- "prematch_updated": "2026-12-27 08:55 IST",
+ "updated": "2026-12-27 23:30 IST",
+ "prematch_updated": "2026-12-27 23:30 IST",
  "date": "2026-12-27",
  "day_title": "Sunday 27 Dec: Premier League, Belgian Pro League and Primeira Liga",
  "day_note": "Three Premier League games (Coventry v Chelsea 7:30 PM IST, Man United v Forest 10:00 PM, Palace v Arsenal 12:30 AM), four Belgian Pro League games and Santa Clara v Estrela in Portugal. No other covered league or cup plays today. Yesterday's 12 games are all final and in the results. Probable lineups only for Palace v Arsenal so far; the rest are added about an hour before kickoff. Belgian and Portuguese games are short entries.",
@@ -332,7 +332,14 @@
     }
    },
    "lineups_checked": "2026-12-27 21:25",
-   "refreshed": "2026-12-27 21:25 IST"
+   "refreshed": "2026-12-27 21:25 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": 68,
+    "score": "2-0",
+    "updated": "2026-12-27 23:30 IST",
+    "note": "Tielemans scored early in the second half from a corner (NBC Sports); TNT Sports and VAVEL live headlines show 2-0, second scorer not yet confirmed. Mount goal ruled out for offside in the first half. Minute estimated from kickoff"
+   }
   },
   {
    "id": "2026-12-28-palace-arsenal",
@@ -352,7 +359,7 @@
     "away": "1st, 37 pts, six clear of Man City. Beat Man United 3-2; one defeat in 8 away. Unbeaten in the last 5 meetings."
    },
    "injuries": {
-    "home": "Mateta, Chilwell, Riad, Ahanor, Timber, Sarr and Benitez out; Strand Larsen and Mitchell doubtful.",
+    "home": "Mateta out (injury at Sunderland); Chilwell, Riad, Ahanor, Timber, Sarr and Benitez listed out earlier, though Benitez is on today's bench. Strand Larsen fit (bench), Mitchell starts.",
     "away": "Saka out (thigh)."
    },
    "style": {
@@ -372,36 +379,42 @@
     }
    ],
    "lineups": {
-    "status": "probable",
-    "source": "Forza Football predicted XIs, 26 Dec",
+    "status": "confirmed",
+    "source": "Crystal Palace official team news; Just Arsenal confirmed team, 27 Dec",
+    "note": "Palace XI is official (formation inferred from the order). Arsenal: only nine starters named in text so far (goalkeeper and one defender not listed; formation not given). Palace: Mateta out injured, Strand Larsen fit but on the bench, Mitchell starts. Arsenal: Saliba and Calafiori return, Dowman and Merino start; Eze, Bruno Guimaraes, Zubimendi and Gyokeres on the bench.",
     "home": {
      "formation": "3-4-2-1",
      "rows": [
       [
        {
-        "name": "Henderson"
+        "name": "Henderson",
+        "number": 1
        }
       ],
       [
        {
-        "name": "Richards"
+        "name": "Canvot"
        },
        {
-        "name": "Disasi"
+        "name": "Disasi",
+        "number": 5
        },
        {
-        "name": "Lerma"
+        "name": "Richards",
+        "number": 26
        }
       ],
       [
        {
-        "name": "Mingueza"
+        "name": "Khalaili"
        },
        {
-        "name": "Wharton"
+        "name": "Wharton",
+        "number": 20
        },
        {
-        "name": "Kamada"
+        "name": "Kamada",
+        "number": 18
        },
        {
         "name": "Mitchell"
@@ -409,69 +422,69 @@
       ],
       [
        {
-        "name": "Osorio"
+        "name": "Osorio",
+        "number": 24
        },
        {
-        "name": "Pino"
+        "name": "Pino",
+        "number": 10
        }
       ],
       [
        {
-        "name": "Nketiah"
+        "name": "Nketiah",
+        "number": 9
        }
       ]
      ]
     },
     "away": {
-     "formation": "4-2-3-1",
+     "formation": "not given",
      "rows": [
       [
        {
-        "name": "Raya"
+        "name": "White",
+        "number": 4
+       },
+       {
+        "name": "Saliba",
+        "number": 2
+       },
+       {
+        "name": "Calafiori"
        }
       ],
       [
        {
-        "name": "White"
+        "name": "Rice",
+        "number": 41
        },
        {
-        "name": "Konsa"
+        "name": "Merino"
        },
        {
-        "name": "Gabriel"
-       },
-       {
-        "name": "Hincapie"
+        "name": "Odegaard",
+        "number": 8
        }
       ],
       [
        {
-        "name": "Rice"
+        "name": "Dowman"
        },
        {
-        "name": "Bruno Guimaraes"
-       }
-      ],
-      [
-       {
-        "name": "Madueke"
+        "name": "Havertz",
+        "number": 29
        },
        {
-        "name": "Odegaard"
-       },
-       {
-        "name": "Tzolis"
-       }
-      ],
-      [
-       {
-        "name": "Havertz"
+        "name": "Tzolis",
+        "number": 17
        }
       ]
      ]
     }
    },
-   "lineups_checked": "2026-12-27 08:55"
+   "lineups_checked": "2026-12-27 23:30",
+   "refreshed": "2026-12-27 23:30 IST"
   },
   {
    "id": "2026-12-27-santaclara-estrela",
@@ -514,11 +527,11 @@
    "lineups_checked": "2026-12-27 20:25",
    "refreshed": "2026-12-27 20:25 IST",
    "live": {
-    "status": "LIVE",
-    "minute": 63,
-    "score": "2-0",
-    "updated": "2026-12-27 22:30 IST",
-    "note": "Pedro Ferreira 43', Luis Fernando 58'. Source: A Bola live blog; second source not yet showing the score"
+    "status": "FT",
+    "minute": 90,
+    "score": "4-0",
+    "updated": "2026-12-27 23:30 IST",
+    "note": "Full time. Pedro Ferreira 43', Fernando 58', Pedro Pacheco 68', Luan Patrick own goal 85'. Sources: Dia de Jogo, O Jogo, A Bola"
    }
   },
   {
@@ -832,11 +845,11 @@
    "lineups_checked": "2026-12-27 20:25",
    "refreshed": "2026-12-27 20:25 IST",
    "live": {
-    "status": "LIVE",
+    "status": "FT",
     "minute": 90,
     "score": "0-1",
-    "updated": "2026-12-27 22:30 IST",
-    "note": "Lommel lead from a penalty; three Genk goals ruled out for offside. Score from Sporza and Voetbalkrant live headlines; full time and scorer not yet confirmed. Minute estimated from kickoff"
+    "updated": "2026-12-27 23:30 IST",
+    "note": "Full time. Konadu penalty; three Genk goals ruled out. Sources: Sporza, Voetbalprimeur, Walfoot"
    }
   },
   {
@@ -882,7 +895,14 @@
    ],
    "lineups": {},
    "lineups_checked": "2026-12-27 22:30",
-   "refreshed": "2026-12-27 22:30 IST"
+   "refreshed": "2026-12-27 22:30 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": 23,
+    "score": "1-0",
+    "updated": "2026-12-27 23:30 IST",
+    "note": "Vergara header gave Gent an early lead (Sporza live headline); second source not yet showing the score. Minute estimated from kickoff"
+   }
   },
   {
    "id": "2026-12-27-mechelen-zulte",
@@ -910,7 +930,7 @@
     "away": "Short entry: no shot data gathered."
    },
    "attack": "Even (model xG 1.4 v 1.5).",
-   "crowd": "Model: almost even (Mechelen 35%, Zulte 37%). Odds not found.",
+   "crowd": "Odds-implied (Flashscore): Zulte Waregem 40%, Mechelen 32%. Confirmed lineups not found.",
    "sources": [
     {
      "name": "StatsUltra model",
@@ -922,7 +942,8 @@
     }
    ],
    "lineups": {},
-   "lineups_checked": "2026-12-27 08:55"
+   "lineups_checked": "2026-12-27 23:30",
+   "refreshed": "2026-12-27 23:30 IST"
   }
  ],
  "fan_note": "Views are from tipsters, bookmaker previews, Opta and model sites. Reddit, X and YouTube were not read this run.",
@@ -2327,6 +2348,24 @@
    "score": "1-3",
    "status": "FT",
    "note": "Joao Pedro 7', 56', 62'; Mason-Clark 76'. Sources: ESPN, Sky Sports, Chelsea FC, theScore"
+  },
+  "2026-12-27-santaclara-estrela": {
+   "home": "Santa Clara",
+   "away": "Estrela da Amadora",
+   "comp": "Primeira Liga, matchday 16",
+   "date": "2026-12-27",
+   "score": "4-0",
+   "status": "FT",
+   "note": "Pedro Ferreira 43', Fernando 58', Pedro Pacheco 68', Luan Patrick og 85'. Sources: Dia de Jogo, O Jogo"
+  },
+  "2026-12-27-genk-lommel": {
+   "home": "Genk",
+   "away": "Lommel",
+   "comp": "Belgian Pro League, matchday 17",
+   "date": "2026-12-27",
+   "score": "0-1",
+   "status": "FT",
+   "note": "Konadu penalty. Sources: Sporza, Voetbalprimeur, Walfoot"
   }
  }
 }
