@@ -1,1084 +1,184 @@
 {
  "schema": 1,
- "updated": "2026-12-27 03:40 IST",
- "prematch_updated": "2026-12-27 00:35 IST",
- "date": "2026-12-26",
- "day_title": "Saturday 26 Dec: Boxing Day, Premier League and Belgian Pro League",
- "day_note": "Seven Premier League games (first kickoff Aston Villa v Leeds at 6:00 PM IST, last Newcastle v Man City at 1:30 AM) and five Belgian Pro League games. No other covered league or cup plays today; nothing was played yesterday, so no results to add. Team xG figures were not published in the previews I read, so style uses shots and chances. Probable lineups were not out yet; I add them about an hour before kickoff. Belgian games are short entries.",
+ "updated": "2026-12-27 08:55 IST",
+ "prematch_updated": "2026-12-27 08:55 IST",
+ "date": "2026-12-27",
+ "day_title": "Sunday 27 Dec: Premier League, Belgian Pro League and Primeira Liga",
+ "day_note": "Three Premier League games (Coventry v Chelsea 7:30 PM IST, Man United v Forest 10:00 PM, Palace v Arsenal 12:30 AM), four Belgian Pro League games and Santa Clara v Estrela in Portugal. No other covered league or cup plays today. Yesterday's 12 games are all final and in the results. Probable lineups only for Palace v Arsenal so far; the rest are added about an hour before kickoff. Belgian and Portuguese games are short entries.",
  "matches": [
   {
-   "id": "2026-12-26-villa-leeds",
+   "id": "2026-12-27-coventry-chelsea",
    "league": "epl",
    "comp": "Premier League, matchday 17",
-   "home": "Aston Villa",
-   "away": "Leeds United",
-   "kickoff_ist": "2026-12-26 18:00",
+   "home": "Coventry City",
+   "away": "Chelsea",
+   "kickoff_ist": "2026-12-27 19:30",
    "odds": {
-    "home": 2.15,
-    "draw": 3.5,
-    "away": 3.25
-   },
-   "form": {
-    "home": "7th, 25 pts (6W 7D 3L). Unbeaten in 10 league games; won 2-0 at Chelsea and 6-0 at Coventry. 4 of 8 home games drawn.",
-    "away": "5th, 27 pts (7W 6D 3L). Beat Fulham 3-0 after 0-0 at Liverpool. Two wins in 8 away; 6 of 8 away games under 2.5 goals."
-   },
-   "injuries": {
-    "home": "Joao Gomes suspended (Barkley starts); Alysson out with a knock; Onana out long-term; Goretzka and Lindelof out until January. Mings starts ahead of Torres.",
-    "away": "Ampadu suspended (Gruev starts); Gudmundsson out (Bard starts); Stach out; Okafor and Bahoya on the bench."
-   },
-   "style": {
-    "home": "221 shots (70 on target), 29 scored, 23 conceded. No team xG figure found.",
-    "away": "209 shots (63 on target), 12 conceded: second-best defence and second for xG conceded; 7 clean sheets."
-   },
-   "attack": "Close: Villa take slightly more shots (13.8 v 13.1 a game). Leeds defend very well, so a tight, low-scoring game is likely.",
-   "crowd": "Opta: Villa 48.6%, draw 26.8%, Leeds 25.6%. Squawka predicts 1-1 and tips the draw; Betfair and RotoWire tip under 2.5 goals. Draw risk is high, so no pick.",
-   "sources": [
-    {
-     "name": "Squawka",
-     "url": "https://www.squawka.com/en/news/previews/aston-villa-vs-leeds-predictions-betting-tips-26-12-26/"
-    },
-    {
-     "name": "The Analyst (Opta)",
-     "url": "https://theanalyst.com/articles/aston-villa-vs-leeds-united-prediction-premier-league-preview-12-2026"
-    },
-    {
-     "name": "Betfair",
-     "url": "https://betting.betfair.com/football/premier-league/premier-league-boxing-day-tipsheet-bets-for-saturday-december-26-from-mark-stinchcombe-including-19-2-acca-221226-1329.html"
-    },
-    {
-     "name": "Wincomparator odds",
-     "url": "https://www.wincomparator.com/predictions/aston-villa-leeds-8558973/"
-    },
-    {
-     "name": "Premier League fixtures",
-     "url": "https://www.premierleague.com/en/news/4713230"
-    },
-    {
-     "name": "WhoScored confirmed lineups",
-     "url": "https://www.whoscored.com/news/X03p5zwxwECE1-SzGnn6-g/show/aston-villa-vs-leeds-confirmed-lineups"
-    },
-    {
-     "name": "Fantasy Football Scout team news",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/26/aston-villa-v-leeds-team-news-no-alysson-or-gudmundsson"
-    }
-   ],
-   "lineups": {
-    "status": "confirmed",
-    "source": "Confirmed XIs from WhoScored and bet365 News, matching Fantasy Football Scout; shirt numbers not published there",
-    "home": {
-     "formation": "4-2-3-1",
-     "rows": [
-      [
-       {
-        "name": "Zion Suzuki"
-       }
-      ],
-      [
-       {
-        "name": "Ian Maatsen"
-       },
-       {
-        "name": "Tyrone Mings"
-       },
-       {
-        "name": "Taylor Harwood-Bellis"
-       },
-       {
-        "name": "Matty Cash"
-       }
-      ],
-      [
-       {
-        "name": "Ross Barkley"
-       },
-       {
-        "name": "Boubacar Kamara"
-       }
-      ],
-      [
-       {
-        "name": "Johan Manzambi"
-       },
-       {
-        "name": "Emiliano Buendia"
-       },
-       {
-        "name": "John McGinn"
-       }
-      ],
-      [
-       {
-        "name": "Nicolas Jackson"
-       }
-      ]
-     ]
-    },
-    "away": {
-     "formation": "3-4-2-1",
-     "rows": [
-      [
-       {
-        "name": "James Trafford"
-       }
-      ],
-      [
-       {
-        "name": "James Justin"
-       },
-       {
-        "name": "Nico Elvedi"
-       },
-       {
-        "name": "Tarik Muharemovic"
-       }
-      ],
-      [
-       {
-        "name": "Jayden Bogle"
-       },
-       {
-        "name": "Ao Tanaka"
-       },
-       {
-        "name": "Ilia Gruev"
-       },
-       {
-        "name": "Melvin Bard"
-       }
-      ],
-      [
-       {
-        "name": "Harry Wilson"
-       },
-       {
-        "name": "Sean Longstaff"
-       }
-      ],
-      [
-       {
-        "name": "Dominic Calvert-Lewin"
-       }
-      ]
-     ]
-    }
-   },
-   "lineups_checked": "2026-12-26 17:35",
-   "colors": {
-    "home": "#670E36",
-    "away": "#FFFFFF"
-   },
-   "refreshed": "2026-12-26 17:35 IST",
-   "live": {
-    "status": "FT",
-    "minute": "FT",
-    "score": "2-0",
-    "updated": "2026-12-26 20:30 IST",
-    "note": "Nicolas Jackson 16', Ilia Gruev own goal 28'. Sources: Sky Sports report, MySportsTab match report"
-   }
-  },
-  {
-   "id": "2026-12-26-everton-sunderland",
-   "league": "epl",
-   "comp": "Premier League, matchday 17",
-   "home": "Everton",
-   "away": "Sunderland",
-   "kickoff_ist": "2026-12-26 20:30",
-   "odds": {
-    "home": 1.85,
-    "draw": 3.4,
-    "away": 4.33
-   },
-   "form": {
-    "home": "Winless in 6 league games (2D 3L in last five); conceded twice in each of the last 4. 18 scored, 23 conceded.",
-    "away": "D D W L L in last five. Lowest scorers in the league (14). Only away win was 1-0 at Newcastle."
-   },
-   "injuries": {
-    "home": "Norgaard out (Achilles); Garner suspended.",
-    "away": "Nine out or doubtful, including Brobbey, Isidor, Le Fee, Xhaka and Alderete (illness)."
-   },
-   "style": {
-    "home": "13.3 shots and 4.4 on target a game; 164 chances created. Barry has 7 of their 18 goals.",
-    "away": "11.3 shots and 3.2 on target a game; 124 chances created; 25 conceded."
-   },
-   "attack": "Everton create more (164 chances v 124) and Sunderland are badly hit by injuries up front.",
-   "crowd": "Squawka tips Everton (1-0, 61% on its bar); RotoWire backs Everton; Betfair tips under 2.5; Racing Post tips over 2.5.",
-   "sources": [
-    {
-     "name": "Squawka",
-     "url": "https://www.squawka.com/en/news/previews/everton-vs-sunderland-predictions-betting-tips-26-12-26/"
-    },
-    {
-     "name": "Racing Post",
-     "url": "https://www.racingpost.com/sport/football-tips/premier-league/premier-league-match-predictions-odds-tips-for-boxing-day-aMuN63D5Qm3I/"
-    },
-    {
-     "name": "Betfair",
-     "url": "https://betting.betfair.com/football/premier-league/premier-league-boxing-day-tipsheet-bets-for-saturday-december-26-from-mark-stinchcombe-including-19-2-acca-221226-1329.html"
-    },
-    {
-     "name": "Wincomparator odds",
-     "url": "https://www.wincomparator.com/predictions/everton-sunderland-8558976/"
-    },
-    {
-     "name": "WhoScored confirmed lineups",
-     "url": "https://www.whoscored.com/news/PFeIS7is_EKZdLnc9u1Gvg/show/everton-vs-sunderland-confirmed-lineups"
-    }
-   ],
-   "lineups": {
-    "status": "confirmed",
-    "source": "Confirmed XIs from WhoScored; shirt numbers not published there",
-    "home": {
-     "formation": "4-2-3-1",
-     "rows": [
-      [
-       {
-        "name": "Jordan Pickford"
-       }
-      ],
-      [
-       {
-        "name": "Vitalii Mykolenko"
-       },
-       {
-        "name": "Jarrad Branthwaite"
-       },
-       {
-        "name": "James Tarkowski"
-       },
-       {
-        "name": "Merlin Rohl"
-       }
-      ],
-      [
-       {
-        "name": "Hayden Hackney"
-       },
-       {
-        "name": "Harrison Armstrong"
-       }
-      ],
-      [
-       {
-        "name": "Jack Grealish"
-       },
-       {
-        "name": "Kiernan Dewsbury-Hall"
-       },
-       {
-        "name": "Tyler Dibling"
-       }
-      ],
-      [
-       {
-        "name": "Thierno Barry"
-       }
-      ]
-     ]
-    },
-    "away": {
-     "formation": "3-1-4-2",
-     "rows": [
-      [
-       {
-        "name": "Robin Roefs"
-       }
-      ],
-      [
-       {
-        "name": "Kevin Danso"
-       },
-       {
-        "name": "Nordi Mukiele"
-       },
-       {
-        "name": "Luke O'Nien"
-       }
-      ],
-      [
-       {
-        "name": "Jules Ahoka"
-       }
-      ],
-      [
-       {
-        "name": "Reinildo Mandava"
-       },
-       {
-        "name": "Habib Diarra"
-       },
-       {
-        "name": "Noah Sadiki"
-       },
-       {
-        "name": "Trai Hume"
-       }
-      ],
-      [
-       {
-        "name": "Tymur Tutierov"
-       },
-       {
-        "name": "Nilson Angulo"
-       }
-      ]
-     ]
-    }
-   },
-   "lineups_checked": "2026-12-26 20:30",
-   "colors": {
-    "home": "#003399",
-    "away": "#EB172B"
-   },
-   "refreshed": "2026-12-26 20:30 IST",
-   "live": {
-    "status": "FT",
-    "minute": "FT",
-    "score": "0-2",
-    "updated": "2026-12-26 23:35 IST",
-    "note": "Nilson Angulo 41', Noah Sadiki 70' for Sunderland. Sources: Yahoo Sports (Reuters) report, Mozzart Sport Boxing Day wrap"
-   }
-  },
-  {
-   "id": "2026-12-26-fulham-brighton",
-   "league": "epl",
-   "comp": "Premier League, matchday 17",
-   "home": "Fulham",
-   "away": "Brighton",
-   "kickoff_ist": "2026-12-26 20:30",
-   "odds": {
-    "home": 4.1,
-    "draw": 3.75,
-    "away": 1.85
-   },
-   "form": {
-    "home": "17th, 13 pts. Winless in 8 league games; 1W 2D 4L at home, conceding 12. Lost 3-0 at Leeds.",
-    "away": "3rd, 30 pts, goal difference +21. Won last two at home (4-0 Ipswich, 2-1 Everton); scored once in last five away games. 10 clean sheets, most in the league."
-   },
-   "injuries": {
-    "home": "Robinson and Charles suspended; King, Sessegnon, Bobb, Lecomte out. Castagne at left wing-back, Tete starts; Smith Rowe and Larsson on the bench.",
-    "away": "Dunk, Mitoma, Ferguson, Yalcouye, Yohanna out. Kostoulas leads the line; Rutter and Minteh on the bench."
-   },
-   "style": {
-    "home": "204 shots (72 on target), 154 chances, 15 scored: second-fewest in the league.",
-    "away": "285 shots (87 on target), 207 chances, 32 scored, 11 conceded (best defence)."
-   },
-   "attack": "Brighton clearly: 17.8 shots a game to Fulham 12.8, and Fulham are missing much of their midfield and left side.",
-   "crowd": "Racing Post, Squawka (0-2) and RotoWire all back Brighton; Betfair prefers under 2.5 goals because Brighton away games are tight.",
-   "sources": [
-    {
-     "name": "Squawka",
-     "url": "https://www.squawka.com/en/news/previews/fulham-vs-brighton-predictions-betting-tips-26-12-26/"
-    },
-    {
-     "name": "Racing Post",
-     "url": "https://www.racingpost.com/sport/football-tips/premier-league/premier-league-match-predictions-odds-tips-for-boxing-day-aMuN63D5Qm3I/"
-    },
-    {
-     "name": "Betfair",
-     "url": "https://betting.betfair.com/football/premier-league/premier-league-boxing-day-tipsheet-bets-for-saturday-december-26-from-mark-stinchcombe-including-19-2-acca-221226-1329.html"
-    },
-    {
-     "name": "Wincomparator odds",
-     "url": "https://www.wincomparator.com/predictions/fulham-brighton-8558977/"
-    },
-    {
-     "name": "WhoScored confirmed lineups",
-     "url": "https://www.whoscored.com/news/fOAKmzvVoUulVaKNy8D4CA/show/cng112-20261226-fulham-vs-brighton-confirmed-lineup-1798293513"
-    },
-    {
-     "name": "bet365 News team news",
-     "url": "https://news.bet365.com/en-gb/article/fulham-v-brighton-confirmed-lineups-and-team-news/2026122613202582833"
-    }
-   ],
-   "lineups": {
-    "status": "confirmed",
-    "source": "Confirmed XIs from WhoScored, matching bet365 News; shirt numbers not published there",
-    "home": {
-     "formation": "3-4-2-1",
-     "rows": [
-      [
-       {
-        "name": "Bernd Leno"
-       }
-      ],
-      [
-       {
-        "name": "Calvin Bassey"
-       },
-       {
-        "name": "David Affengruber"
-       },
-       {
-        "name": "Kenny Tete"
-       }
-      ],
-      [
-       {
-        "name": "Timothy Castagne"
-       },
-       {
-        "name": "Sander Berge"
-       },
-       {
-        "name": "Harrison Reed"
-       },
-       {
-        "name": "Manuel Angel"
-       }
-      ],
-      [
-       {
-        "name": "Alex Iwobi"
-       },
-       {
-        "name": "Macaulay Zepa"
-       }
-      ],
-      [
-       {
-        "name": "Rodrigo Muniz"
-       }
-      ]
-     ]
-    },
-    "away": {
-     "formation": "4-2-3-1",
-     "rows": [
-      [
-       {
-        "name": "Bart Verbruggen"
-       }
-      ],
-      [
-       {
-        "name": "Olivier Boscagli"
-       },
-       {
-        "name": "Luka Vuskovic"
-       },
-       {
-        "name": "Pascal Struijk"
-       },
-       {
-        "name": "Ferdi Kadioglu"
-       }
-      ],
-      [
-       {
-        "name": "Chema Andres"
-       },
-       {
-        "name": "Pascal Gross"
-       }
-      ],
-      [
-       {
-        "name": "Maxim De Cuyper"
-       },
-       {
-        "name": "Jack Hinshelwood"
-       },
-       {
-        "name": "Diego Gomez"
-       }
-      ],
-      [
-       {
-        "name": "Charalampos Kostoulas"
-       }
-      ]
-     ]
-    }
-   },
-   "lineups_checked": "2026-12-26 20:30",
-   "colors": {
-    "home": "#FFFFFF",
-    "away": "#0057B8"
-   },
-   "refreshed": "2026-12-26 20:30 IST",
-   "live": {
-    "status": "FT",
-    "minute": "FT",
-    "score": "0-4",
-    "updated": "2026-12-26 23:35 IST",
-    "note": "Jack Hinshelwood 6' and 50', Charalampos Kostoulas 57', Yasin Ayari 90' for Brighton. Sources: Yahoo Sports (Reuters) report, Mozzart Sport Boxing Day wrap"
-   }
-  },
-  {
-   "id": "2026-12-26-ipswich-brentford",
-   "league": "epl",
-   "comp": "Premier League, matchday 17",
-   "home": "Ipswich Town",
-   "away": "Brentford",
-   "kickoff_ist": "2026-12-26 20:30",
-   "odds": {
-    "home": 4.75,
-    "draw": 4.1,
-    "away": 1.65
-   },
-   "form": {
-    "home": "19th, 12 pts. Winless in 10, four defeats in a row (lost 4-0 at Brighton). Conceded 35 in 16. Reports say the club may sack Gary O'Neil.",
-    "away": "6th, 25 pts (7 draws). Lost 4-1 at home to Newcastle (with a man down) but won 4-0 at Man United and 2-0 at Fulham in their last two away games."
-   },
-   "injuries": {
-    "home": "Palacios and Furlong out. Davis and Lukic start; Lukic and Fatawu back in the XI, Enciso and Philogene on the bench.",
-    "away": "Kelleher suspended after last week's red card, so Balcombe starts in goal. Collins, Henry, Hickey, Schuster, Wilson injured. Yarmoliuk starts, Sangare and Schade on the bench."
-   },
-   "style": {
-    "home": "10.8 shots a game, 137 chances; 18 scored, 35 conceded; failed to score in 6 of 16.",
-    "away": "13.7 shots a game, 153 chances; 29 scored, 17 conceded."
-   },
-   "attack": "Brentford create more and Ipswich concede 2.2 a game.",
-   "crowd": "Racing Post and Squawka (1-2) back Brentford; Betfair calls the price too short; RotoWire skips the result market.",
-   "sources": [
-    {
-     "name": "Squawka",
-     "url": "https://www.squawka.com/en/news/previews/ipswich-vs-brentford-predictions-betting-tips-26-12-26/"
-    },
-    {
-     "name": "Racing Post",
-     "url": "https://www.racingpost.com/sport/football-tips/premier-league/premier-league-match-predictions-odds-tips-for-boxing-day-aMuN63D5Qm3I/"
-    },
-    {
-     "name": "Betfair",
-     "url": "https://betting.betfair.com/football/premier-league/premier-league-boxing-day-tipsheet-bets-for-saturday-december-26-from-mark-stinchcombe-including-19-2-acca-221226-1329.html"
-    },
-    {
-     "name": "Wincomparator odds",
-     "url": "https://www.wincomparator.com/predictions/ipswich-town-brentford-8558979/"
-    },
-    {
-     "name": "WhoScored confirmed lineups",
-     "url": "https://www.whoscored.com/news/XDiFkFOkEE6Uo94bTrI1sg/show/ipswich-vs-brentford-confirmed-lineups"
-    },
-    {
-     "name": "bet365 News team news",
-     "url": "https://news.bet365.com/en-gb/article/ipswich-v-brentford-confirmed-lineups-and-team-news/2026122613311791003"
-    }
-   ],
-   "lineups": {
-    "status": "confirmed",
-    "source": "Confirmed XIs from WhoScored and bet365 News; shirt numbers not published there. WhoScored lists Ipswich as 3-4-2-1",
-    "home": {
-     "formation": "3-4-2-1",
-     "rows": [
-      [
-       {
-        "name": "Christian Walton"
-       }
-      ],
-      [
-       {
-        "name": "Azor Matusiwa"
-       },
-       {
-        "name": "Issa Diop"
-       },
-       {
-        "name": "Dara O'Shea"
-       }
-      ],
-      [
-       {
-        "name": "Leif Davis"
-       },
-       {
-        "name": "Florentino"
-       },
-       {
-        "name": "Sasa Lukic"
-       },
-       {
-        "name": "Abdoul Ouattara"
-       }
-      ],
-      [
-       {
-        "name": "Jack Clarke"
-       },
-       {
-        "name": "Abdul Fatawu Issahaku"
-       }
-      ],
-      [
-       {
-        "name": "Zian Flemming"
-       }
-      ]
-     ]
-    },
-    "away": {
-     "formation": "4-2-3-1",
-     "rows": [
-      [
-       {
-        "name": "Ellery Balcombe"
-       }
-      ],
-      [
-       {
-        "name": "Keane Lewis-Potter"
-       },
-       {
-        "name": "Sepp van den Berg"
-       },
-       {
-        "name": "Kristoffer Ajer"
-       },
-       {
-        "name": "Michael Kayode"
-       }
-      ],
-      [
-       {
-        "name": "Yehor Yarmoliuk"
-       },
-       {
-        "name": "Vitaly Janelt"
-       }
-      ],
-      [
-       {
-        "name": "Jaidon Anthony"
-       },
-       {
-        "name": "Mikkel Damsgaard"
-       },
-       {
-        "name": "Dango Ouattara"
-       }
-      ],
-      [
-       {
-        "name": "Igor Thiago"
-       }
-      ]
-     ]
-    }
-   },
-   "lineups_checked": "2026-12-26 20:30",
-   "colors": {
-    "home": "#0044A9",
-    "away": "#E30613"
-   },
-   "refreshed": "2026-12-26 20:30 IST",
-   "live": {
-    "status": "FT",
-    "minute": "FT",
-    "score": "0-0",
-    "updated": "2026-12-26 23:35 IST",
-    "note": "Goalless. Sources: Yahoo Sports (Reuters) report, Mozzart Sport Boxing Day wrap"
-   }
-  },
-  {
-   "id": "2026-12-26-spurs-bournemouth",
-   "league": "epl",
-   "comp": "Premier League, matchday 17",
-   "home": "Tottenham",
-   "away": "Bournemouth",
-   "kickoff_ist": "2026-12-26 20:30",
-   "odds": {
-    "home": 2.25,
-    "draw": 3.6,
-    "away": 3.0
-   },
-   "form": {
-    "home": "12th, 20 pts. Lost last two (2-1 at Liverpool, 2-0 v Hull); winless in 4. Unbeaten in 5 at home.",
-    "away": "11th. Six games without a win after an 11-game unbeaten run ended in late November. 3W 1D 3L away."
-   },
-   "injuries": {
-    "home": "Simons, Odobert, Mudryk, Savio, Adarabioyo out.",
-    "away": "Juanlu Sanchez and Toth out; Alex Scott fit."
-   },
-   "style": {
-    "home": "62% possession, 15.4 shots a game but seventh-lowest xG; 17 scored, 17 conceded.",
-    "away": "249 shots (85 on target), 22 scored, 22 conceded; fifth by expected points (Betfair)."
-   },
-   "attack": "Even. Bournemouth match Spurs for shots with less of the ball and put more on target.",
-   "crowd": "Squawka tips Spurs 2-1; Betfair backs Bournemouth +0.5; Racing Post tips both to score and over 2.5. No clear side.",
-   "sources": [
-    {
-     "name": "Squawka",
-     "url": "https://www.squawka.com/en/news/previews/tottenham-vs-bournemouth-predictions-betting-tips-26-12-26/"
-    },
-    {
-     "name": "Racing Post",
-     "url": "https://www.racingpost.com/sport/football-tips/premier-league/premier-league-match-predictions-odds-tips-for-boxing-day-aMuN63D5Qm3I/"
-    },
-    {
-     "name": "Betfair",
-     "url": "https://betting.betfair.com/football/premier-league/premier-league-boxing-day-tipsheet-bets-for-saturday-december-26-from-mark-stinchcombe-including-19-2-acca-221226-1329.html"
-    },
-    {
-     "name": "Wincomparator odds",
-     "url": "https://www.wincomparator.com/predictions/tottenham-bournemouth-8558982/"
-    },
-    {
-     "name": "WhoScored confirmed lineups",
-     "url": "https://www.whoscored.com/news/dv1Tih6ynE6CJAww4NJFLw/show/cng112-20261226-tottenham-vs-bournemouth-confirmed-lineup-1798293379"
-    }
-   ],
-   "lineups": {
-    "status": "confirmed",
-    "source": "Confirmed XIs from WhoScored; shirt numbers not published there",
-    "home": {
-     "formation": "4-2-3-1",
-     "rows": [
-      [
-       {
-        "name": "Antonin Kinsky"
-       }
-      ],
-      [
-       {
-        "name": "Destiny Udogie"
-       },
-       {
-        "name": "Micky van de Ven"
-       },
-       {
-        "name": "Jan Paul van Hecke"
-       },
-       {
-        "name": "Pedro Porro"
-       }
-      ],
-      [
-       {
-        "name": "Mateus Fernandes"
-       },
-       {
-        "name": "Sandro Tonali"
-       }
-      ],
-      [
-       {
-        "name": "Luca Williams-Barnett"
-       },
-       {
-        "name": "James Maddison"
-       },
-       {
-        "name": "Mohammed Kudus"
-       }
-      ],
-      [
-       {
-        "name": "Dominic Solanke"
-       }
-      ]
-     ]
-    },
-    "away": {
-     "formation": "4-2-3-1",
-     "rows": [
-      [
-       {
-        "name": "Djordje Petrovic"
-       }
-      ],
-      [
-       {
-        "name": "Adrien Truffert"
-       },
-       {
-        "name": "Antonio Silva"
-       },
-       {
-        "name": "James Hill"
-       },
-       {
-        "name": "Adam Smith"
-       }
-      ],
-      [
-       {
-        "name": "Alex Scott"
-       },
-       {
-        "name": "Tyler Adams"
-       }
-      ],
-      [
-       {
-        "name": "Rayan"
-       },
-       {
-        "name": "Justin Kluivert"
-       },
-       {
-        "name": "Marcus Tavernier"
-       }
-      ],
-      [
-       {
-        "name": "Junior Kroupi"
-       }
-      ]
-     ]
-    }
-   },
-   "lineups_checked": "2026-12-26 20:30",
-   "colors": {
-    "home": "#FFFFFF",
-    "away": "#DA291C"
-   },
-   "refreshed": "2026-12-26 20:30 IST",
-   "live": {
-    "status": "FT",
-    "minute": "FT",
-    "score": "1-0",
-    "updated": "2026-12-26 23:35 IST",
-    "note": "James Maddison 12' for Spurs. Sources: Yahoo Sports (Reuters) report, Mozzart Sport Boxing Day wrap"
-   }
-  },
-  {
-   "id": "2026-12-26-hull-liverpool",
-   "league": "epl",
-   "comp": "Premier League, matchday 17",
-   "home": "Hull City",
-   "away": "Liverpool",
-   "kickoff_ist": "2026-12-26 23:00",
-   "odds": {
-    "home": 5.75,
+    "home": 5.0,
     "draw": 4.5,
-    "away": 1.53
+    "away": 1.67,
+    "where": "Football365, 26 Dec"
    },
    "form": {
-    "home": "W D W W L in last five; unbeaten in 8 at home (3W 5D); beat Spurs 2-0.",
-    "away": "D W L D W in last five; 4W 2D 1L away. Beat Spurs 2-1, lost 3-0 at Chelsea."
+    "home": "15th, 16 pts (5W 1D 10L). L W L L D: lost 0-6 to Villa at home, drew 1-1 at Bournemouth. 12 scored and 17 conceded at home.",
+    "away": "10th, 23 pts (7W 2D 8L). L W W D L: lost 0-2 at home to Villa, drew 3-3 at Man City, beat Liverpool 3-0. 14 conceded in 7 away games."
    },
    "injuries": {
-    "home": "McBurnie (thigh), Coyle (concussion), Giles (calf), Iroegbunam, Morita, Stroud, Targett out.",
-    "away": "Van Dijk (knee) left out; Araujo suspended; Endo, Ekitike, Gravenberch out. Wirtz on the bench; Barcola and Gakpo not in the XI; Leoni back on the bench."
+    "home": "Awoniyi and Eccles out (ankles); Haji Wright not ready; Rudoni a doubt (calf).",
+    "away": "Colwill suspended (fifth booking, Lacroix in); Reece James, Hato, Anselmino and Emegha out; Palmer and Joao Pedro back from illness and injury; Gittens may return."
    },
    "style": {
-    "home": "31.5% possession (lowest), 165 shots, concede 16 a game; 22 scored, 16 conceded.",
-    "away": "284 shots (84 on target), 214 chances; 23 scored, 16 conceded."
+    "home": "17 scored, 34 conceded: fourth-worst defence. No team xG figure found.",
+    "away": "30 scored, third-most in the league; 31 conceded. Palmer 44 shots and 31 chances created."
    },
-   "attack": "Liverpool by a lot on shots (17.8 v 10.3 a game), but Hull defend deep and draw often at home.",
-   "crowd": "Squawka tips Liverpool 1-2; RotoWire leans under 2.5 and Hull double chance. Odds too short for the draw risk, so no pick.",
+   "attack": "Chelsea: far more attacking quality and Coventry concede over 2 a game. Chelsea leak goals away too, so both sides scoring is likely.",
+   "crowd": "Football365 and Squawka tip a Chelsea win (Squawka 1-2); bet365 gives Chelsea about 62%. Most also tip both teams to score.",
    "sources": [
     {
+     "name": "Football365",
+     "url": "https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points"
+    },
+    {
      "name": "Squawka",
-     "url": "https://www.squawka.com/en/news/previews/hull-vs-liverpool-predictions-betting-tips-26-12-26/"
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-coventry-city-vs-chelsea-27-12-26-premier-league/"
     },
     {
-     "name": "Betfair",
-     "url": "https://betting.betfair.com/football/premier-league/premier-league-boxing-day-tipsheet-bets-for-saturday-december-26-from-mark-stinchcombe-including-19-2-acca-221226-1329.html"
-    },
-    {
-     "name": "RotoWire",
-     "url": "https://www.rotowire.com/soccer/article/premier-league-boxing-day-predictions-best-bets-gameweek-17-153322"
-    },
-    {
-     "name": "Wincomparator odds",
-     "url": "https://www.wincomparator.com/predictions/hull-liverpool-8558978/"
+     "name": "Football Web Pages fixtures",
+     "url": "https://www.footballwebpages.co.uk/20261227"
     }
    ],
-   "lineups": {
-    "status": "confirmed",
-    "source": "Confirmed XIs from Liverpool FC, bet365 News and Sports Mole; shape from Sports Mole; shirt numbers not published there",
-    "home": {
-     "formation": "5-3-2",
-     "rows": [
-      [
-       {
-        "name": "Konstantinos Tzolakis"
-       }
-      ],
-      [
-       {
-        "name": "Sorba Thomas"
-       },
-       {
-        "name": "Nobel Mendy"
-       },
-       {
-        "name": "John Egan"
-       },
-       {
-        "name": "Semi Ajayi"
-       },
-       {
-        "name": "Brooke Norton-Cuffy"
-       }
-      ],
-      [
-       {
-        "name": "Regan Slater"
-       },
-       {
-        "name": "Matt Crooks"
-       },
-       {
-        "name": "Lucas Gourna-Douath"
-       }
-      ],
-      [
-       {
-        "name": "Ilyas Ansah"
-       },
-       {
-        "name": "Mohamed Belloumi"
-       }
-      ]
-     ]
-    },
-    "away": {
-     "formation": "4-2-3-1",
-     "rows": [
-      [
-       {
-        "name": "Alisson"
-       }
-      ],
-      [
-       {
-        "name": "Milos Kerkez"
-       },
-       {
-        "name": "Jeremy Jacquet"
-       },
-       {
-        "name": "Joe Gomez"
-       },
-       {
-        "name": "Jeremie Frimpong"
-       }
-      ],
-      [
-       {
-        "name": "Alexis Mac Allister"
-       },
-       {
-        "name": "Trey Nyoni"
-       }
-      ],
-      [
-       {
-        "name": "Rio Ngumoha"
-       },
-       {
-        "name": "Dominik Szoboszlai"
-       },
-       {
-        "name": "Victor Munoz"
-       }
-      ],
-      [
-       {
-        "name": "Alexander Isak"
-       }
-      ]
-     ]
-    }
-   },
-   "lineups_checked": "2026-12-26 22:25",
-   "colors": {
-    "home": "#F5A12D",
-    "away": "#C8102E"
-   },
-   "refreshed": "2026-12-26 22:25 IST",
-   "live": {
-    "status": "FT",
-    "minute": "FT",
-    "score": "1-1",
-    "updated": "2026-12-27 01:30 IST",
-    "note": "Mac Allister 45+2' header (Szoboszlai corner) for Liverpool; John Egan 61' for Hull. Sources: theScore, Liverpool FC match report"
-   }
+   "lineups": {},
+   "lineups_checked": "2026-12-27 08:55"
   },
   {
-   "id": "2026-12-27-newcastle-mancity",
+   "id": "2026-12-27-manutd-forest",
    "league": "epl",
    "comp": "Premier League, matchday 17",
-   "home": "Newcastle United",
-   "away": "Manchester City",
-   "kickoff_ist": "2026-12-27 01:30",
+   "home": "Manchester United",
+   "away": "Nottingham Forest",
+   "kickoff_ist": "2026-12-27 22:00",
    "odds": {
-    "home": 3.8,
-    "draw": 3.9,
-    "away": 1.9
+    "home": 2.1,
+    "draw": 3.6,
+    "away": 3.5,
+    "where": "Betfred (United); others estimated"
    },
    "form": {
-    "home": "W W L W W; 12 pts from last 5, most in the league. 8th. Home 2W 3D 3L.",
-    "away": "D W D D W, unbeaten in 4; beat Hull 2-1. Winless in last four away games in all competitions."
+    "home": "20th, 11 pts: bottom at Christmas for the first time since 1936. Lost 4 of the last 5, including 0-4 at home to Brentford. 35 conceded.",
+    "away": "13th, 18 pts. Unbeaten in 5 (beat Everton and Chelsea at home, drew with Sunderland, Brighton and Hull). One win in 8 away."
    },
    "injuries": {
-    "home": "Wissa suspended; Dedic, Livramento out of the XI. Confirmed XI: Hornicek; Hall, Burn, Thiaw, Miley; Ramsey, Gonzalez; Barnes, Joelinton, Murphy; Fernandez-Pardo. Bench includes Pope, Botman, Schar, Elanga, Willock, Osula, Dedic.",
-    "away": "Kovacic out. Confirmed XI: Donnarumma; Khusanov, Dias, Guehi, Gvardiol; Bouaddi, Anderson, Fernandez; Semenyo, Doku, Haaland. Bench includes Foden, Cherki, Nunes, Reis, O'Reilly."
+    "home": "Yoro, Baleba, Sesko and Ugarte out; Mbeumo has an ankle problem; de Ligt and Martinez doubtful.",
+    "away": "Chris Wood, McAtee and Dominguez out (hamstrings); Savona probably out (knee)."
    },
    "style": {
-    "home": "203 shots, 49% possession; 25 scored, 21 conceded. Barnes 8 goals from 5.2 xG.",
-    "away": "248 shots (83 on target), 62.5% possession; 32 scored, 21 conceded. Haaland scored in last 5."
+    "home": "307 shots (92 on target), the most attempts in the sample; 21 scored, 35 conceded; 54.8% possession.",
+    "away": "248 shots (60 on target): 24.2% on target, the lowest rate on record; 17 scored, 21 conceded."
    },
-   "attack": "City create more, but Newcastle are in better form.",
-   "crowd": "Opta: City 40.9%, draw 25.6%, Newcastle 33.5%. Squawka tips City 1-2; Football365 and RotoWire expect a score draw. Too close for a pick.",
+   "attack": "United create more (about 19 shots a game v 15.5) but defend badly. Forest defend better and finish poorly.",
+   "crowd": "Opta: United 42.7%, draw 26.7%, Forest 30.6%. Squawka tips United 2-1; Forza tips both teams to score and a 2-2. Mixed, so no pick.",
    "sources": [
     {
      "name": "The Analyst (Opta)",
-     "url": "https://theanalyst.com/articles/newcastle-vs-man-city-prediction-premier-league-preview-12-2026"
+     "url": "https://theanalyst.com/articles/man-utd-vs-nottingham-forest-prediction-premier-league-preview-12-2026"
     },
     {
      "name": "Squawka",
-     "url": "https://www.squawka.com/en/news/previews/newcastle-vs-manchester-city-predictions-betting-tips-26-12-26/"
+     "url": "https://www.squawka.com/en/news/previews/manchester-united-vs-nottingham-forest-predictions-betting-tips-27-12-26/"
     },
     {
-     "name": "Betfair",
-     "url": "https://betting.betfair.com/football/premier-league/premier-league-boxing-day-tipsheet-bets-for-saturday-december-26-from-mark-stinchcombe-including-19-2-acca-221226-1329.html"
+     "name": "Forza Football",
+     "url": "https://forzafootball.com/gb/play/betting-tips/manchester-united-vs-nottingham-forest-premier-league-predictions-odds"
+    }
+   ],
+   "odds_note": "Only United 11/10 (Betfred) was quoted; draw and Forest prices are estimated from the market-implied figures Forza gives.",
+   "lineups": {},
+   "lineups_checked": "2026-12-27 08:55"
+  },
+  {
+   "id": "2026-12-28-palace-arsenal",
+   "league": "epl",
+   "comp": "Premier League, matchday 17",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "kickoff_ist": "2026-12-28 00:30",
+   "odds": {
+    "home": 7.0,
+    "draw": 4.6,
+    "away": 1.44,
+    "where": "BetMGM via Forza, 26 Dec"
+   },
+   "form": {
+    "home": "18th, 12 pts. Unbeaten in 5 but lost 5 of 7 at home; 38 conceded, the most in the league.",
+    "away": "1st, 37 pts, six clear of Man City. Beat Man United 3-2; one defeat in 8 away. Unbeaten in the last 5 meetings."
+   },
+   "injuries": {
+    "home": "Mateta, Chilwell, Riad, Ahanor, Timber, Sarr and Benitez out; Strand Larsen and Mitchell doubtful.",
+    "away": "Saka out (thigh)."
+   },
+   "style": {
+    "home": "xG 1.27 for and 1.97 against a game; 162 shots (61 on target); 43.6% possession.",
+    "away": "xG 1.77 for and 1.07 against a game; 215 shots (81 on target); 58.2% possession."
+   },
+   "attack": "Arsenal, clearly: better on chances made and allowed.",
+   "crowd": "Forza and Squawka tip Arsenal (1-3 and 1-2) plus goals. Arsenal at 1.44 are below the 1.5 minimum, so no pick.",
+   "sources": [
+    {
+     "name": "Forza Football",
+     "url": "https://forzafootball.com/gb/play/betting-tips/crystal-palace-vs-arsenal-premier-league-predictions-odds"
     },
     {
-     "name": "Wincomparator odds",
-     "url": "https://www.wincomparator.com/predictions/newcastle-manchester-city-8558981/"
+     "name": "Squawka",
+     "url": "https://www.squawka.com/en/news/previews/crystal-palace-vs-arsenal-predictions-betting-tips-27-12-26/"
     }
    ],
    "lineups": {
-    "status": "confirmed",
-    "source": "Confirmed XIs from NBC Sports and 101 Great Goals; shape from Sports Mole's preview; shirt numbers not published there",
+    "status": "probable",
+    "source": "Forza Football predicted XIs, 26 Dec",
     "home": {
-     "formation": "4-2-3-1",
+     "formation": "3-4-2-1",
      "rows": [
       [
        {
-        "name": "Hornicek"
+        "name": "Henderson"
        }
       ],
       [
        {
-        "name": "Lewis Hall"
+        "name": "Richards"
        },
        {
-        "name": "Dan Burn"
+        "name": "Disasi"
        },
        {
-        "name": "Malick Thiaw"
-       },
-       {
-        "name": "Lewis Miley"
+        "name": "Lerma"
        }
       ],
       [
        {
-        "name": "Jacob Ramsey"
+        "name": "Mingueza"
        },
        {
-        "name": "Gonzalez"
+        "name": "Wharton"
+       },
+       {
+        "name": "Kamada"
+       },
+       {
+        "name": "Mitchell"
        }
       ],
       [
        {
-        "name": "Harvey Barnes"
+        "name": "Osorio"
        },
        {
-        "name": "Joelinton"
-       },
-       {
-        "name": "Jacob Murphy"
+        "name": "Pino"
        }
       ],
       [
        {
-        "name": "Fernandez-Pardo"
+        "name": "Nketiah"
        }
       ]
      ]
@@ -1088,185 +188,108 @@
      "rows": [
       [
        {
-        "name": "Gianluigi Donnarumma"
+        "name": "Raya"
        }
       ],
       [
        {
-        "name": "Josko Gvardiol"
+        "name": "White"
        },
        {
-        "name": "Marc Guehi"
+        "name": "Konsa"
        },
        {
-        "name": "Ruben Dias"
+        "name": "Gabriel"
        },
        {
-        "name": "Abdukodir Khusanov"
+        "name": "Hincapie"
        }
       ],
       [
        {
-        "name": "Enzo Fernandez"
+        "name": "Rice"
        },
        {
-        "name": "Anderson"
+        "name": "Bruno Guimaraes"
        }
       ],
       [
        {
-        "name": "Jeremy Doku"
+        "name": "Madueke"
        },
        {
-        "name": "Bouaddi"
+        "name": "Odegaard"
        },
        {
-        "name": "Antoine Semenyo"
+        "name": "Tzolis"
        }
       ],
       [
        {
-        "name": "Erling Haaland"
+        "name": "Havertz"
        }
       ]
      ]
     }
    },
-   "lineups_checked": "2026-12-27 01:25 IST",
-   "colors": {
-    "home": "#241F20",
-    "away": "#6CABDD"
-   },
-   "refreshed": "2026-12-27 01:25 IST",
-   "live": {
-    "status": "LIVE",
-    "minute": "85'",
-    "score": "1-2",
-    "updated": "2026-12-27 03:40 IST",
-    "note": "Haaland 17', Doku 44' for City; Murphy 41' for Newcastle. Sources: theScore live (85'), Sky Sports live page. Full time not confirmed yet."
-   }
+   "lineups_checked": "2026-12-27 08:55"
   },
   {
-   "id": "2026-12-26-brugge-charleroi",
-   "league": "belgian",
-   "comp": "Belgian Pro League, matchday 16",
-   "home": "Club Brugge",
-   "away": "Charleroi",
-   "kickoff_ist": "2026-12-26 18:00",
-   "odds": {
-    "home": 1.33,
-    "draw": 5.0,
-    "away": 7.5
-   },
-   "form": {
-    "home": "2nd, 35 pts from 15 (11W 2D 2L). Drew 2-2 at Union last time.",
-    "away": "5th, 29 pts. Lost last two (2-3 v Genk, 0-3 at Anderlecht)."
-   },
-   "injuries": {
-    "home": "Ordonez (foot) doubtful (FotMob).",
-    "away": "Nzita (muscle) out until early January (FotMob)."
-   },
-   "style": {
-    "home": "Short entry: no shot data gathered.",
-    "away": "Short entry: no shot data gathered."
-   },
-   "attack": "Brugge, at home.",
-   "crowd": "Model sites back Brugge (about 60%); FootballPredictions says 3-1. Odds below 1.5, so no pick.",
-   "sources": [
-    {
-     "name": "FootballPredictions.com",
-     "url": "https://footballpredictions.com/footballpredictions/belgium-pro-league-predictions/?matchday=16-2026"
-    },
-    {
-     "name": "Sport-flash fixtures",
-     "url": "https://www.sport-flash.com/sports/football/nl/calendar/2026-12-26/jupiler-pro-league-2026-2027"
-    },
-    {
-     "name": "Wincomparator",
-     "url": "https://www.wincomparator.com/predictions/club-brugge-charleroi-8577788/"
-    }
-   ],
-   "lineups": {},
-   "lineups_checked": "2026-12-26 17:35",
-   "colors": {
-    "home": "#0078C1",
-    "away": "#000000"
-   },
-   "refreshed": "2026-12-26 17:35 IST (confirmed lineups not found yet)",
-   "live": {
-    "status": "FT",
-    "minute": "FT",
-    "score": "2-2",
-    "updated": "2026-12-26 20:30 IST",
-    "note": "Tresoldi pen 42', Seys 51' for Brugge; Scheidler 66' and a late equaliser for Charleroi. Sources: Sporza, Voetbalprimeur, Voetbalkrant"
-   }
-  },
-  {
-   "id": "2026-12-26-kortrijk-cercle",
-   "league": "belgian",
-   "comp": "Belgian Pro League, matchday 16",
-   "home": "Kortrijk",
-   "away": "Cercle Brugge",
-   "kickoff_ist": "2026-12-26 20:30",
-   "odds": {
-    "home": 2.5,
-    "draw": 3.7,
-    "away": 2.5
-   },
-   "form": {
-    "home": "18th, L L D D L.",
-    "away": "15th, W W W L D."
-   },
-   "injuries": {
-    "home": "Not checked in detail.",
-    "away": "Not checked in detail."
-   },
-   "style": {
-    "home": "Short entry: no shot data gathered.",
-    "away": "Short entry: no shot data gathered."
-   },
-   "attack": "Even.",
-   "crowd": "FootballPredictions says 1-2 Cercle.",
-   "sources": [
-    {
-     "name": "FootballPredictions.com",
-     "url": "https://footballpredictions.com/footballpredictions/belgium-pro-league-predictions/?matchday=16-2026"
-    },
-    {
-     "name": "Sport-flash fixtures",
-     "url": "https://www.sport-flash.com/sports/football/nl/calendar/2026-12-26/jupiler-pro-league-2026-2027"
-    }
-   ],
-   "lineups": {},
-   "lineups_checked": "2026-12-26 20:30",
-   "colors": {
-    "home": "#E30613",
-    "away": "#00A650"
-   },
-   "refreshed": "2026-12-26 20:30 IST (confirmed lineups not found yet)",
-   "live": {
-    "status": "FT",
-    "minute": "FT",
-    "score": "0-1",
-    "updated": "2026-12-26 23:35 IST",
-    "note": "Akinsola 63' for Cercle Brugge. Sources: KV Kortrijk match report, Sporza report"
-   }
-  },
-  {
-   "id": "2026-12-26-leuven-westerlo",
-   "league": "belgian",
-   "comp": "Belgian Pro League, matchday 16",
-   "home": "OH Leuven",
-   "away": "Westerlo",
-   "kickoff_ist": "2026-12-26 22:45",
+   "id": "2026-12-27-santaclara-estrela",
+   "league": "primeira",
+   "comp": "Primeira Liga, matchday 16",
+   "home": "Santa Clara",
+   "away": "Estrela da Amadora",
+   "kickoff_ist": "2026-12-27 21:00",
    "odds": {
     "home": 1.91,
+    "draw": 3.4,
+    "away": 3.9,
+    "where": "Wincomparator featured, 26 Dec"
+   },
+   "form": {
+    "home": "4th, 26 pts (7W 5D 3L). Drew 1-1 with Vitoria last time.",
+    "away": "14th, 15 pts (3W 6D 6L). Drew 1-1 with Maritimo."
+   },
+   "injuries": {
+    "home": "Not checked in detail.",
+    "away": "Not checked in detail."
+   },
+   "style": {
+    "home": "Short entry: no shot data gathered.",
+    "away": "Short entry: no shot data gathered."
+   },
+   "attack": "Santa Clara, but low-scoring: two of the last four meetings were 0-0.",
+   "crowd": "Wincomparator model: Santa Clara 45.6%, under 2.5 goals likely. High draw risk.",
+   "sources": [
+    {
+     "name": "Wincomparator",
+     "url": "https://www.wincomparator.com/predictions/santa-clara-cf-estrela-8597814/"
+    },
+    {
+     "name": "Football Web Pages fixtures",
+     "url": "https://www.footballwebpages.co.uk/20261227"
+    }
+   ],
+   "lineups": {},
+   "lineups_checked": "2026-12-27 08:55"
+  },
+  {
+   "id": "2026-12-27-anderlecht-stvv",
+   "league": "belgian",
+   "comp": "Belgian Pro League, matchday 17",
+   "home": "Anderlecht",
+   "away": "Sint-Truiden",
+   "kickoff_ist": "2026-12-27 18:00",
+   "odds": {
+    "home": 1.9,
     "draw": 3.8,
-    "away": 3.4
+    "away": 3.5,
+    "where": "bet365 via Wincomparator, 26 Dec"
    },
    "form": {
-    "home": "13th, W L D W L.",
-    "away": "11th, L L L L W."
+    "home": "3rd, 31 pts. Won 5 of the last 6 in all competitions.",
+    "away": "Mid-table. Beat Kortrijk 5-1 last time."
    },
    "injuries": {
     "home": "Not checked in detail.",
@@ -1276,48 +299,41 @@
     "home": "Short entry: no shot data gathered.",
     "away": "Short entry: no shot data gathered."
    },
-   "attack": "Leuven slightly.",
-   "crowd": "FootballPredictions says 2-0 Leuven.",
+   "attack": "Anderlecht (model xG 2.0 v 1.2).",
+   "crowd": "Model: Anderlecht 55%, but 1-1 the likeliest score.",
    "sources": [
     {
-     "name": "FootballPredictions.com",
-     "url": "https://footballpredictions.com/footballpredictions/belgium-pro-league-predictions/?matchday=16-2026"
+     "name": "Wincomparator",
+     "url": "https://www.wincomparator.com/predictions/anderlecht-st-truidense-8577786/"
     },
     {
-     "name": "Sport-flash fixtures",
-     "url": "https://www.sport-flash.com/sports/football/nl/calendar/2026-12-26/jupiler-pro-league-2026-2027"
+     "name": "StatsUltra model",
+     "url": "https://statsultra.com/forecasts/pro-league/"
+    },
+    {
+     "name": "Football Web Pages fixtures",
+     "url": "https://www.footballwebpages.co.uk/20261227"
     }
    ],
    "lineups": {},
-   "lineups_checked": "2026-12-26 22:25",
-   "colors": {
-    "home": "#FFFFFF",
-    "away": "#FFD200"
-   },
-   "refreshed": "2026-12-26 22:25 IST (confirmed lineups not found yet)",
-   "live": {
-    "status": "FT",
-    "minute": "FT",
-    "score": "0-0",
-    "updated": "2026-12-27 01:30 IST",
-    "note": "Goalless. Sources: Sporza report, Voetbalkrant report"
-   }
+   "lineups_checked": "2026-12-27 08:55"
   },
   {
-   "id": "2026-12-27-standard-union",
+   "id": "2026-12-27-genk-lommel",
    "league": "belgian",
-   "comp": "Belgian Pro League, matchday 16",
-   "home": "Standard Liege",
-   "away": "Union Saint-Gilloise",
-   "kickoff_ist": "2026-12-27 01:15",
+   "comp": "Belgian Pro League, matchday 17",
+   "home": "Genk",
+   "away": "Lommel",
+   "kickoff_ist": "2026-12-27 20:30",
    "odds": {
-    "home": 5.75,
-    "draw": 4.2,
-    "away": 1.5
+    "home": null,
+    "draw": null,
+    "away": null,
+    "where": "not found"
    },
    "form": {
-    "home": "7th, W W W L L.",
-    "away": "1st, W W W W D."
+    "home": "L W D L W.",
+    "away": "D L L D D."
    },
    "injuries": {
     "home": "Not checked in detail.",
@@ -1327,47 +343,37 @@
     "home": "Short entry: no shot data gathered.",
     "away": "Short entry: no shot data gathered."
    },
-   "attack": "Union.",
-   "crowd": "FootballPredictions says 0-3 Union.",
+   "attack": "Genk (model xG 2.2 v 1.1).",
+   "crowd": "Model: Genk 62%, draw 22%. Odds not found.",
    "sources": [
     {
-     "name": "FootballPredictions.com",
-     "url": "https://footballpredictions.com/footballpredictions/belgium-pro-league-predictions/?matchday=16-2026"
+     "name": "StatsUltra model",
+     "url": "https://statsultra.com/forecasts/pro-league/"
     },
     {
-     "name": "Sport-flash fixtures",
-     "url": "https://www.sport-flash.com/sports/football/nl/calendar/2026-12-26/jupiler-pro-league-2026-2027"
+     "name": "Football Web Pages fixtures",
+     "url": "https://www.footballwebpages.co.uk/20261227"
     }
    ],
    "lineups": {},
-   "lineups_checked": "2026-12-26 08:50",
-   "colors": {
-    "home": "#D7141A",
-    "away": "#FFD700"
-   },
-   "live": {
-    "status": "FT",
-    "minute": "FT",
-    "score": "0-3",
-    "updated": "2026-12-27 03:40 IST",
-    "note": "Massiré Sylla 80', Ilan Hurtevent 89', Dylan Aquino 90+2' for Union. Sources: Walfoot match report (final), Walfoot live (2-0 at 89'), Sporza report (Union win, 6 points clear)."
-   }
+   "lineups_checked": "2026-12-27 08:55"
   },
   {
-   "id": "2026-12-27-louviere-beveren",
+   "id": "2026-12-27-gent-antwerp",
    "league": "belgian",
-   "comp": "Belgian Pro League, matchday 16",
-   "home": "La Louviere",
-   "away": "Beveren",
-   "kickoff_ist": "2026-12-27 01:15",
+   "comp": "Belgian Pro League, matchday 17",
+   "home": "Gent",
+   "away": "Royal Antwerp",
+   "kickoff_ist": "2026-12-27 23:00",
    "odds": {
-    "home": 2.75,
-    "draw": 3.5,
-    "away": 2.35
+    "home": null,
+    "draw": null,
+    "away": null,
+    "where": "not found"
    },
    "form": {
-    "home": "17th, L L W D D.",
-    "away": "9th, L W D W D."
+    "home": "W L L D L.",
+    "away": "D D L D W."
    },
    "injuries": {
     "home": "Not checked in detail.",
@@ -1377,34 +383,63 @@
     "home": "Short entry: no shot data gathered.",
     "away": "Short entry: no shot data gathered."
    },
-   "attack": "Even.",
-   "crowd": "FootballPredictions says 2-2.",
+   "attack": "Gent (model xG 2.1 v 1.1).",
+   "crowd": "Model: Gent 58%, draw 23%. Odds not found.",
    "sources": [
     {
-     "name": "FootballPredictions.com",
-     "url": "https://footballpredictions.com/footballpredictions/belgium-pro-league-predictions/?matchday=16-2026"
+     "name": "StatsUltra model",
+     "url": "https://statsultra.com/forecasts/pro-league/"
     },
     {
-     "name": "Sport-flash fixtures",
-     "url": "https://www.sport-flash.com/sports/football/nl/calendar/2026-12-26/jupiler-pro-league-2026-2027"
+     "name": "Football Web Pages fixtures",
+     "url": "https://www.footballwebpages.co.uk/20261227"
     }
    ],
    "lineups": {},
-   "lineups_checked": "2026-12-26 08:50",
-   "colors": {
-    "home": "#00843D",
-    "away": "#FFD100"
+   "lineups_checked": "2026-12-27 08:55"
+  },
+  {
+   "id": "2026-12-27-mechelen-zulte",
+   "league": "belgian",
+   "comp": "Belgian Pro League, matchday 17",
+   "home": "Mechelen",
+   "away": "Zulte Waregem",
+   "kickoff_ist": "2026-12-27 23:45",
+   "odds": {
+    "home": null,
+    "draw": null,
+    "away": null,
+    "where": "not found"
    },
-   "live": {
-    "status": "FT",
-    "minute": "FT",
-    "score": "0-1",
-    "updated": "2026-12-27 03:40 IST",
-    "note": "Jearl Margaritha 65' for Beveren. Sources: Walfoot report, Voetbalprimeur report."
-   }
+   "form": {
+    "home": "Lost 4 in a row (L L L L D).",
+    "away": "L D W W D."
+   },
+   "injuries": {
+    "home": "Not checked in detail.",
+    "away": "Not checked in detail."
+   },
+   "style": {
+    "home": "Short entry: no shot data gathered.",
+    "away": "Short entry: no shot data gathered."
+   },
+   "attack": "Even (model xG 1.4 v 1.5).",
+   "crowd": "Model: almost even (Mechelen 35%, Zulte 37%). Odds not found.",
+   "sources": [
+    {
+     "name": "StatsUltra model",
+     "url": "https://statsultra.com/forecasts/pro-league/"
+    },
+    {
+     "name": "Football Web Pages fixtures",
+     "url": "https://www.footballwebpages.co.uk/20261227"
+    }
+   ],
+   "lineups": {},
+   "lineups_checked": "2026-12-27 08:55"
   }
  ],
- "fan_note": "Views are from tipsters, bookmaker previews and Opta. Reddit, X and YouTube were not read this run.",
+ "fan_note": "Views are from tipsters, bookmaker previews, Opta and model sites. Reddit, X and YouTube were not read this run.",
  "picks": [
   {
    "id": "s-2026-12-16-liverpool",
@@ -1532,8 +567,9 @@
    "pick": "Brighton to win",
    "odds": 1.91,
    "stake": 100,
-   "status": "open",
-   "note": "Brighton create far more (17.8 shots and 12.9 chances a game v Fulham 12.8 and 9.6), have the best defence, and Fulham are winless in 8 with Robinson, Charles, Smith Rowe and Larsson out. Brighton away games are tight, so a draw is the main risk. Odds William Hill 10/11, 25 Dec."
+   "status": "won",
+   "note": "Brighton create far more (17.8 shots and 12.9 chances a game v Fulham 12.8 and 9.6), have the best defence, and Fulham are winless in 8 with Robinson, Charles, Smith Rowe and Larsson out. Brighton away games are tight, so a draw is the main risk. Odds William Hill 10/11, 25 Dec.",
+   "result": "Brighton won 0-4 (Yahoo Sports/Reuters, Mozzart Sport)"
   },
   {
    "id": "s-2026-12-26-brentford",
@@ -1544,8 +580,21 @@
    "pick": "Brentford to win",
    "odds": 1.67,
    "stake": 100,
+   "status": "lost",
+   "note": "Ipswich are winless in 10, have lost 4 in a row, concede 2.2 a game and are missing Davis, Lukic, Philogene and Palacios; Brentford take more shots (13.7 v 10.8). Brentford draw a lot (7 of 16), so this is the riskier one. Odds William Hill 4/6, 25 Dec.",
+   "result": "Draw 0-0 (Yahoo Sports/Reuters, Mozzart Sport)"
+  },
+  {
+   "id": "s-2026-12-27-chelsea",
+   "kind": "suggestion",
+   "date": "2026-12-27",
+   "match": "Coventry v Chelsea",
+   "match_id": "2026-12-27-coventry-chelsea",
+   "pick": "Chelsea to win",
+   "odds": 1.67,
+   "stake": 100,
    "status": "open",
-   "note": "Ipswich are winless in 10, have lost 4 in a row, concede 2.2 a game and are missing Davis, Lukic, Philogene and Palacios; Brentford take more shots (13.7 v 10.8). Brentford draw a lot (7 of 16), so this is the riskier one. Odds William Hill 4/6, 25 Dec."
+   "note": "Chelsea have the third-best attack (30 goals) with Palmer and Joao Pedro back; Coventry concede over 2 a game and lost 0-6 at home to Villa. Chelsea's away defence is weak and Colwill is suspended, so a Coventry goal is likely, but a draw is less so. Odds 4/6, Football365, 26 Dec."
   }
  ],
  "log": {
@@ -2764,6 +1813,15 @@
    "score": "0-1",
    "status": "FT",
    "note": "Margaritha 65'. Sources: Walfoot, Voetbalprimeur"
+  },
+  "2026-12-27-newcastle-mancity": {
+   "home": "Newcastle United",
+   "away": "Manchester City",
+   "comp": "Premier League, matchday 17",
+   "date": "2026-12-26",
+   "score": "1-2",
+   "status": "FT",
+   "note": "Haaland 17', Murphy 41', Doku 44'. Sources: theScore, ESPN, mancity.com"
   }
  }
 }
