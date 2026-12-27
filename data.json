@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-27 17:25 IST",
+ "updated": "2026-12-27 18:23 IST",
  "prematch_updated": "2026-12-27 08:55 IST",
  "date": "2026-12-27",
  "day_title": "Sunday 27 Dec: Premier League, Belgian Pro League and Primeira Liga",
@@ -24,7 +24,7 @@
     "away": "10th, 23 pts (7W 2D 8L). L W W D L: lost 0-2 at home to Villa, drew 3-3 at Man City, beat Liverpool 3-0. 14 conceded in 7 away games."
    },
    "injuries": {
-    "home": "Awoniyi and Eccles out (ankles); Haji Wright not ready; Rudoni a doubt (calf).",
+    "home": "Awoniyi and Eccles out (ankles); Haji Wright not ready; Rudoni a doubt (calf). Woolfenden also out (The False 9).",
     "away": "Colwill suspended (fifth booking, Lacroix in); Reece James, Hato, Anselmino and Emegha out; Palmer and Joao Pedro back from illness and injury; Gittens may return."
    },
    "style": {
@@ -45,10 +45,115 @@
     {
      "name": "Football Web Pages fixtures",
      "url": "https://www.footballwebpages.co.uk/20261227"
+    },
+    {
+     "name": "The False 9 (lineups, team news)",
+     "url": "https://thefalse9.com/2026/12/coventry-city-vs-chelsea-lineups-team-news-colwill-rudoni-27-december.html"
     }
    ],
-   "lineups": {},
-   "lineups_checked": "2026-12-27 08:55"
+   "lineups": {
+    "status": "probable",
+    "source": "The False 9 predicted XIs (27 Dec); official XIs due about 18:30 IST",
+    "note": "Official XIs not out yet at 18:23 IST. Colwill suspended, Lacroix expected in. Rudoni a doubt (Mason-Clark or Gboho if out); Gittens a doubt.",
+    "home": {
+     "formation": "3-4-2-1",
+     "rows": [
+      [
+       {
+        "name": "Rushworth"
+       }
+      ],
+      [
+       {
+        "name": "Amenda"
+       },
+       {
+        "name": "Thomas"
+       },
+       {
+        "name": "Pinnock"
+       }
+      ],
+      [
+       {
+        "name": "van Ewijk"
+       },
+       {
+        "name": "Torp"
+       },
+       {
+        "name": "Hamer"
+       },
+       {
+        "name": "Mfuni"
+       }
+      ],
+      [
+       {
+        "name": "Sakamoto"
+       },
+       {
+        "name": "Rudoni"
+       }
+      ],
+      [
+       {
+        "name": "Thomas-Asante"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Martinez"
+       }
+      ],
+      [
+       {
+        "name": "Gusto"
+       },
+       {
+        "name": "Acheampong"
+       },
+       {
+        "name": "Lacroix"
+       },
+       {
+        "name": "Chavarria"
+       }
+      ],
+      [
+       {
+        "name": "Caicedo"
+       },
+       {
+        "name": "Lavia"
+       }
+      ],
+      [
+       {
+        "name": "Pedro Neto"
+       },
+       {
+        "name": "Palmer"
+       },
+       {
+        "name": "Rogers"
+       }
+      ],
+      [
+       {
+        "name": "Joao Pedro"
+       }
+      ]
+     ]
+    }
+   },
+   "lineups_checked": "2026-12-27 18:23",
+   "refreshed": "2026-12-27 18:23 IST"
   },
   {
    "id": "2026-12-27-manutd-forest",
@@ -321,6 +426,10 @@
     {
      "name": "Opstellingvandaag",
      "url": "https://opstellingvandaag.nl/pro-league/anderlecht-stvv-27-12-2026/"
+    },
+    {
+     "name": "ESPN live",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401878901/sint-truidense-anderlecht"
     }
    ],
    "lineups": {
@@ -423,7 +532,14 @@
     }
    },
    "lineups_checked": "2026-12-27 17:25",
-   "refreshed": "2026-12-27 17:25 IST"
+   "refreshed": "2026-12-27 17:25 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": 20,
+    "score": "1-0",
+    "updated": "2026-12-27 18:23 IST",
+    "note": "Cvetkovic 13'. Sources: ESPN, theScore"
+   }
   },
   {
    "id": "2026-12-27-genk-lommel",
