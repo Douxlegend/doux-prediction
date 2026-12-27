@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-27 23:30 IST",
+ "updated": "2026-12-28 00:25 IST",
  "prematch_updated": "2026-12-27 23:30 IST",
  "date": "2026-12-27",
  "day_title": "Sunday 27 Dec: Premier League, Belgian Pro League and Primeira Liga",
@@ -334,11 +334,11 @@
    "lineups_checked": "2026-12-27 21:25",
    "refreshed": "2026-12-27 21:25 IST",
    "live": {
-    "status": "LIVE",
-    "minute": 68,
+    "status": "FT",
+    "minute": 90,
     "score": "2-0",
-    "updated": "2026-12-27 23:30 IST",
-    "note": "Tielemans scored early in the second half from a corner (NBC Sports); TNT Sports and VAVEL live headlines show 2-0, second scorer not yet confirmed. Mount goal ruled out for offside in the first half. Minute estimated from kickoff"
+    "updated": "2026-12-28 00:25 IST",
+    "note": "Full time. Tielemans and Rashford scored (VAVEL report headline). Sources: NBC Sports final-score page, VAVEL"
    }
   },
   {
@@ -898,10 +898,10 @@
    "refreshed": "2026-12-27 22:30 IST",
    "live": {
     "status": "LIVE",
-    "minute": 23,
+    "minute": 70,
     "score": "1-0",
-    "updated": "2026-12-27 23:30 IST",
-    "note": "Vergara header gave Gent an early lead (Sporza live headline); second source not yet showing the score. Minute estimated from kickoff"
+    "updated": "2026-12-28 00:25 IST",
+    "note": "Second half under way, Gent still lead through Vergara early header (Sporza live headlines). Minute estimated from kickoff"
    }
   },
   {
@@ -943,7 +943,14 @@
    ],
    "lineups": {},
    "lineups_checked": "2026-12-27 23:30",
-   "refreshed": "2026-12-27 23:30 IST"
+   "refreshed": "2026-12-27 23:30 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": 38,
+    "score": "0-0",
+    "updated": "2026-12-28 00:25 IST",
+    "note": "Goalless, few chances so far (Sporza and Voetbalkrant live headlines). Minute estimated from kickoff"
+   }
   }
  ],
  "fan_note": "Views are from tipsters, bookmaker previews, Opta and model sites. Reddit, X and YouTube were not read this run.",
@@ -2366,6 +2373,15 @@
    "score": "0-1",
    "status": "FT",
    "note": "Konadu penalty. Sources: Sporza, Voetbalprimeur, Walfoot"
+  },
+  "2026-12-27-manutd-forest": {
+   "home": "Manchester United",
+   "away": "Nottingham Forest",
+   "comp": "Premier League, matchday 17",
+   "date": "2026-12-27",
+   "score": "2-0",
+   "status": "FT",
+   "note": "Tielemans, Rashford. Sources: NBC Sports, VAVEL"
   }
  }
 }
