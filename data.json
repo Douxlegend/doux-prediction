@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-28 00:25 IST",
+ "updated": "2026-12-28 01:30 IST",
  "prematch_updated": "2026-12-27 23:30 IST",
  "date": "2026-12-27",
  "day_title": "Sunday 27 Dec: Premier League, Belgian Pro League and Primeira Liga",
@@ -484,7 +484,14 @@
     }
    },
    "lineups_checked": "2026-12-27 23:30",
-   "refreshed": "2026-12-27 23:30 IST"
+   "refreshed": "2026-12-27 23:30 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": 12,
+    "score": "0-0",
+    "updated": "2026-12-28 00:45 IST",
+    "note": "Goalless at 12' on VAVEL's live feed, few chances. No newer live score could be read this run; next refresh will update"
+   }
   },
   {
    "id": "2026-12-27-santaclara-estrela",
@@ -897,11 +904,11 @@
    "lineups_checked": "2026-12-27 22:30",
    "refreshed": "2026-12-27 22:30 IST",
    "live": {
-    "status": "LIVE",
-    "minute": 70,
-    "score": "1-0",
-    "updated": "2026-12-28 00:25 IST",
-    "note": "Second half under way, Gent still lead through Vergara early header (Sporza live headlines). Minute estimated from kickoff"
+    "status": "FT",
+    "minute": 90,
+    "score": "3-0",
+    "updated": "2026-12-28 01:30 IST",
+    "note": "Full time. Vergara 9', Araujo 69', Volckaert 87'; Antwerp's Mejia sent off after VAR review. Sources: Sporza match report, football.com"
    }
   },
   {
@@ -946,10 +953,10 @@
    "refreshed": "2026-12-27 23:30 IST",
    "live": {
     "status": "LIVE",
-    "minute": 38,
-    "score": "0-0",
-    "updated": "2026-12-28 00:25 IST",
-    "note": "Goalless, few chances so far (Sporza and Voetbalkrant live headlines). Minute estimated from kickoff"
+    "minute": 79,
+    "score": "2-0",
+    "updated": "2026-12-28 01:30 IST",
+    "note": "Mechelen lead: Michez 51', Bendele 75' (ESPN live page at 79'). Sporza and Voetbalkrant live headlines confirm Michez's opener"
    }
   }
  ],
@@ -2382,6 +2389,15 @@
    "score": "2-0",
    "status": "FT",
    "note": "Tielemans, Rashford. Sources: NBC Sports, VAVEL"
+  },
+  "2026-12-27-gent-antwerp": {
+   "home": "Gent",
+   "away": "Royal Antwerp",
+   "comp": "Belgian Pro League, matchday 17",
+   "date": "2026-12-27",
+   "score": "3-0",
+   "status": "FT",
+   "note": "Vergara, Araujo, Volckaert; Mejia red card. Sources: Sporza, football.com"
   }
  }
 }
