@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-27 19:28 IST",
+ "updated": "2026-12-27 20:25 IST",
  "prematch_updated": "2026-12-27 08:55 IST",
  "date": "2026-12-27",
  "day_title": "Sunday 27 Dec: Premier League, Belgian Pro League and Primeira Liga",
@@ -179,7 +179,14 @@
     }
    },
    "lineups_checked": "2026-12-27 19:28",
-   "refreshed": "2026-12-27 19:28 IST"
+   "refreshed": "2026-12-27 19:28 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": 45,
+    "score": "0-1",
+    "updated": "2026-12-27 20:25 IST",
+    "note": "Around half-time. Joao Pedro 7'. Minute estimated from kickoff. Sources: Afreeque live page, VAVEL live blog headline"
+   }
   },
   {
    "id": "2026-12-27-manutd-forest",
@@ -403,7 +410,8 @@
     }
    ],
    "lineups": {},
-   "lineups_checked": "2026-12-27 08:55"
+   "lineups_checked": "2026-12-27 20:25",
+   "refreshed": "2026-12-27 20:25 IST"
   },
   {
    "id": "2026-12-27-anderlecht-stvv",
@@ -560,11 +568,11 @@
    "lineups_checked": "2026-12-27 17:25",
    "refreshed": "2026-12-27 17:25 IST",
    "live": {
-    "status": "LIVE",
-    "minute": 75,
-    "score": "2-1",
-    "updated": "2026-12-27 19:28 IST",
-    "note": "Second half. Cvetkovic 13', Coosemans own goal 24' (1-1), Bertaccini 39'. Minute estimated from kickoff. Sources: theScore, Sporza and Voetbalkrant live blogs"
+    "status": "FT",
+    "minute": 90,
+    "score": "2-2",
+    "updated": "2026-12-27 20:25 IST",
+    "note": "Full time. Cvetkovic 13', Mbuku 25', Bertaccini 40', Musliu 84'. Sources: Voetbalkrant, BRUZZ"
    }
   },
   {
@@ -612,9 +620,109 @@
      "url": "https://www.fotmob.com/matches/lommel-vs-genk/2ax8wc"
     }
    ],
-   "lineups": {},
-   "lineups_checked": "2026-12-27 19:28",
-   "refreshed": "2026-12-27 19:28 IST"
+   "lineups": {
+    "status": "probable",
+    "source": "YSScores lineup page shortly before kickoff, 27 Dec",
+    "note": "XIs listed just before kickoff but not confirmed by a second source; positions and shirt numbers not given, so rows are estimated.",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Leysen"
+       }
+      ],
+      [
+       {
+        "name": "Kayembe"
+       },
+       {
+        "name": "Kongolo"
+       },
+       {
+        "name": "Smets"
+       },
+       {
+        "name": "Amaro"
+       }
+      ],
+      [
+       {
+        "name": "Heynen"
+       },
+       {
+        "name": "Tahirovic"
+       }
+      ],
+      [
+       {
+        "name": "Yokoyama"
+       },
+       {
+        "name": "Heymans"
+       },
+       {
+        "name": "Ito"
+       }
+      ],
+      [
+       {
+        "name": "Bibout"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Pieklak"
+       }
+      ],
+      [
+       {
+        "name": "Gooijer"
+       },
+       {
+        "name": "Wouters"
+       },
+       {
+        "name": "Eyoma"
+       },
+       {
+        "name": "Duiven"
+       }
+      ],
+      [
+       {
+        "name": "Nypan"
+       },
+       {
+        "name": "Pelupessy"
+       }
+      ],
+      [
+       {
+        "name": "Appuah"
+       },
+       {
+        "name": "Schoofs"
+       },
+       {
+        "name": "Rommens"
+       }
+      ],
+      [
+       {
+        "name": "Konadu"
+       }
+      ]
+     ]
+    }
+   },
+   "lineups_checked": "2026-12-27 20:25",
+   "refreshed": "2026-12-27 20:25 IST"
   },
   {
    "id": "2026-12-27-gent-antwerp",
@@ -2080,6 +2188,15 @@
    "score": "1-2",
    "status": "FT",
    "note": "Haaland 17', Murphy 41', Doku 44'. Sources: theScore, ESPN, mancity.com"
+  },
+  "2026-12-27-anderlecht-stvv": {
+   "home": "Anderlecht",
+   "away": "Sint-Truiden",
+   "comp": "Belgian Pro League, matchday 17",
+   "date": "2026-12-27",
+   "score": "2-2",
+   "status": "FT",
+   "note": "Cvetkovic 13', Mbuku 25', Bertaccini 40', Musliu 84'. Sources: Voetbalkrant, BRUZZ"
   }
  }
 }
