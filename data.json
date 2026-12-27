@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-27 18:23 IST",
+ "updated": "2026-12-27 19:28 IST",
  "prematch_updated": "2026-12-27 08:55 IST",
  "date": "2026-12-27",
  "day_title": "Sunday 27 Dec: Premier League, Belgian Pro League and Primeira Liga",
@@ -49,56 +49,71 @@
     {
      "name": "The False 9 (lineups, team news)",
      "url": "https://thefalse9.com/2026/12/coventry-city-vs-chelsea-lineups-team-news-colwill-rudoni-27-december.html"
+    },
+    {
+     "name": "WhoScored (confirmed XIs)",
+     "url": "https://www.whoscored.com/news/0BrrAt4S0UiUOL_v0SJ_9g/show/cng112-20261227-coventry-vs-chelsea-confirmed-lineup-1798376176"
     }
    ],
    "lineups": {
-    "status": "probable",
-    "source": "The False 9 predicted XIs (27 Dec); official XIs due about 18:30 IST",
-    "note": "Official XIs not out yet at 18:23 IST. Colwill suspended, Lacroix expected in. Rudoni a doubt (Mason-Clark or Gboho if out); Gittens a doubt.",
+    "status": "confirmed",
+    "source": "WhoScored and bet365 News confirmed XIs, 27 Dec",
+    "note": "Official XIs. Coventry: Gboho and Cherif start, Rudoni and Thomas-Asante on the bench. Chelsea: Henderson starts for Lavia (bench), Lacroix in for the suspended Colwill, Joao Pedro leads the line. Gittens and Estevao on the bench.",
     "home": {
      "formation": "3-4-2-1",
      "rows": [
       [
        {
-        "name": "Rushworth"
+        "name": "Rushworth",
+        "number": 19
        }
       ],
       [
        {
-        "name": "Amenda"
+        "name": "Amenda",
+        "number": 24
        },
        {
-        "name": "Thomas"
+        "name": "Thomas",
+        "number": 4
        },
        {
-        "name": "Pinnock"
+        "name": "Pinnock",
+        "number": 2
        }
       ],
       [
        {
-        "name": "van Ewijk"
+        "name": "van Ewijk",
+        "number": 27
        },
        {
-        "name": "Torp"
+        "name": "Torp",
+        "number": 29
        },
        {
-        "name": "Hamer"
+        "name": "Hamer",
+        "number": 38
        },
        {
-        "name": "Mfuni"
+        "name": "Mfuni",
+        "number": 12
        }
       ],
       [
        {
-        "name": "Sakamoto"
+        "name": "Sakamoto",
+        "number": 7
        },
        {
-        "name": "Rudoni"
+        "name": "Gboho",
+        "number": 34
        }
       ],
       [
        {
-        "name": "Thomas-Asante"
+        "name": "Cherif",
+        "number": 49
        }
       ]
      ]
@@ -108,52 +123,63 @@
      "rows": [
       [
        {
-        "name": "Martinez"
+        "name": "Martinez",
+        "number": 1
        }
       ],
       [
        {
-        "name": "Gusto"
+        "name": "Gusto",
+        "number": 27
        },
        {
-        "name": "Acheampong"
+        "name": "Acheampong",
+        "number": 34
        },
        {
-        "name": "Lacroix"
+        "name": "Lacroix",
+        "number": 5
        },
        {
-        "name": "Chavarria"
+        "name": "Chavarria",
+        "number": 29
        }
       ],
       [
        {
-        "name": "Caicedo"
+        "name": "Caicedo",
+        "number": 25
        },
        {
-        "name": "Lavia"
+        "name": "Henderson",
+        "number": 14
        }
       ],
       [
        {
-        "name": "Pedro Neto"
+        "name": "Pedro Neto",
+        "number": 7
        },
        {
-        "name": "Palmer"
+        "name": "Palmer",
+        "number": 10
        },
        {
-        "name": "Rogers"
+        "name": "Rogers",
+        "number": 17
        }
       ],
       [
        {
-        "name": "Joao Pedro"
+        "name": "Joao Pedro",
+        "number": 9
        }
       ]
      ]
     }
    },
-   "lineups_checked": "2026-12-27 18:23",
-   "refreshed": "2026-12-27 18:23 IST"
+   "lineups_checked": "2026-12-27 19:28",
+   "refreshed": "2026-12-27 19:28 IST"
   },
   {
    "id": "2026-12-27-manutd-forest",
@@ -535,10 +561,10 @@
    "refreshed": "2026-12-27 17:25 IST",
    "live": {
     "status": "LIVE",
-    "minute": 20,
-    "score": "1-0",
-    "updated": "2026-12-27 18:23 IST",
-    "note": "Cvetkovic 13'. Sources: ESPN, theScore"
+    "minute": 75,
+    "score": "2-1",
+    "updated": "2026-12-27 19:28 IST",
+    "note": "Second half. Cvetkovic 13', Coosemans own goal 24' (1-1), Bertaccini 39'. Minute estimated from kickoff. Sources: theScore, Sporza and Voetbalkrant live blogs"
    }
   },
   {
@@ -549,25 +575,25 @@
    "away": "Lommel",
    "kickoff_ist": "2026-12-27 20:30",
    "odds": {
-    "home": null,
-    "draw": null,
-    "away": null,
-    "where": "not found"
+    "home": 1.32,
+    "draw": 5.4,
+    "away": 8.0,
+    "where": "BetMGM via Sportsgambler, 25 Dec"
    },
    "form": {
     "home": "L W D L W.",
     "away": "D L L D D."
    },
    "injuries": {
-    "home": "Not checked in detail.",
-    "away": "Not checked in detail."
+    "home": "Haroun out (injury), per FotMob.",
+    "away": "Lama, De Grand and Banguera out (injuries), per FotMob."
    },
    "style": {
     "home": "Short entry: no shot data gathered.",
     "away": "Short entry: no shot data gathered."
    },
    "attack": "Genk (model xG 2.2 v 1.1).",
-   "crowd": "Model: Genk 62%, draw 22%. Odds not found.",
+   "crowd": "Model: Genk 62%, draw 22%. Sportsgambler tips Lommel +1.5 handicap and both teams to score; Lommel unbeaten in 4 away.",
    "sources": [
     {
      "name": "StatsUltra model",
@@ -576,10 +602,19 @@
     {
      "name": "Football Web Pages fixtures",
      "url": "https://www.footballwebpages.co.uk/20261227"
+    },
+    {
+     "name": "Sportsgambler preview",
+     "url": "https://www.sportsgambler.com/betting-tips/football/genk-vs-lommel-prediction-lineups-odds-2026-12-27/"
+    },
+    {
+     "name": "FotMob",
+     "url": "https://www.fotmob.com/matches/lommel-vs-genk/2ax8wc"
     }
    ],
    "lineups": {},
-   "lineups_checked": "2026-12-27 08:55"
+   "lineups_checked": "2026-12-27 19:28",
+   "refreshed": "2026-12-27 19:28 IST"
   },
   {
    "id": "2026-12-27-gent-antwerp",
