@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-27 21:25 IST",
+ "updated": "2026-12-27 22:30 IST",
  "prematch_updated": "2026-12-27 08:55 IST",
  "date": "2026-12-27",
  "day_title": "Sunday 27 Dec: Premier League, Belgian Pro League and Primeira Liga",
@@ -181,11 +181,11 @@
    "lineups_checked": "2026-12-27 19:28",
    "refreshed": "2026-12-27 19:28 IST",
    "live": {
-    "status": "LIVE",
-    "minute": 80,
-    "score": "0-3",
-    "updated": "2026-12-27 21:25 IST",
-    "note": "Joao Pedro hat-trick 7', 56', 62' (11v11, Sky Sports clip). One live blog headline shows 1-3, not yet confirmed by a second source. Minute estimated from kickoff."
+    "status": "FT",
+    "minute": 90,
+    "score": "1-3",
+    "updated": "2026-12-27 22:30 IST",
+    "note": "Full time. Joao Pedro 7', 56', 62'; Mason-Clark 76'. Sources: ESPN, Sky Sports, Chelsea FC, theScore"
    }
   },
   {
@@ -515,10 +515,10 @@
    "refreshed": "2026-12-27 20:25 IST",
    "live": {
     "status": "LIVE",
-    "minute": 20,
-    "score": "0-0",
-    "updated": "2026-12-27 21:25 IST",
-    "note": "No goals yet. Sources: 365Scores live page; minute estimated from kickoff"
+    "minute": 63,
+    "score": "2-0",
+    "updated": "2026-12-27 22:30 IST",
+    "note": "Pedro Ferreira 43', Luis Fernando 58'. Source: A Bola live blog; second source not yet showing the score"
    }
   },
   {
@@ -833,10 +833,10 @@
    "refreshed": "2026-12-27 20:25 IST",
    "live": {
     "status": "LIVE",
-    "minute": 55,
-    "score": "0-0",
-    "updated": "2026-12-27 21:25 IST",
-    "note": "Yokoyama's opener ruled out for offside by VAR. Minute estimated from kickoff. Sources: Sporza, Voetbalkrant live headlines"
+    "minute": 90,
+    "score": "0-1",
+    "updated": "2026-12-27 22:30 IST",
+    "note": "Lommel lead from a penalty; three Genk goals ruled out for offside. Score from Sporza and Voetbalkrant live headlines; full time and scorer not yet confirmed. Minute estimated from kickoff"
    }
   },
   {
@@ -857,8 +857,8 @@
     "away": "D D L D W."
    },
    "injuries": {
-    "home": "Not checked in detail.",
-    "away": "Not checked in detail."
+    "home": "Gent have Van der Heyden and Goore back (Sporza).",
+    "away": "Arthur Vermeeren suspended (Sporza)."
    },
    "style": {
     "home": "Short entry: no shot data gathered.",
@@ -874,10 +874,15 @@
     {
      "name": "Football Web Pages fixtures",
      "url": "https://www.footballwebpages.co.uk/20261227"
+    },
+    {
+     "name": "Sporza match page",
+     "url": "https://sporza.be/nl/matches/voetbal/jupiler-pro-league/2026-2027/regulier/16/kaa-gent-antwerp-live-1830-uur-arthur-vermeeren-moet-geschorst-toekijken-bij-antwerp-gent-recupereert-van-der-heyden-en-goore~1781872386111/"
     }
    ],
    "lineups": {},
-   "lineups_checked": "2026-12-27 08:55"
+   "lineups_checked": "2026-12-27 22:30",
+   "refreshed": "2026-12-27 22:30 IST"
   },
   {
    "id": "2026-12-27-mechelen-zulte",
@@ -1074,8 +1079,9 @@
    "pick": "Chelsea to win",
    "odds": 1.67,
    "stake": 100,
-   "status": "open",
-   "note": "Chelsea have the third-best attack (30 goals) with Palmer and Joao Pedro back; Coventry concede over 2 a game and lost 0-6 at home to Villa. Chelsea's away defence is weak and Colwill is suspended, so a Coventry goal is likely, but a draw is less so. Odds 4/6, Football365, 26 Dec."
+   "status": "won",
+   "note": "Chelsea have the third-best attack (30 goals) with Palmer and Joao Pedro back; Coventry concede over 2 a game and lost 0-6 at home to Villa. Chelsea's away defence is weak and Colwill is suspended, so a Coventry goal is likely, but a draw is less so. Odds 4/6, Football365, 26 Dec.",
+   "result": "Chelsea won 1-3 (ESPN, Sky Sports)"
   }
  ],
  "log": {
@@ -2312,6 +2318,15 @@
    "score": "2-2",
    "status": "FT",
    "note": "Cvetkovic 13', Mbuku 25', Bertaccini 40', Musliu 84'. Sources: Voetbalkrant, BRUZZ"
+  },
+  "2026-12-27-coventry-chelsea": {
+   "home": "Coventry City",
+   "away": "Chelsea",
+   "comp": "Premier League, matchday 17",
+   "date": "2026-12-27",
+   "score": "1-3",
+   "status": "FT",
+   "note": "Joao Pedro 7', 56', 62'; Mason-Clark 76'. Sources: ESPN, Sky Sports, Chelsea FC, theScore"
   }
  }
 }
