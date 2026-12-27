@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-28 01:30 IST",
+ "updated": "2026-12-28 02:35 IST",
  "prematch_updated": "2026-12-27 23:30 IST",
  "date": "2026-12-27",
  "day_title": "Sunday 27 Dec: Premier League, Belgian Pro League and Primeira Liga",
@@ -487,10 +487,10 @@
    "refreshed": "2026-12-27 23:30 IST",
    "live": {
     "status": "LIVE",
-    "minute": 12,
-    "score": "0-0",
-    "updated": "2026-12-28 00:45 IST",
-    "note": "Goalless at 12' on VAVEL's live feed, few chances. No newer live score could be read this run; next refresh will update"
+    "minute": 46,
+    "score": "1-1",
+    "updated": "2026-12-28 02:35 IST",
+    "note": "Second half (minute not readable), 1-1: Havertz put Arsenal ahead, Disasi equalised for Palace (TNT Sports and VAVEL live headlines). Exact minute and final score not readable this run; next refresh will update"
    }
   },
   {
@@ -952,11 +952,11 @@
    "lineups_checked": "2026-12-27 23:30",
    "refreshed": "2026-12-27 23:30 IST",
    "live": {
-    "status": "LIVE",
-    "minute": 79,
-    "score": "2-0",
-    "updated": "2026-12-28 01:30 IST",
-    "note": "Mechelen lead: Michez 51', Bendele 75' (ESPN live page at 79'). Sporza and Voetbalkrant live headlines confirm Michez's opener"
+    "status": "FT",
+    "minute": 90,
+    "score": "2-1",
+    "updated": "2026-12-28 02:35 IST",
+    "note": "Full time. Michez 51', Lohunanu-Mbasi 75'; Hemsley Akpa Chukwu 89' for Zulte Waregem. Sources: Sofascore, Flashscore"
    }
   }
  ],
@@ -2398,6 +2398,15 @@
    "score": "3-0",
    "status": "FT",
    "note": "Vergara, Araujo, Volckaert; Mejia red card. Sources: Sporza, football.com"
+  },
+  "2026-12-27-mechelen-zulte": {
+   "home": "Mechelen",
+   "away": "Zulte Waregem",
+   "comp": "Belgian Pro League, matchday 17",
+   "date": "2026-12-27",
+   "score": "2-1",
+   "status": "FT",
+   "note": "Michez, Lohunanu-Mbasi; Akpa Chukwu late reply. Sources: Sofascore, Flashscore"
   }
  }
 }
