@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-27 20:25 IST",
+ "updated": "2026-12-27 21:25 IST",
  "prematch_updated": "2026-12-27 08:55 IST",
  "date": "2026-12-27",
  "day_title": "Sunday 27 Dec: Premier League, Belgian Pro League and Primeira Liga",
@@ -182,10 +182,10 @@
    "refreshed": "2026-12-27 19:28 IST",
    "live": {
     "status": "LIVE",
-    "minute": 45,
-    "score": "0-1",
-    "updated": "2026-12-27 20:25 IST",
-    "note": "Around half-time. Joao Pedro 7'. Minute estimated from kickoff. Sources: Afreeque live page, VAVEL live blog headline"
+    "minute": 80,
+    "score": "0-3",
+    "updated": "2026-12-27 21:25 IST",
+    "note": "Joao Pedro hat-trick 7', 56', 62' (11v11, Sky Sports clip). One live blog headline shows 1-3, not yet confirmed by a second source. Minute estimated from kickoff."
    }
   },
   {
@@ -206,7 +206,7 @@
     "away": "13th, 18 pts. Unbeaten in 5 (beat Everton and Chelsea at home, drew with Sunderland, Brighton and Hull). One win in 8 away."
    },
    "injuries": {
-    "home": "Yoro, Baleba, Sesko and Ugarte out; Mbeumo has an ankle problem; de Ligt and Martinez doubtful.",
+    "home": "Yoro, Baleba, Sesko, Ugarte, Martinez and de Ligt out. Mbeumo starts despite his ankle problem. Matheus Cunha not in the squad.",
     "away": "Chris Wood, McAtee and Dominguez out (hamstrings); Savona probably out (knee)."
    },
    "style": {
@@ -229,9 +229,110 @@
      "url": "https://forzafootball.com/gb/play/betting-tips/manchester-united-vs-nottingham-forest-premier-league-predictions-odds"
     }
    ],
-   "odds_note": "Only United 11/10 (Betfred) was quoted; draw and Forest prices are estimated from the market-implied figures Forza gives.",
-   "lineups": {},
-   "lineups_checked": "2026-12-27 08:55"
+   "odds_note": "Only United 11/10 (Betfred) was quoted; draw and Forest prices are estimated from the market-implied figures Forza gives. Pre-match check 21:25 IST: no newer three-way prices found, so the morning odds stand.",
+   "lineups": {
+    "status": "confirmed",
+    "source": "WhoScored, bet365 News and Sports Mole confirmed XIs, 27 Dec",
+    "note": "Official XIs; shirt numbers not given by the sources. United: Dorgu back at left-back, Shaw at centre-back, Dalot and Andrey Santos dropped to the bench, Matheus Cunha left out of the squad (no reason given); Martinez and de Ligt still out. Forest: Murillo back from suspension, McAtee back on the bench, Milenkovic dropped, Dominguez not in the squad.",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Lammens"
+       }
+      ],
+      [
+       {
+        "name": "Mazraoui"
+       },
+       {
+        "name": "Maguire"
+       },
+       {
+        "name": "Shaw"
+       },
+       {
+        "name": "Dorgu"
+       }
+      ],
+      [
+       {
+        "name": "Tielemans"
+       },
+       {
+        "name": "Mainoo"
+       }
+      ],
+      [
+       {
+        "name": "Mount"
+       },
+       {
+        "name": "Fernandes"
+       },
+       {
+        "name": "Mbeumo"
+       }
+      ],
+      [
+       {
+        "name": "Rashford"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "3-4-2-1",
+     "rows": [
+      [
+       {
+        "name": "Sels"
+       }
+      ],
+      [
+       {
+        "name": "Murillo"
+       },
+       {
+        "name": "Jair Cunha"
+       },
+       {
+        "name": "Diomande"
+       }
+      ],
+      [
+       {
+        "name": "Munoz"
+       },
+       {
+        "name": "Sangare"
+       },
+       {
+        "name": "Schlager"
+       },
+       {
+        "name": "Netz"
+       }
+      ],
+      [
+       {
+        "name": "Gibbs-White"
+       },
+       {
+        "name": "Ndoye"
+       }
+      ],
+      [
+       {
+        "name": "Delap"
+       }
+      ]
+     ]
+    }
+   },
+   "lineups_checked": "2026-12-27 21:25",
+   "refreshed": "2026-12-27 21:25 IST"
   },
   {
    "id": "2026-12-28-palace-arsenal",
@@ -411,7 +512,14 @@
    ],
    "lineups": {},
    "lineups_checked": "2026-12-27 20:25",
-   "refreshed": "2026-12-27 20:25 IST"
+   "refreshed": "2026-12-27 20:25 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": 20,
+    "score": "0-0",
+    "updated": "2026-12-27 21:25 IST",
+    "note": "No goals yet. Sources: 365Scores live page; minute estimated from kickoff"
+   }
   },
   {
    "id": "2026-12-27-anderlecht-stvv",
@@ -722,7 +830,14 @@
     }
    },
    "lineups_checked": "2026-12-27 20:25",
-   "refreshed": "2026-12-27 20:25 IST"
+   "refreshed": "2026-12-27 20:25 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": 55,
+    "score": "0-0",
+    "updated": "2026-12-27 21:25 IST",
+    "note": "Yokoyama's opener ruled out for offside by VAR. Minute estimated from kickoff. Sources: Sporza, Voetbalkrant live headlines"
+   }
   },
   {
    "id": "2026-12-27-gent-antwerp",
