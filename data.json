@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-27 08:55 IST",
+ "updated": "2026-12-27 17:25 IST",
  "prematch_updated": "2026-12-27 08:55 IST",
  "date": "2026-12-27",
  "day_title": "Sunday 27 Dec: Premier League, Belgian Pro League and Primeira Liga",
@@ -292,8 +292,8 @@
     "away": "Mid-table. Beat Kortrijk 5-1 last time."
    },
    "injuries": {
-    "home": "Not checked in detail.",
-    "away": "Not checked in detail."
+    "home": "Biancone out injured (Sporza, 27 Dec); Bentayeb injured; Camara doubtful (Anderlecht Online).",
+    "away": "Bazdar misses out (Sporza, 27 Dec)."
    },
    "style": {
     "home": "Short entry: no shot data gathered.",
@@ -313,10 +313,117 @@
     {
      "name": "Football Web Pages fixtures",
      "url": "https://www.footballwebpages.co.uk/20261227"
+    },
+    {
+     "name": "Sporza live (team news)",
+     "url": "https://sporza.be/nl/matches/voetbal/jupiler-pro-league/2026-2027/regulier/16/anderlecht-stvv-live-1330-uur-anderlecht-aast-tegen-stvv-op-vijfde-competitiezege-op-een-rij~1781872388526"
+    },
+    {
+     "name": "Opstellingvandaag",
+     "url": "https://opstellingvandaag.nl/pro-league/anderlecht-stvv-27-12-2026/"
     }
    ],
-   "lineups": {},
-   "lineups_checked": "2026-12-27 08:55"
+   "lineups": {
+    "status": "probable",
+    "source": "Opstellingvandaag predicted XIs (26 Dec), adjusted for Sporza's team news on 27 Dec",
+    "note": "Official XIs not found yet at 17:25 IST. Sporza says Biancone is injured (Barry expected in) and Bazdar is out for STVV.",
+    "home": {
+     "formation": "4-4-2",
+     "rows": [
+      [
+       {
+        "name": "26 Coosemans"
+       }
+      ],
+      [
+       {
+        "name": "6 Augustinsson"
+       },
+       {
+        "name": "27 Petrot"
+       },
+       {
+        "name": "Barry"
+       },
+       {
+        "name": "79 Maamar"
+       }
+      ],
+      [
+       {
+        "name": "10 Winkler"
+       },
+       {
+        "name": "19 Aasgaard"
+       },
+       {
+        "name": "29 Stroeykens"
+       },
+       {
+        "name": "18 Ambros"
+       }
+      ],
+      [
+       {
+        "name": "91 Bertaccini"
+       },
+       {
+        "name": "9 Cvetkovic"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "16 Kokubo"
+       }
+      ],
+      [
+       {
+        "name": "23 Pupe"
+       },
+       {
+        "name": "4 Takai"
+       },
+       {
+        "name": "5 Taniguchi"
+       },
+       {
+        "name": "60 Vanwesemael"
+       }
+      ],
+      [
+       {
+        "name": "18 Ishiwatari"
+       },
+       {
+        "name": "8 Sissako"
+       }
+      ],
+      [
+       {
+        "name": "10 Sebaoui"
+       },
+       {
+        "name": "99 Shinkawa"
+       },
+       {
+        "name": "11 Mbuku"
+       }
+      ],
+      [
+       {
+        "name": "Striker TBC (Bazdar out)"
+       }
+      ]
+     ]
+    }
+   },
+   "lineups_checked": "2026-12-27 17:25",
+   "refreshed": "2026-12-27 17:25 IST"
   },
   {
    "id": "2026-12-27-genk-lommel",
