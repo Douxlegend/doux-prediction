@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-29 01:25 IST",
+ "updated": "2026-12-29 02:30 IST",
  "prematch_updated": "2026-12-29 01:25 IST",
  "date": "2026-12-28",
  "day_title": "Monday 28 Dec: Primeira Liga",
@@ -205,11 +205,11 @@
    },
    "lineups_checked": "2026-12-28 23:30 IST",
    "live": {
-    "status": "LIVE",
-    "minute": 74,
+    "status": "FT",
+    "minute": 90,
     "score": "0-2",
-    "updated": "2026-12-29 01:25 IST",
-    "source": "ESPN (74'), Flashscore; Braga goals early in the 2nd half. Final score not confirmed yet"
+    "updated": "2026-12-29 02:30 IST",
+    "source": "Mais Futebol, goal.mu, Flashscore"
    }
   },
   {
@@ -377,11 +377,11 @@
    },
    "lineups_checked": "2026-12-29 01:25 IST",
    "live": {
-    "status": "LIVE",
-    "minute": 46,
+    "status": "FT",
+    "minute": 90,
     "score": "1-1",
-    "updated": "2026-12-29 01:25 IST",
-    "source": "Sofascore (HT 1-1: Trezza 13', Lausen 29'); ESPN showed Trezza 13'"
+    "updated": "2026-12-29 02:30 IST",
+    "source": "Dia de Jogo, goal.mu"
    }
   },
   {
@@ -2040,6 +2040,24 @@
    "score": "1-1",
    "status": "FT",
    "note": "Havertz; Disasi equaliser. Sources: ESPN, NBC Sports"
+  },
+  "2026-12-28-maritimo-braga": {
+   "home": "Maritimo",
+   "away": "SC Braga",
+   "comp": "Primeira Liga, matchday 16",
+   "date": "2026-12-28",
+   "score": "0-2",
+   "status": "FT",
+   "note": "Gabriel Silva 53', 58'. Sources: Mais Futebol, goal.mu, Flashscore"
+  },
+  "2026-12-29-gilvicente-arouca": {
+   "home": "Gil Vicente",
+   "away": "Arouca",
+   "comp": "Primeira Liga, matchday 16",
+   "date": "2026-12-28",
+   "score": "1-1",
+   "status": "FT",
+   "note": "Trezza 13' (Arouca), Lausen 29' (Gil Vicente). Sources: Dia de Jogo, goal.mu"
   }
  }
 }
