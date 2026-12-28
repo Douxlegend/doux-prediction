@@ -1,932 +1,70 @@
 {
  "schema": 1,
- "updated": "2026-12-28 03:35 IST",
- "prematch_updated": "2026-12-27 23:30 IST",
- "date": "2026-12-27",
- "day_title": "Sunday 27 Dec: Premier League, Belgian Pro League and Primeira Liga",
- "day_note": "Three Premier League games (Coventry v Chelsea 7:30 PM IST, Man United v Forest 10:00 PM, Palace v Arsenal 12:30 AM), four Belgian Pro League games and Santa Clara v Estrela in Portugal. No other covered league or cup plays today. Yesterday's 12 games are all final and in the results. Probable lineups only for Palace v Arsenal so far; the rest are added about an hour before kickoff. Belgian and Portuguese games are short entries.",
+ "updated": "2026-12-28 09:10 IST",
+ "prematch_updated": "2026-12-28 09:10 IST",
+ "date": "2026-12-28",
+ "day_title": "Monday 28 Dec: Primeira Liga",
+ "day_note": "Only three games in the covered leagues today, all in Portugal: Maritimo v Braga 11:30 PM IST, Gil Vicente v Arouca 12:15 AM and Porto v Nacional 2:15 AM. The Premier League is back on Tuesday 29 Dec (games kick off from 1:00 AM IST on Wednesday); the other top leagues and the Belgian league are on their winter break. Yesterday's 8 games are all final and in the results. These are short entries; probable lineups were not found and are added about an hour before kickoff.",
  "matches": [
   {
-   "id": "2026-12-27-coventry-chelsea",
-   "league": "epl",
-   "comp": "Premier League, matchday 17",
-   "home": "Coventry City",
-   "away": "Chelsea",
-   "kickoff_ist": "2026-12-27 19:30",
-   "odds": {
-    "home": 5.0,
-    "draw": 4.5,
-    "away": 1.67,
-    "where": "Football365, 26 Dec"
-   },
-   "form": {
-    "home": "15th, 16 pts (5W 1D 10L). L W L L D: lost 0-6 to Villa at home, drew 1-1 at Bournemouth. 12 scored and 17 conceded at home.",
-    "away": "10th, 23 pts (7W 2D 8L). L W W D L: lost 0-2 at home to Villa, drew 3-3 at Man City, beat Liverpool 3-0. 14 conceded in 7 away games."
-   },
-   "injuries": {
-    "home": "Awoniyi and Eccles out (ankles); Haji Wright not ready; Rudoni a doubt (calf). Woolfenden also out (The False 9).",
-    "away": "Colwill suspended (fifth booking, Lacroix in); Reece James, Hato, Anselmino and Emegha out; Palmer and Joao Pedro back from illness and injury; Gittens may return."
-   },
-   "style": {
-    "home": "17 scored, 34 conceded: fourth-worst defence. No team xG figure found.",
-    "away": "30 scored, third-most in the league; 31 conceded. Palmer 44 shots and 31 chances created."
-   },
-   "attack": "Chelsea: far more attacking quality and Coventry concede over 2 a game. Chelsea leak goals away too, so both sides scoring is likely.",
-   "crowd": "Football365 and Squawka tip a Chelsea win (Squawka 1-2); bet365 gives Chelsea about 62%. Most also tip both teams to score.",
-   "sources": [
-    {
-     "name": "Football365",
-     "url": "https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points"
-    },
-    {
-     "name": "Squawka",
-     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-coventry-city-vs-chelsea-27-12-26-premier-league/"
-    },
-    {
-     "name": "Football Web Pages fixtures",
-     "url": "https://www.footballwebpages.co.uk/20261227"
-    },
-    {
-     "name": "The False 9 (lineups, team news)",
-     "url": "https://thefalse9.com/2026/12/coventry-city-vs-chelsea-lineups-team-news-colwill-rudoni-27-december.html"
-    },
-    {
-     "name": "WhoScored (confirmed XIs)",
-     "url": "https://www.whoscored.com/news/0BrrAt4S0UiUOL_v0SJ_9g/show/cng112-20261227-coventry-vs-chelsea-confirmed-lineup-1798376176"
-    }
-   ],
-   "lineups": {
-    "status": "confirmed",
-    "source": "WhoScored and bet365 News confirmed XIs, 27 Dec",
-    "note": "Official XIs. Coventry: Gboho and Cherif start, Rudoni and Thomas-Asante on the bench. Chelsea: Henderson starts for Lavia (bench), Lacroix in for the suspended Colwill, Joao Pedro leads the line. Gittens and Estevao on the bench.",
-    "home": {
-     "formation": "3-4-2-1",
-     "rows": [
-      [
-       {
-        "name": "Rushworth",
-        "number": 19
-       }
-      ],
-      [
-       {
-        "name": "Amenda",
-        "number": 24
-       },
-       {
-        "name": "Thomas",
-        "number": 4
-       },
-       {
-        "name": "Pinnock",
-        "number": 2
-       }
-      ],
-      [
-       {
-        "name": "van Ewijk",
-        "number": 27
-       },
-       {
-        "name": "Torp",
-        "number": 29
-       },
-       {
-        "name": "Hamer",
-        "number": 38
-       },
-       {
-        "name": "Mfuni",
-        "number": 12
-       }
-      ],
-      [
-       {
-        "name": "Sakamoto",
-        "number": 7
-       },
-       {
-        "name": "Gboho",
-        "number": 34
-       }
-      ],
-      [
-       {
-        "name": "Cherif",
-        "number": 49
-       }
-      ]
-     ]
-    },
-    "away": {
-     "formation": "4-2-3-1",
-     "rows": [
-      [
-       {
-        "name": "Martinez",
-        "number": 1
-       }
-      ],
-      [
-       {
-        "name": "Gusto",
-        "number": 27
-       },
-       {
-        "name": "Acheampong",
-        "number": 34
-       },
-       {
-        "name": "Lacroix",
-        "number": 5
-       },
-       {
-        "name": "Chavarria",
-        "number": 29
-       }
-      ],
-      [
-       {
-        "name": "Caicedo",
-        "number": 25
-       },
-       {
-        "name": "Henderson",
-        "number": 14
-       }
-      ],
-      [
-       {
-        "name": "Pedro Neto",
-        "number": 7
-       },
-       {
-        "name": "Palmer",
-        "number": 10
-       },
-       {
-        "name": "Rogers",
-        "number": 17
-       }
-      ],
-      [
-       {
-        "name": "Joao Pedro",
-        "number": 9
-       }
-      ]
-     ]
-    }
-   },
-   "lineups_checked": "2026-12-27 19:28",
-   "refreshed": "2026-12-27 19:28 IST",
-   "live": {
-    "status": "FT",
-    "minute": 90,
-    "score": "1-3",
-    "updated": "2026-12-27 22:30 IST",
-    "note": "Full time. Joao Pedro 7', 56', 62'; Mason-Clark 76'. Sources: ESPN, Sky Sports, Chelsea FC, theScore"
-   }
-  },
-  {
-   "id": "2026-12-27-manutd-forest",
-   "league": "epl",
-   "comp": "Premier League, matchday 17",
-   "home": "Manchester United",
-   "away": "Nottingham Forest",
-   "kickoff_ist": "2026-12-27 22:00",
-   "odds": {
-    "home": 2.1,
-    "draw": 3.6,
-    "away": 3.5,
-    "where": "Betfred (United); others estimated"
-   },
-   "form": {
-    "home": "20th, 11 pts: bottom at Christmas for the first time since 1936. Lost 4 of the last 5, including 0-4 at home to Brentford. 35 conceded.",
-    "away": "13th, 18 pts. Unbeaten in 5 (beat Everton and Chelsea at home, drew with Sunderland, Brighton and Hull). One win in 8 away."
-   },
-   "injuries": {
-    "home": "Yoro, Baleba, Sesko, Ugarte, Martinez and de Ligt out. Mbeumo starts despite his ankle problem. Matheus Cunha not in the squad.",
-    "away": "Chris Wood, McAtee and Dominguez out (hamstrings); Savona probably out (knee)."
-   },
-   "style": {
-    "home": "307 shots (92 on target), the most attempts in the sample; 21 scored, 35 conceded; 54.8% possession.",
-    "away": "248 shots (60 on target): 24.2% on target, the lowest rate on record; 17 scored, 21 conceded."
-   },
-   "attack": "United create more (about 19 shots a game v 15.5) but defend badly. Forest defend better and finish poorly.",
-   "crowd": "Opta: United 42.7%, draw 26.7%, Forest 30.6%. Squawka tips United 2-1; Forza tips both teams to score and a 2-2. Mixed, so no pick.",
-   "sources": [
-    {
-     "name": "The Analyst (Opta)",
-     "url": "https://theanalyst.com/articles/man-utd-vs-nottingham-forest-prediction-premier-league-preview-12-2026"
-    },
-    {
-     "name": "Squawka",
-     "url": "https://www.squawka.com/en/news/previews/manchester-united-vs-nottingham-forest-predictions-betting-tips-27-12-26/"
-    },
-    {
-     "name": "Forza Football",
-     "url": "https://forzafootball.com/gb/play/betting-tips/manchester-united-vs-nottingham-forest-premier-league-predictions-odds"
-    }
-   ],
-   "odds_note": "Only United 11/10 (Betfred) was quoted; draw and Forest prices are estimated from the market-implied figures Forza gives. Pre-match check 21:25 IST: no newer three-way prices found, so the morning odds stand.",
-   "lineups": {
-    "status": "confirmed",
-    "source": "WhoScored, bet365 News and Sports Mole confirmed XIs, 27 Dec",
-    "note": "Official XIs; shirt numbers not given by the sources. United: Dorgu back at left-back, Shaw at centre-back, Dalot and Andrey Santos dropped to the bench, Matheus Cunha left out of the squad (no reason given); Martinez and de Ligt still out. Forest: Murillo back from suspension, McAtee back on the bench, Milenkovic dropped, Dominguez not in the squad.",
-    "home": {
-     "formation": "4-2-3-1",
-     "rows": [
-      [
-       {
-        "name": "Lammens"
-       }
-      ],
-      [
-       {
-        "name": "Mazraoui"
-       },
-       {
-        "name": "Maguire"
-       },
-       {
-        "name": "Shaw"
-       },
-       {
-        "name": "Dorgu"
-       }
-      ],
-      [
-       {
-        "name": "Tielemans"
-       },
-       {
-        "name": "Mainoo"
-       }
-      ],
-      [
-       {
-        "name": "Mount"
-       },
-       {
-        "name": "Fernandes"
-       },
-       {
-        "name": "Mbeumo"
-       }
-      ],
-      [
-       {
-        "name": "Rashford"
-       }
-      ]
-     ]
-    },
-    "away": {
-     "formation": "3-4-2-1",
-     "rows": [
-      [
-       {
-        "name": "Sels"
-       }
-      ],
-      [
-       {
-        "name": "Murillo"
-       },
-       {
-        "name": "Jair Cunha"
-       },
-       {
-        "name": "Diomande"
-       }
-      ],
-      [
-       {
-        "name": "Munoz"
-       },
-       {
-        "name": "Sangare"
-       },
-       {
-        "name": "Schlager"
-       },
-       {
-        "name": "Netz"
-       }
-      ],
-      [
-       {
-        "name": "Gibbs-White"
-       },
-       {
-        "name": "Ndoye"
-       }
-      ],
-      [
-       {
-        "name": "Delap"
-       }
-      ]
-     ]
-    }
-   },
-   "lineups_checked": "2026-12-27 21:25",
-   "refreshed": "2026-12-27 21:25 IST",
-   "live": {
-    "status": "FT",
-    "minute": 90,
-    "score": "2-0",
-    "updated": "2026-12-28 00:25 IST",
-    "note": "Full time. Tielemans and Rashford scored (VAVEL report headline). Sources: NBC Sports final-score page, VAVEL"
-   }
-  },
-  {
-   "id": "2026-12-28-palace-arsenal",
-   "league": "epl",
-   "comp": "Premier League, matchday 17",
-   "home": "Crystal Palace",
-   "away": "Arsenal",
-   "kickoff_ist": "2026-12-28 00:30",
-   "odds": {
-    "home": 7.0,
-    "draw": 4.6,
-    "away": 1.44,
-    "where": "BetMGM via Forza, 26 Dec"
-   },
-   "form": {
-    "home": "18th, 12 pts. Unbeaten in 5 but lost 5 of 7 at home; 38 conceded, the most in the league.",
-    "away": "1st, 37 pts, six clear of Man City. Beat Man United 3-2; one defeat in 8 away. Unbeaten in the last 5 meetings."
-   },
-   "injuries": {
-    "home": "Mateta out (injury at Sunderland); Chilwell, Riad, Ahanor, Timber, Sarr and Benitez listed out earlier, though Benitez is on today's bench. Strand Larsen fit (bench), Mitchell starts.",
-    "away": "Saka out (thigh)."
-   },
-   "style": {
-    "home": "xG 1.27 for and 1.97 against a game; 162 shots (61 on target); 43.6% possession.",
-    "away": "xG 1.77 for and 1.07 against a game; 215 shots (81 on target); 58.2% possession."
-   },
-   "attack": "Arsenal, clearly: better on chances made and allowed.",
-   "crowd": "Forza and Squawka tip Arsenal (1-3 and 1-2) plus goals. Arsenal at 1.44 are below the 1.5 minimum, so no pick.",
-   "sources": [
-    {
-     "name": "Forza Football",
-     "url": "https://forzafootball.com/gb/play/betting-tips/crystal-palace-vs-arsenal-premier-league-predictions-odds"
-    },
-    {
-     "name": "Squawka",
-     "url": "https://www.squawka.com/en/news/previews/crystal-palace-vs-arsenal-predictions-betting-tips-27-12-26/"
-    }
-   ],
-   "lineups": {
-    "status": "confirmed",
-    "source": "Crystal Palace official team news; Just Arsenal confirmed team, 27 Dec",
-    "note": "Palace XI is official (formation inferred from the order). Arsenal: only nine starters named in text so far (goalkeeper and one defender not listed; formation not given). Palace: Mateta out injured, Strand Larsen fit but on the bench, Mitchell starts. Arsenal: Saliba and Calafiori return, Dowman and Merino start; Eze, Bruno Guimaraes, Zubimendi and Gyokeres on the bench.",
-    "home": {
-     "formation": "3-4-2-1",
-     "rows": [
-      [
-       {
-        "name": "Henderson",
-        "number": 1
-       }
-      ],
-      [
-       {
-        "name": "Canvot"
-       },
-       {
-        "name": "Disasi",
-        "number": 5
-       },
-       {
-        "name": "Richards",
-        "number": 26
-       }
-      ],
-      [
-       {
-        "name": "Khalaili"
-       },
-       {
-        "name": "Wharton",
-        "number": 20
-       },
-       {
-        "name": "Kamada",
-        "number": 18
-       },
-       {
-        "name": "Mitchell"
-       }
-      ],
-      [
-       {
-        "name": "Osorio",
-        "number": 24
-       },
-       {
-        "name": "Pino",
-        "number": 10
-       }
-      ],
-      [
-       {
-        "name": "Nketiah",
-        "number": 9
-       }
-      ]
-     ]
-    },
-    "away": {
-     "formation": "not given",
-     "rows": [
-      [
-       {
-        "name": "White",
-        "number": 4
-       },
-       {
-        "name": "Saliba",
-        "number": 2
-       },
-       {
-        "name": "Calafiori"
-       }
-      ],
-      [
-       {
-        "name": "Rice",
-        "number": 41
-       },
-       {
-        "name": "Merino"
-       },
-       {
-        "name": "Odegaard",
-        "number": 8
-       }
-      ],
-      [
-       {
-        "name": "Dowman"
-       },
-       {
-        "name": "Havertz",
-        "number": 29
-       },
-       {
-        "name": "Tzolis",
-        "number": 17
-       }
-      ]
-     ]
-    }
-   },
-   "lineups_checked": "2026-12-27 23:30",
-   "refreshed": "2026-12-27 23:30 IST",
-   "live": {
-    "status": "FT",
-    "minute": 90,
-    "score": "1-1",
-    "updated": "2026-12-28 03:35 IST",
-    "note": "Full time, 1-1. Havertz scored for Arsenal, Disasi equalised for Palace. Sources: ESPN and NBC Sports final-score pages"
-   }
-  },
-  {
-   "id": "2026-12-27-santaclara-estrela",
+   "id": "2026-12-28-maritimo-braga",
    "league": "primeira",
    "comp": "Primeira Liga, matchday 16",
-   "home": "Santa Clara",
-   "away": "Estrela da Amadora",
-   "kickoff_ist": "2026-12-27 21:00",
+   "home": "Maritimo",
+   "away": "SC Braga",
+   "kickoff_ist": "2026-12-28 23:30",
    "odds": {
-    "home": 1.91,
-    "draw": 3.4,
-    "away": 3.9,
-    "where": "Wincomparator featured, 26 Dec"
+    "home": 5.0,
+    "draw": 3.6,
+    "away": 1.65,
+    "where": "footballpredictions.ai, 27 Dec (Braga 1.68 best price per Total Football Analysis)"
    },
    "form": {
-    "home": "4th, 26 pts (7W 5D 3L). Drew 1-1 with Vitoria last time.",
-    "away": "14th, 15 pts (3W 6D 6L). Drew 1-1 with Maritimo."
+    "home": "17th, 9 pts (2W 3D 9L), goals 14:29. Last 5: D L L L L. Home record 1W 1D 5L.",
+    "away": "5th, 24 pts (7W 3D 5L), goals 22:19. Last 5: W L W D W. Away record 2W 3D 3L."
    },
    "injuries": {
-    "home": "Not checked in detail.",
-    "away": "Not checked in detail."
+    "home": "No current team news found.",
+    "away": "No current team news found."
    },
    "style": {
-    "home": "Short entry: no shot data gathered.",
-    "away": "Short entry: no shot data gathered."
+    "home": "Concedes about 2 a game (29 in 14); scores 1 a game.",
+    "away": "Scored 12 in the last 5 but conceded 10; open games. No xG figure found."
    },
-   "attack": "Santa Clara, but low-scoring: two of the last four meetings were 0-0.",
-   "crowd": "Wincomparator model: Santa Clara 45.6%, under 2.5 goals likely. High draw risk.",
+   "attack": "Braga: much stronger attack and Maritimo leak goals. Braga's away form is patchy (3 draws in 8), so a draw is the main risk.",
+   "crowd": "footballpredictions.ai and Total Football Analysis both lean Braga (TFA 'best bet' Braga to win); TFA's own model gives a 45% draw chance. Head-to-head: Braga won 6 of the last 8, no draws.",
    "sources": [
     {
-     "name": "Wincomparator",
-     "url": "https://www.wincomparator.com/predictions/santa-clara-cf-estrela-8597814/"
+     "name": "Total Football Analysis",
+     "url": "https://totalfootballanalysis.com/predictions/maritimo-vs-sc-braga-1575586"
+    },
+    {
+     "name": "footballpredictions.ai",
+     "url": "https://footballpredictions.ai/football-predictions/maritimo-vs-sc-braga-predictions-tips-28-dec-2026/"
     },
     {
      "name": "Football Web Pages fixtures",
-     "url": "https://www.footballwebpages.co.uk/20261227"
+     "url": "https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/december"
     }
    ],
-   "lineups": {},
-   "lineups_checked": "2026-12-27 20:25",
-   "refreshed": "2026-12-27 20:25 IST",
-   "live": {
-    "status": "FT",
-    "minute": 90,
-    "score": "4-0",
-    "updated": "2026-12-27 23:30 IST",
-    "note": "Full time. Pedro Ferreira 43', Fernando 58', Pedro Pacheco 68', Luan Patrick own goal 85'. Sources: Dia de Jogo, O Jogo, A Bola"
-   }
+   "lineups": {}
   },
   {
-   "id": "2026-12-27-anderlecht-stvv",
-   "league": "belgian",
-   "comp": "Belgian Pro League, matchday 17",
-   "home": "Anderlecht",
-   "away": "Sint-Truiden",
-   "kickoff_ist": "2026-12-27 18:00",
+   "id": "2026-12-29-gilvicente-arouca",
+   "league": "primeira",
+   "comp": "Primeira Liga, matchday 16",
+   "home": "Gil Vicente",
+   "away": "Arouca",
+   "kickoff_ist": "2026-12-29 00:15",
    "odds": {
-    "home": 1.9,
-    "draw": 3.8,
+    "home": 2.05,
+    "draw": 3.2,
     "away": 3.5,
-    "where": "bet365 via Wincomparator, 26 Dec"
+    "where": "footballpredictions.ai, 27 Dec"
    },
    "form": {
-    "home": "3rd, 31 pts. Won 5 of the last 6 in all competitions.",
-    "away": "Mid-table. Beat Kortrijk 5-1 last time."
-   },
-   "injuries": {
-    "home": "Biancone out injured (Sporza, 27 Dec); Bentayeb injured; Camara doubtful (Anderlecht Online).",
-    "away": "Bazdar misses out (Sporza, 27 Dec)."
-   },
-   "style": {
-    "home": "Short entry: no shot data gathered.",
-    "away": "Short entry: no shot data gathered."
-   },
-   "attack": "Anderlecht (model xG 2.0 v 1.2).",
-   "crowd": "Model: Anderlecht 55%, but 1-1 the likeliest score.",
-   "sources": [
-    {
-     "name": "Wincomparator",
-     "url": "https://www.wincomparator.com/predictions/anderlecht-st-truidense-8577786/"
-    },
-    {
-     "name": "StatsUltra model",
-     "url": "https://statsultra.com/forecasts/pro-league/"
-    },
-    {
-     "name": "Football Web Pages fixtures",
-     "url": "https://www.footballwebpages.co.uk/20261227"
-    },
-    {
-     "name": "Sporza live (team news)",
-     "url": "https://sporza.be/nl/matches/voetbal/jupiler-pro-league/2026-2027/regulier/16/anderlecht-stvv-live-1330-uur-anderlecht-aast-tegen-stvv-op-vijfde-competitiezege-op-een-rij~1781872388526"
-    },
-    {
-     "name": "Opstellingvandaag",
-     "url": "https://opstellingvandaag.nl/pro-league/anderlecht-stvv-27-12-2026/"
-    },
-    {
-     "name": "ESPN live",
-     "url": "https://www.espn.com/soccer/match/_/gameId/401878901/sint-truidense-anderlecht"
-    }
-   ],
-   "lineups": {
-    "status": "probable",
-    "source": "Opstellingvandaag predicted XIs (26 Dec), adjusted for Sporza's team news on 27 Dec",
-    "note": "Official XIs not found yet at 17:25 IST. Sporza says Biancone is injured (Barry expected in) and Bazdar is out for STVV.",
-    "home": {
-     "formation": "4-4-2",
-     "rows": [
-      [
-       {
-        "name": "26 Coosemans"
-       }
-      ],
-      [
-       {
-        "name": "6 Augustinsson"
-       },
-       {
-        "name": "27 Petrot"
-       },
-       {
-        "name": "Barry"
-       },
-       {
-        "name": "79 Maamar"
-       }
-      ],
-      [
-       {
-        "name": "10 Winkler"
-       },
-       {
-        "name": "19 Aasgaard"
-       },
-       {
-        "name": "29 Stroeykens"
-       },
-       {
-        "name": "18 Ambros"
-       }
-      ],
-      [
-       {
-        "name": "91 Bertaccini"
-       },
-       {
-        "name": "9 Cvetkovic"
-       }
-      ]
-     ]
-    },
-    "away": {
-     "formation": "4-2-3-1",
-     "rows": [
-      [
-       {
-        "name": "16 Kokubo"
-       }
-      ],
-      [
-       {
-        "name": "23 Pupe"
-       },
-       {
-        "name": "4 Takai"
-       },
-       {
-        "name": "5 Taniguchi"
-       },
-       {
-        "name": "60 Vanwesemael"
-       }
-      ],
-      [
-       {
-        "name": "18 Ishiwatari"
-       },
-       {
-        "name": "8 Sissako"
-       }
-      ],
-      [
-       {
-        "name": "10 Sebaoui"
-       },
-       {
-        "name": "99 Shinkawa"
-       },
-       {
-        "name": "11 Mbuku"
-       }
-      ],
-      [
-       {
-        "name": "Striker TBC (Bazdar out)"
-       }
-      ]
-     ]
-    }
-   },
-   "lineups_checked": "2026-12-27 17:25",
-   "refreshed": "2026-12-27 17:25 IST",
-   "live": {
-    "status": "FT",
-    "minute": 90,
-    "score": "2-2",
-    "updated": "2026-12-27 20:25 IST",
-    "note": "Full time. Cvetkovic 13', Mbuku 25', Bertaccini 40', Musliu 84'. Sources: Voetbalkrant, BRUZZ"
-   }
-  },
-  {
-   "id": "2026-12-27-genk-lommel",
-   "league": "belgian",
-   "comp": "Belgian Pro League, matchday 17",
-   "home": "Genk",
-   "away": "Lommel",
-   "kickoff_ist": "2026-12-27 20:30",
-   "odds": {
-    "home": 1.32,
-    "draw": 5.4,
-    "away": 8.0,
-    "where": "BetMGM via Sportsgambler, 25 Dec"
-   },
-   "form": {
-    "home": "L W D L W.",
-    "away": "D L L D D."
-   },
-   "injuries": {
-    "home": "Haroun out (injury), per FotMob.",
-    "away": "Lama, De Grand and Banguera out (injuries), per FotMob."
-   },
-   "style": {
-    "home": "Short entry: no shot data gathered.",
-    "away": "Short entry: no shot data gathered."
-   },
-   "attack": "Genk (model xG 2.2 v 1.1).",
-   "crowd": "Model: Genk 62%, draw 22%. Sportsgambler tips Lommel +1.5 handicap and both teams to score; Lommel unbeaten in 4 away.",
-   "sources": [
-    {
-     "name": "StatsUltra model",
-     "url": "https://statsultra.com/forecasts/pro-league/"
-    },
-    {
-     "name": "Football Web Pages fixtures",
-     "url": "https://www.footballwebpages.co.uk/20261227"
-    },
-    {
-     "name": "Sportsgambler preview",
-     "url": "https://www.sportsgambler.com/betting-tips/football/genk-vs-lommel-prediction-lineups-odds-2026-12-27/"
-    },
-    {
-     "name": "FotMob",
-     "url": "https://www.fotmob.com/matches/lommel-vs-genk/2ax8wc"
-    }
-   ],
-   "lineups": {
-    "status": "probable",
-    "source": "YSScores lineup page shortly before kickoff, 27 Dec",
-    "note": "XIs listed just before kickoff but not confirmed by a second source; positions and shirt numbers not given, so rows are estimated.",
-    "home": {
-     "formation": "4-2-3-1",
-     "rows": [
-      [
-       {
-        "name": "Leysen"
-       }
-      ],
-      [
-       {
-        "name": "Kayembe"
-       },
-       {
-        "name": "Kongolo"
-       },
-       {
-        "name": "Smets"
-       },
-       {
-        "name": "Amaro"
-       }
-      ],
-      [
-       {
-        "name": "Heynen"
-       },
-       {
-        "name": "Tahirovic"
-       }
-      ],
-      [
-       {
-        "name": "Yokoyama"
-       },
-       {
-        "name": "Heymans"
-       },
-       {
-        "name": "Ito"
-       }
-      ],
-      [
-       {
-        "name": "Bibout"
-       }
-      ]
-     ]
-    },
-    "away": {
-     "formation": "4-2-3-1",
-     "rows": [
-      [
-       {
-        "name": "Pieklak"
-       }
-      ],
-      [
-       {
-        "name": "Gooijer"
-       },
-       {
-        "name": "Wouters"
-       },
-       {
-        "name": "Eyoma"
-       },
-       {
-        "name": "Duiven"
-       }
-      ],
-      [
-       {
-        "name": "Nypan"
-       },
-       {
-        "name": "Pelupessy"
-       }
-      ],
-      [
-       {
-        "name": "Appuah"
-       },
-       {
-        "name": "Schoofs"
-       },
-       {
-        "name": "Rommens"
-       }
-      ],
-      [
-       {
-        "name": "Konadu"
-       }
-      ]
-     ]
-    }
-   },
-   "lineups_checked": "2026-12-27 20:25",
-   "refreshed": "2026-12-27 20:25 IST",
-   "live": {
-    "status": "FT",
-    "minute": 90,
-    "score": "0-1",
-    "updated": "2026-12-27 23:30 IST",
-    "note": "Full time. Konadu penalty; three Genk goals ruled out. Sources: Sporza, Voetbalprimeur, Walfoot"
-   }
-  },
-  {
-   "id": "2026-12-27-gent-antwerp",
-   "league": "belgian",
-   "comp": "Belgian Pro League, matchday 17",
-   "home": "Gent",
-   "away": "Royal Antwerp",
-   "kickoff_ist": "2026-12-27 23:00",
-   "odds": {
-    "home": null,
-    "draw": null,
-    "away": null,
-    "where": "not found"
-   },
-   "form": {
-    "home": "W L L D L.",
-    "away": "D D L D W."
-   },
-   "injuries": {
-    "home": "Gent have Van der Heyden and Goore back (Sporza).",
-    "away": "Arthur Vermeeren suspended (Sporza)."
-   },
-   "style": {
-    "home": "Short entry: no shot data gathered.",
-    "away": "Short entry: no shot data gathered."
-   },
-   "attack": "Gent (model xG 2.1 v 1.1).",
-   "crowd": "Model: Gent 58%, draw 23%. Odds not found.",
-   "sources": [
-    {
-     "name": "StatsUltra model",
-     "url": "https://statsultra.com/forecasts/pro-league/"
-    },
-    {
-     "name": "Football Web Pages fixtures",
-     "url": "https://www.footballwebpages.co.uk/20261227"
-    },
-    {
-     "name": "Sporza match page",
-     "url": "https://sporza.be/nl/matches/voetbal/jupiler-pro-league/2026-2027/regulier/16/kaa-gent-antwerp-live-1830-uur-arthur-vermeeren-moet-geschorst-toekijken-bij-antwerp-gent-recupereert-van-der-heyden-en-goore~1781872386111/"
-    }
-   ],
-   "lineups": {},
-   "lineups_checked": "2026-12-27 22:30",
-   "refreshed": "2026-12-27 22:30 IST",
-   "live": {
-    "status": "FT",
-    "minute": 90,
-    "score": "3-0",
-    "updated": "2026-12-28 01:30 IST",
-    "note": "Full time. Vergara 9', Araujo 69', Volckaert 87'; Antwerp's Mejia sent off after VAR review. Sources: Sporza match report, football.com"
-   }
-  },
-  {
-   "id": "2026-12-27-mechelen-zulte",
-   "league": "belgian",
-   "comp": "Belgian Pro League, matchday 17",
-   "home": "Mechelen",
-   "away": "Zulte Waregem",
-   "kickoff_ist": "2026-12-27 23:45",
-   "odds": {
-    "home": null,
-    "draw": null,
-    "away": null,
-    "where": "not found"
-   },
-   "form": {
-    "home": "Lost 4 in a row (L L L L D).",
-    "away": "L D W W D."
+    "home": "6th, 24 pts (7W 3D 5L), goals 15:14. Better away (4W) than at home (3W 2D 3L).",
+    "away": "7th, 23 pts (6W 5D 4L), goals 17:13. No win in the last 5 (3D 2L)."
    },
    "injuries": {
     "home": "Not checked in detail.",
@@ -936,31 +74,69 @@
     "home": "Short entry: no shot data gathered.",
     "away": "Short entry: no shot data gathered."
    },
-   "attack": "Even (model xG 1.4 v 1.5).",
-   "crowd": "Odds-implied (Flashscore): Zulte Waregem 40%, Mechelen 32%. Confirmed lineups not found.",
+   "attack": "Even sides. Five of the last 8 meetings were draws and both scored in 7 of 8.",
+   "crowd": "Total Football Analysis model: Gil Vicente 45%, draw 45%; draw flagged as value. High draw risk, so no pick.",
    "sources": [
     {
-     "name": "StatsUltra model",
-     "url": "https://statsultra.com/forecasts/pro-league/"
+     "name": "Total Football Analysis",
+     "url": "https://totalfootballanalysis.com/predictions/gil-vicente-vs-arouca-1575585"
+    },
+    {
+     "name": "footballpredictions.ai",
+     "url": "https://footballpredictions.ai/football-predictions/gil-vicente-vs-arouca-predictions-tips-28-dec-2026/"
     },
     {
      "name": "Football Web Pages fixtures",
-     "url": "https://www.footballwebpages.co.uk/20261227"
+     "url": "https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/december"
     }
    ],
-   "lineups": {},
-   "lineups_checked": "2026-12-27 23:30",
-   "refreshed": "2026-12-27 23:30 IST",
-   "live": {
-    "status": "FT",
-    "minute": 90,
-    "score": "2-1",
-    "updated": "2026-12-28 02:35 IST",
-    "note": "Full time. Michez 51', Lohunanu-Mbasi 75'; Hemsley Akpa Chukwu 89' for Zulte Waregem. Sources: Sofascore, Flashscore"
-   }
+   "lineups": {}
+  },
+  {
+   "id": "2026-12-29-porto-nacional",
+   "league": "primeira",
+   "comp": "Primeira Liga, matchday 16",
+   "home": "FC Porto",
+   "away": "Nacional",
+   "kickoff_ist": "2026-12-29 02:15",
+   "odds": {
+    "home": 1.1,
+    "draw": 9.0,
+    "away": 29.0,
+    "where": "footballpredictions.ai, 27 Dec"
+   },
+   "form": {
+    "home": "1st, 43 pts (14W 1D 0L), goals 38:12. 4W 1D in the last 5. At home 2.8 scored, 0.8 conceded a game.",
+    "away": "11th, 17 pts (5W 2D 8L), goals 15:25. 3W 1D 1L in the last 5."
+   },
+   "injuries": {
+    "home": "Martim Fernandes and Santiago Gimenez injured (A Bola, 25 Dec).",
+    "away": "Not checked in detail."
+   },
+   "style": {
+    "home": "Best attack in the league, 2.5 goals a game.",
+    "away": "Scores 1 a game away."
+   },
+   "attack": "Porto by a distance; Porto have won 7 of the last 8 meetings.",
+   "crowd": "Everyone backs Porto, but at 1.10 it is below the 1.5 minimum, so no pick.",
+   "sources": [
+    {
+     "name": "footballpredictions.ai",
+     "url": "https://footballpredictions.ai/football-predictions/fc-porto-vs-nacional-predictions-tips-28-dec-2026/"
+    },
+    {
+     "name": "A Bola (team news)",
+     "url": "https://www.abola.pt/noticias/vote-qual-deve-ser-o-onze-do-fc-porto-frente-ao-nacional-2026122515582966208"
+    },
+    {
+     "name": "Football Web Pages fixtures",
+     "url": "https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/december"
+    }
+   ],
+   "lineups": {}
   }
  ],
- "fan_note": "Views are from tipsters, bookmaker previews, Opta and model sites. Reddit, X and YouTube were not read this run.",
+ "fan_note": "Views are from model and tipster sites (Total Football Analysis, footballpredictions.ai) and A Bola. Reddit, X and YouTube were not read this run.",
  "picks": [
   {
    "id": "s-2026-12-16-liverpool",
@@ -1117,6 +293,19 @@
    "status": "won",
    "note": "Chelsea have the third-best attack (30 goals) with Palmer and Joao Pedro back; Coventry concede over 2 a game and lost 0-6 at home to Villa. Chelsea's away defence is weak and Colwill is suspended, so a Coventry goal is likely, but a draw is less so. Odds 4/6, Football365, 26 Dec.",
    "result": "Chelsea won 1-3 (ESPN, Sky Sports)"
+  },
+  {
+   "id": "s-2026-12-28-braga",
+   "kind": "suggestion",
+   "date": "2026-12-28",
+   "match": "Maritimo v SC Braga",
+   "match_id": "2026-12-28-maritimo-braga",
+   "pick": "SC Braga to win",
+   "odds": 1.65,
+   "stake": 100,
+   "status": "pending",
+   "note": "Braga have scored 22 and sit 5th; Maritimo are 17th with 2 wins in 14, have lost 4 of the last 5 and concede about 2 a game. Braga won 6 of the last 8 meetings with no draws. Braga's away form (3 draws in 8) is the main risk. Odds 1.65, footballpredictions.ai, 27 Dec.",
+   "result": ""
   }
  ],
  "log": {
