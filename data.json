@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-28 09:10 IST",
- "prematch_updated": "2026-12-28 09:10 IST",
+ "updated": "2026-12-28 22:25 IST",
+ "prematch_updated": "2026-12-28 22:25 IST",
  "date": "2026-12-28",
  "day_title": "Monday 28 Dec: Primeira Liga",
  "day_note": "Only three games in the covered leagues today, all in Portugal: Maritimo v Braga 11:30 PM IST, Gil Vicente v Arouca 12:15 AM and Porto v Nacional 2:15 AM. The Premier League is back on Tuesday 29 Dec (games kick off from 1:00 AM IST on Wednesday); the other top leagues and the Belgian league are on their winter break. Yesterday's 8 games are all final and in the results. These are short entries; probable lineups were not found and are added about an hour before kickoff.",
@@ -15,17 +15,17 @@
    "kickoff_ist": "2026-12-28 23:30",
    "odds": {
     "home": 5.0,
-    "draw": 3.6,
-    "away": 1.65,
-    "where": "footballpredictions.ai, 27 Dec (Braga 1.68 best price per Total Football Analysis)"
+    "draw": 3.9,
+    "away": 1.7,
+    "where": "Oddslot bookmaker prices, 28 Dec (Braga 1.59 to 1.72); earlier 1.65 at footballpredictions.ai, 27 Dec"
    },
    "form": {
     "home": "17th, 9 pts (2W 3D 9L), goals 14:29. Last 5: D L L L L. Home record 1W 1D 5L.",
     "away": "5th, 24 pts (7W 3D 5L), goals 22:19. Last 5: W L W D W. Away record 2W 3D 3L."
    },
    "injuries": {
-    "home": "No current team news found.",
-    "away": "No current team news found."
+    "home": "Out: Jesus Santiago Perez (knee, since August). Doubts: Ibrahim Alani and Raphael Guzzo. Rodrigo Andrade is back from suspension (Sports Mole).",
+    "away": "Out: Jonas Wind, Sikou Niakate, Gustaf Lagerbielke, Adrian Barisic (injured) and Tommy Marques (Sports Mole). Fran Navarro expected up front."
    },
    "style": {
     "home": "Concedes about 2 a game (29 in 14); scores 1 a game.",
@@ -45,9 +45,165 @@
     {
      "name": "Football Web Pages fixtures",
      "url": "https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/december"
+    },
+    {
+     "name": "Sports Mole (team news)",
+     "url": "https://www.sportsmole.co.uk/football/maritimo/preview/maritimo-vs-braga-prediction-team-news-lineups_611849.html"
+    },
+    {
+     "name": "FotMob (predicted lineups)",
+     "url": "https://www.fotmob.com/matches/maritimo-vs-braga/3gtlwe"
+    },
+    {
+     "name": "Oddslot (odds)",
+     "url": "https://oddslot.com/football/match/primeira-liga/maritimo/sc-braga/28-dec-2026/"
     }
    ],
-   "lineups": {}
+   "lineups": {
+    "status": "probable",
+    "source": "Predicted XIs, FotMob and Sports Mole; official lineups not out yet at 10:25 PM IST",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Gonçalo Tabuaco",
+        "n": 1,
+        "pos": "GK"
+       }
+      ],
+      [
+       {
+        "name": "Tomás Tavares",
+        "n": 15,
+        "pos": "RB"
+       },
+       {
+        "name": "Rafael Fernandes",
+        "n": 4,
+        "pos": "CB"
+       },
+       {
+        "name": "Romain Correia",
+        "n": 44,
+        "pos": "CB"
+       },
+       {
+        "name": "Nilton Varela",
+        "n": 5,
+        "pos": "LB"
+       }
+      ],
+      [
+       {
+        "name": "Vladan Danilović",
+        "n": 18,
+        "pos": "DM"
+       },
+       {
+        "name": "Maxime Domínguez",
+        "n": 8,
+        "pos": "DM"
+       }
+      ],
+      [
+       {
+        "name": "Simo Bouzaidi",
+        "n": 11,
+        "pos": "RW"
+       },
+       {
+        "name": "Martín Tejón",
+        "n": 10,
+        "pos": "AM"
+       },
+       {
+        "name": "Samuel Bamba",
+        "n": 27,
+        "pos": "LW"
+       }
+      ],
+      [
+       {
+        "name": "Adrián Butzke",
+        "n": 17,
+        "pos": "ST"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Bernardo Fontes",
+        "n": 31,
+        "pos": "GK"
+       }
+      ],
+      [
+       {
+        "name": "Víctor Gómez",
+        "n": 2,
+        "pos": "RB"
+       },
+       {
+        "name": "Sergio Barcia",
+        "n": 22,
+        "pos": "CB"
+       },
+       {
+        "name": "Adrian Bajrami",
+        "n": 44,
+        "pos": "CB"
+       },
+       {
+        "name": "Diogo Travassos",
+        "n": 7,
+        "pos": "LB"
+       }
+      ],
+      [
+       {
+        "name": "Jean-Baptiste Gorby",
+        "n": 29,
+        "pos": "DM"
+       },
+       {
+        "name": "João Moutinho",
+        "n": 8,
+        "pos": "DM"
+       }
+      ],
+      [
+       {
+        "name": "Gabri Martínez",
+        "n": 77,
+        "pos": "RW"
+       },
+       {
+        "name": "Ricardo Horta",
+        "n": 21,
+        "pos": "AM"
+       },
+       {
+        "name": "Gabriel Silva",
+        "n": 11,
+        "pos": "LW"
+       }
+      ],
+      [
+       {
+        "name": "Fran Navarro",
+        "n": 9,
+        "pos": "ST"
+       }
+      ]
+     ]
+    }
+   },
+   "lineups_checked": "2026-12-28 22:25 IST"
   },
   {
    "id": "2026-12-29-gilvicente-arouca",
