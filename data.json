@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-28 23:30 IST",
+ "updated": "2026-12-29 00:25 IST",
  "prematch_updated": "2026-12-28 23:30 IST",
  "date": "2026-12-28",
  "day_title": "Monday 28 Dec: Primeira Liga",
@@ -203,7 +203,14 @@
      ]
     }
    },
-   "lineups_checked": "2026-12-28 23:30 IST"
+   "lineups_checked": "2026-12-28 23:30 IST",
+   "live": {
+    "status": "HT",
+    "minute": 45,
+    "score": "0-0",
+    "updated": "2026-12-29 00:25 IST",
+    "source": "365scores, FotMob"
+   }
   },
   {
    "id": "2026-12-29-gilvicente-arouca",
@@ -247,7 +254,7 @@
     }
    ],
    "lineups": {},
-   "lineups_checked": "2026-12-28 23:30 IST: official lineups not found yet"
+   "lineups_checked": "2026-12-29 00:25 IST: kicked off 12:15 AM; official lineups and live score not found yet (only probable XIs online)"
   },
   {
    "id": "2026-12-29-porto-nacional",
