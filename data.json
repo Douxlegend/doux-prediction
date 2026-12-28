@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-28 22:25 IST",
- "prematch_updated": "2026-12-28 22:25 IST",
+ "updated": "2026-12-28 23:30 IST",
+ "prematch_updated": "2026-12-28 23:30 IST",
  "date": "2026-12-28",
  "day_title": "Monday 28 Dec: Primeira Liga",
  "day_note": "Only three games in the covered leagues today, all in Portugal: Maritimo v Braga 11:30 PM IST, Gil Vicente v Arouca 12:15 AM and Porto v Nacional 2:15 AM. The Premier League is back on Tuesday 29 Dec (games kick off from 1:00 AM IST on Wednesday); the other top leagues and the Belgian league are on their winter break. Yesterday's 8 games are all final and in the results. These are short entries; probable lineups were not found and are added about an hour before kickoff.",
@@ -17,15 +17,15 @@
     "home": 5.0,
     "draw": 3.9,
     "away": 1.7,
-    "where": "Oddslot bookmaker prices, 28 Dec (Braga 1.59 to 1.72); earlier 1.65 at footballpredictions.ai, 27 Dec"
+    "where": "Oddslot bookmaker prices, 28 Dec (Braga 1.59 to 1.72); earlier 1.65 at footballpredictions.ai, 27 Dec; Betfair Exchange best prices 28 Dec morning: 5.70 / 4.00 / 1.72 (OddAlerts)"
    },
    "form": {
     "home": "17th, 9 pts (2W 3D 9L), goals 14:29. Last 5: D L L L L. Home record 1W 1D 5L.",
     "away": "5th, 24 pts (7W 3D 5L), goals 22:19. Last 5: W L W D W. Away record 2W 3D 3L."
    },
    "injuries": {
-    "home": "Out: Jesus Santiago Perez (knee, since August). Doubts: Ibrahim Alani and Raphael Guzzo. Rodrigo Andrade is back from suspension (Sports Mole).",
-    "away": "Out: Jonas Wind, Sikou Niakate, Gustaf Lagerbielke, Adrian Barisic (injured) and Tommy Marques (Sports Mole). Fran Navarro expected up front."
+    "home": "Out: Jesus Santiago Perez (knee, since August). Doubts: Ibrahim Alani and Raphael Guzzo. Rodrigo Andrade is back from suspension (Sports Mole). Starts with Igor Julião and Paulo Henrique at full back (Tomás Tavares and Nilton Varela on the bench or out).",
+    "away": "Out: Jonas Wind, Sikou Niakate, Gustaf Lagerbielke, Adrian Barisic (injured) and Tommy Marques (Sports Mole). Pau Víctor starts up front in place of Fran Navarro (ysscores, 365scores)."
    },
    "style": {
     "home": "Concedes about 2 a game (29 in 14); scores 1 a game.",
@@ -60,8 +60,8 @@
     }
    ],
    "lineups": {
-    "status": "probable",
-    "source": "Predicted XIs, FotMob and Sports Mole; official lineups not out yet at 10:25 PM IST",
+    "status": "confirmed",
+    "source": "Starting XIs from ysscores and 365scores, Marítimo XI also DNoticias (28 Dec, 11:30 PM IST)",
     "home": {
      "formation": "4-2-3-1",
      "rows": [
@@ -74,8 +74,8 @@
       ],
       [
        {
-        "name": "Tomás Tavares",
-        "n": 15,
+        "name": "Igor Julião",
+        "n": 2,
         "pos": "RB"
        },
        {
@@ -89,8 +89,8 @@
         "pos": "CB"
        },
        {
-        "name": "Nilton Varela",
-        "n": 5,
+        "name": "Paulo Henrique",
+        "n": 23,
         "pos": "LB"
        }
       ],
@@ -195,15 +195,15 @@
       ],
       [
        {
-        "name": "Fran Navarro",
-        "n": 9,
+        "name": "Pau Víctor",
+        "n": 10,
         "pos": "ST"
        }
       ]
      ]
     }
    },
-   "lineups_checked": "2026-12-28 22:25 IST"
+   "lineups_checked": "2026-12-28 23:30 IST"
   },
   {
    "id": "2026-12-29-gilvicente-arouca",
@@ -246,7 +246,8 @@
      "url": "https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/december"
     }
    ],
-   "lineups": {}
+   "lineups": {},
+   "lineups_checked": "2026-12-28 23:30 IST: official lineups not found yet"
   },
   {
    "id": "2026-12-29-porto-nacional",
