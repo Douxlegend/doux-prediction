@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-29 00:25 IST",
- "prematch_updated": "2026-12-28 23:30 IST",
+ "updated": "2026-12-29 01:25 IST",
+ "prematch_updated": "2026-12-29 01:25 IST",
  "date": "2026-12-28",
  "day_title": "Monday 28 Dec: Primeira Liga",
  "day_note": "Only three games in the covered leagues today, all in Portugal: Maritimo v Braga 11:30 PM IST, Gil Vicente v Arouca 12:15 AM and Porto v Nacional 2:15 AM. The Premier League is back on Tuesday 29 Dec (games kick off from 1:00 AM IST on Wednesday); the other top leagues and the Belgian league are on their winter break. Yesterday's 8 games are all final and in the results. These are short entries; probable lineups were not found and are added about an hour before kickoff.",
@@ -205,11 +205,11 @@
    },
    "lineups_checked": "2026-12-28 23:30 IST",
    "live": {
-    "status": "HT",
-    "minute": 45,
-    "score": "0-0",
-    "updated": "2026-12-29 00:25 IST",
-    "source": "365scores, FotMob"
+    "status": "LIVE",
+    "minute": 74,
+    "score": "0-2",
+    "updated": "2026-12-29 01:25 IST",
+    "source": "ESPN (74'), Flashscore; Braga goals early in the 2nd half. Final score not confirmed yet"
    }
   },
   {
@@ -253,8 +253,136 @@
      "url": "https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/december"
     }
    ],
-   "lineups": {},
-   "lineups_checked": "2026-12-29 00:25 IST: kicked off 12:15 AM; official lineups and live score not found yet (only probable XIs online)"
+   "lineups": {
+    "status": "confirmed",
+    "source": "A Bola live blog (official XIs, 28 Dec); shirt numbers not given",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Lucão",
+        "pos": "GK"
+       }
+      ],
+      [
+       {
+        "name": "José Silva",
+        "pos": "RB"
+       },
+       {
+        "name": "Ricardo Esgaio",
+        "pos": "CB"
+       },
+       {
+        "name": "Buatu",
+        "pos": "CB"
+       },
+       {
+        "name": "David Moreira",
+        "pos": "LB"
+       }
+      ],
+      [
+       {
+        "name": "Zé Carlos",
+        "pos": "DM"
+       },
+       {
+        "name": "Andreas Lausen",
+        "pos": "DM"
+       }
+      ],
+      [
+       {
+        "name": "Murilo",
+        "pos": "RW"
+       },
+       {
+        "name": "Santi García",
+        "pos": "AM"
+       },
+       {
+        "name": "Agustín",
+        "pos": "LW"
+       }
+      ],
+      [
+       {
+        "name": "Walace França",
+        "pos": "ST"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Ignacio de Arruabarrena",
+        "pos": "GK"
+       }
+      ],
+      [
+       {
+        "name": "Leo Shahar",
+        "pos": "RB"
+       },
+       {
+        "name": "Javi Sánchez",
+        "pos": "CB"
+       },
+       {
+        "name": "José Fontán",
+        "pos": "CB"
+       },
+       {
+        "name": "Orest Lebedenko",
+        "pos": "LB"
+       }
+      ],
+      [
+       {
+        "name": "Taichi Fukui",
+        "pos": "DM"
+       },
+       {
+        "name": "Espen van Ee",
+        "pos": "DM"
+       }
+      ],
+      [
+       {
+        "name": "Alfonso Trezza",
+        "pos": "RW"
+       },
+       {
+        "name": "Lee Hyun-ju",
+        "pos": "AM"
+       },
+       {
+        "name": "Nais Djouahra",
+        "pos": "LW"
+       }
+      ],
+      [
+       {
+        "name": "Barbero",
+        "pos": "ST"
+       }
+      ]
+     ]
+    }
+   },
+   "lineups_checked": "2026-12-29 01:25 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": 46,
+    "score": "1-1",
+    "updated": "2026-12-29 01:25 IST",
+    "source": "Sofascore (HT 1-1: Trezza 13', Lausen 29'); ESPN showed Trezza 13'"
+   }
   },
   {
    "id": "2026-12-29-porto-nacional",
@@ -274,8 +402,8 @@
     "away": "11th, 17 pts (5W 2D 8L), goals 15:25. 3W 1D 1L in the last 5."
    },
    "injuries": {
-    "home": "Martim Fernandes and Santiago Gimenez injured (A Bola, 25 Dec).",
-    "away": "Not checked in detail."
+    "home": "Martim Fernandes and Santiago Gimenez injured (A Bola, 25 Dec). Same XI as the 4-3 win at Famalicão; Bednarek starts one booking from a ban (Mais Futebol).",
+    "away": "Two changes from the 1-1 v Moreirense: José Gomes and Miguel Baeza in for William Kokolo and Matchoi Djaló (Mais Futebol)."
    },
    "style": {
     "home": "Best attack in the league, 2.5 goals a game.",
@@ -297,7 +425,150 @@
      "url": "https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/december"
     }
    ],
-   "lineups": {}
+   "lineups": {
+    "status": "confirmed",
+    "source": "Official XIs via Mais Futebol, Bola na Rede; shirt numbers VAVEL (28 Dec, about 1:15 AM IST)",
+    "home": {
+     "formation": "4-3-3",
+     "rows": [
+      [
+       {
+        "name": "Diogo Costa",
+        "pos": "GK",
+        "n": 99
+       }
+      ],
+      [
+       {
+        "name": "Alberto Costa",
+        "pos": "RB",
+        "n": 20
+       },
+       {
+        "name": "Jan Bednarek",
+        "pos": "CB",
+        "n": 5
+       },
+       {
+        "name": "Jakub Kiwior",
+        "pos": "CB",
+        "n": 4
+       },
+       {
+        "name": "Zaidu Sanusi",
+        "pos": "LB",
+        "n": 12
+       }
+      ],
+      [
+       {
+        "name": "Victor Froholdt",
+        "pos": "CM",
+        "n": 8
+       },
+       {
+        "name": "Pablo Rosario",
+        "pos": "DM",
+        "n": 13
+       },
+       {
+        "name": "Gabri Veiga",
+        "pos": "CM",
+        "n": 10
+       }
+      ],
+      [
+       {
+        "name": "Pepê",
+        "pos": "RW",
+        "n": 11
+       },
+       {
+        "name": "Samu Aghehowa",
+        "pos": "ST",
+        "n": 9
+       },
+       {
+        "name": "Borja Sainz",
+        "pos": "LW",
+        "n": 17
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-1-4-1",
+     "rows": [
+      [
+       {
+        "name": "Renato Marin",
+        "pos": "GK",
+        "n": 1
+       }
+      ],
+      [
+       {
+        "name": "Deivison",
+        "pos": "RB",
+        "n": 88
+       },
+       {
+        "name": "Chico Gonçalves",
+        "pos": "CB",
+        "n": 33
+       },
+       {
+        "name": "Zé Vitor",
+        "pos": "CB",
+        "n": 38
+       },
+       {
+        "name": "José Gomes",
+        "pos": "LB",
+        "n": 5
+       }
+      ],
+      [
+       {
+        "name": "Matheus Dias",
+        "pos": "DM",
+        "n": 6
+       }
+      ],
+      [
+       {
+        "name": "Song Min-kyu",
+        "pos": "RW",
+        "n": 12
+       },
+       {
+        "name": "Chiheb Labidi",
+        "pos": "CM",
+        "n": 15
+       },
+       {
+        "name": "Miguel Baeza",
+        "pos": "CM",
+        "n": 8
+       },
+       {
+        "name": "Markus Jensen",
+        "pos": "LW",
+        "n": 7
+       }
+      ],
+      [
+       {
+        "name": "Njoya Abdel",
+        "pos": "ST",
+        "n": 29
+       }
+      ]
+     ]
+    }
+   },
+   "lineups_checked": "2026-12-29 01:25 IST",
+   "refreshed": "2026-12-29 01:25 IST"
   }
  ],
  "fan_note": "Views are from model and tipster sites (Total Football Analysis, footballpredictions.ai) and A Bola. Reddit, X and YouTube were not read this run.",
