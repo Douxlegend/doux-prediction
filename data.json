@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-29 02:30 IST",
+ "updated": "2026-12-29 03:25 IST",
  "prematch_updated": "2026-12-29 01:25 IST",
  "date": "2026-12-28",
  "day_title": "Monday 28 Dec: Primeira Liga",
@@ -568,7 +568,14 @@
     }
    },
    "lineups_checked": "2026-12-29 01:25 IST",
-   "refreshed": "2026-12-29 01:25 IST"
+   "refreshed": "2026-12-29 01:25 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": 46,
+    "score": "2-1",
+    "updated": "2026-12-29 03:25 IST",
+    "source": "Mais Futebol, Observador (2-1 at half-time): Samu 12', Njoya 20', Borja Sainz 33'"
+   }
   }
  ],
  "fan_note": "Views are from model and tipster sites (Total Football Analysis, footballpredictions.ai) and A Bola. Reddit, X and YouTube were not read this run.",
