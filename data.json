@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-29 23:25 IST",
- "prematch_updated": "2026-12-29 23:25 IST",
+ "updated": "2026-12-30 00:35 IST",
+ "prematch_updated": "2026-12-30 00:35 IST",
  "date": "2026-12-29",
  "day_title": "Tuesday 29 Dec: Premier League and the Lisbon derby",
  "day_note": "Five games in the next 24 hours, all late tonight IST: Casa Pia v Famalicao 12:15 AM, Hull v Leeds and Tottenham v Brighton 1:00 AM, Everton v Man City 1:45 AM, and Benfica v Sporting 2:15 AM (all on Wednesday 30 Dec, IST). La Liga, Serie A, the Bundesliga, Ligue 1, the Eredivisie and the Belgian league are on their winter break. Yesterday's three Portuguese games are final and in the results. Lineups are probable ones from previews; confirmed XIs are added about an hour before kickoff.",
@@ -211,8 +211,8 @@
     "away": "6th, 27 pts (7W 6D 4L), goals 22:14. Last 5: L W D W L (lost 2-0 at Villa on 26 Dec)."
    },
    "injuries": {
-    "home": "Out: Iroegbunam, Matazo, McBurnie (top scorer), Morita, Targett, Stroud, Coyle. Doubt: Giles (Squawka).",
-    "away": "Out: Aaronson, Mateo Joseph (injured), Ampadu (suspended). Doubts: Gudmundsson, Stach (Squawka)."
+    "home": "Out: Iroegbunam, Matazo, McBurnie (top scorer), Morita, Targett, Stroud, Coyle. Doubt: Giles (Squawka). Confirmed XI: three changes from the Liverpool draw (Gelhardt, Giles, McNair in for Norton-Cuffy, Mendy, Gourna-Douath).",
+    "away": "Out: Aaronson, Mateo Joseph (injured), Ampadu (suspended). Doubts: Gudmundsson, Stach (Squawka). Confirmed XI: three changes from the Villa defeat (Okafor, Ampadu, Rodon in for Wilson, Gruev, Bard)."
    },
    "style": {
     "home": "Draws a lot (7 of 17). Belloumi 4 goals from 40 shots.",
@@ -235,61 +235,72 @@
     }
    ],
    "lineups": {
-    "status": "probable",
-    "source": "Squawka predicted XIs, 28 Dec",
+    "status": "confirmed",
+    "source": "Official XIs: bet365 News and VAVEL (formations, shirt numbers), checked 12:35 AM IST 30 Dec.",
     "home": {
      "formation": "4-3-3",
      "rows": [
       [
        {
         "name": "Tzolakis",
-        "pos": "GK"
+        "pos": "GK",
+        "n": 19
        }
       ],
       [
        {
-        "name": "Mendy",
-        "pos": "RB"
-       },
-       {
-        "name": "Egan",
-        "pos": "CB"
+        "name": "McNair",
+        "pos": "RB",
+        "n": 17
        },
        {
         "name": "Ajayi",
-        "pos": "CB"
+        "pos": "CB",
+        "n": 6
        },
        {
-        "name": "Norton-Cuffy",
-        "pos": "LB"
+        "name": "Egan",
+        "pos": "CB",
+        "n": 15
+       },
+       {
+        "name": "Giles",
+        "pos": "LB",
+        "n": 3
        }
       ],
       [
-       {
-        "name": "Slater",
-        "pos": "CM"
-       },
-       {
-        "name": "Gourna-Douath",
-        "pos": "CM"
-       },
        {
         "name": "Crooks",
-        "pos": "CM"
-       }
-      ],
-      [
-       {
-        "name": "S. Thomas",
-        "pos": "RW"
+        "pos": "CM",
+        "n": 25
        },
        {
-        "name": "Ansah",
-        "pos": "ST"
+        "name": "Slater",
+        "pos": "CM",
+        "n": 27
        },
        {
         "name": "Belloumi",
-        "pos": "LW"
+        "pos": "CM",
+        "n": 10
+       }
+      ],
+      [
+       {
+        "name": "Sorba Thomas",
+        "pos": "RW",
+        "n": 7
+       },
+       {
+        "name": "Ansah",
+        "pos": "ST",
+        "n": 28
+       },
+       {
+        "name": "Gelhardt",
+        "pos": "LW",
+        "n": 11
        }
       ]
      ]
@@ -300,60 +311,72 @@
       [
        {
         "name": "Trafford",
-        "pos": "GK"
+        "pos": "GK",
+        "n": 1
        }
       ],
       [
        {
-        "name": "Muharemovic",
-        "pos": "CB"
+        "name": "Rodon",
+        "pos": "CB",
+        "n": 6
        },
        {
         "name": "Elvedi",
-        "pos": "CB"
+        "pos": "CB",
+        "n": 30
        },
        {
-        "name": "Justin",
-        "pos": "CB"
+        "name": "Muharemovic",
+        "pos": "CB",
+        "n": 5
        }
       ],
       [
        {
-        "name": "Bard",
-        "pos": "RWB"
+        "name": "Bogle",
+        "pos": "RWB",
+        "n": 2
+       },
+       {
+        "name": "Ampadu",
+        "pos": "CM",
+        "n": 4
        },
        {
         "name": "Tanaka",
-        "pos": "CM"
+        "pos": "CM",
+        "n": 22
        },
        {
-        "name": "Gruev",
-        "pos": "CM"
-       },
-       {
-        "name": "Bogle",
-        "pos": "LWB"
+        "name": "Justin",
+        "pos": "LWB",
+        "n": 24
        }
       ],
       [
        {
-        "name": "H. Wilson",
-        "pos": "AM"
+        "name": "Longstaff",
+        "pos": "AM",
+        "n": 8
        },
        {
-        "name": "Longstaff",
-        "pos": "AM"
+        "name": "Okafor",
+        "pos": "AM",
+        "n": 19
        }
       ],
       [
        {
         "name": "Calvert-Lewin",
-        "pos": "ST"
+        "pos": "ST",
+        "n": 9
        }
       ]
      ]
     }
-   }
+   },
+   "refreshed": "2026-12-30 00:35 IST"
   },
   {
    "id": "2026-12-29-spurs-brighton",
@@ -373,8 +396,8 @@
     "away": "2nd/3rd, 33 pts, goals 36:11, best defence. Last 5: D D W W W (4-0 at Fulham, 4-0 v Ipswich)."
    },
    "injuries": {
-    "home": "Out: Xavi Simons, Odobert, Savio, Adarabioyo, Mudryk (Squawka).",
-    "away": "Out: Yalcouye, Dunk, Ferguson, Mitoma, Yohanna. Doubt: Tzimas (Squawka)."
+    "home": "Out: Xavi Simons, Odobert, Savio, Adarabioyo, Mudryk, Dubravka (101 Great Goals). Six changes from Boxing Day: Maddison, Solanke, Udogie and Williams-Barnett on the bench; Marmoush back and starts up front (tottenhamhotspur.com).",
+    "away": "Out: Yalcouye, Dunk, Ferguson, Mitoma, Yohanna (Squawka; Mitoma a few weeks away). Confirmed XI as expected except Hadjam in for Boscagli."
    },
    "style": {
     "home": "xG 1.5 for, 1.2 against; 10 shots for, 9 against a game (KickOff).",
@@ -397,8 +420,8 @@
     }
    ],
    "lineups": {
-    "status": "probable",
-    "source": "Squawka predicted XIs, 28 Dec",
+    "status": "confirmed",
+    "source": "Official XIs: tottenhamhotspur.com, 101 Great Goals and WhoScored (formations), checked 12:35 AM IST 30 Dec. Shirt numbers not listed by these sources.",
     "home": {
      "formation": "4-2-3-1",
      "rows": [
@@ -422,37 +445,37 @@
         "pos": "CB"
        },
        {
-        "name": "Udogie",
+        "name": "Robertson",
         "pos": "LB"
        }
       ],
       [
        {
-        "name": "Mateus Fernandes",
+        "name": "Gallagher",
         "pos": "DM"
        },
        {
-        "name": "Tonali",
+        "name": "Mateus Fernandes",
         "pos": "DM"
        }
       ],
       [
        {
-        "name": "Williams-Barnett",
+        "name": "Gray",
         "pos": "RW"
        },
        {
-        "name": "Maddison",
+        "name": "Bergvall",
         "pos": "AM"
        },
        {
-        "name": "Kudus",
+        "name": "Tel",
         "pos": "LW"
        }
       ],
       [
        {
-        "name": "Solanke",
+        "name": "Marmoush",
         "pos": "ST"
        }
       ]
@@ -469,7 +492,7 @@
       ],
       [
        {
-        "name": "Boscagli",
+        "name": "Kadioglu",
         "pos": "RB"
        },
        {
@@ -481,7 +504,7 @@
         "pos": "CB"
        },
        {
-        "name": "Kadioglu",
+        "name": "Hadjam",
         "pos": "LB"
        }
       ],
@@ -517,7 +540,8 @@
       ]
      ]
     }
-   }
+   },
+   "refreshed": "2026-12-30 00:35 IST"
   },
   {
    "id": "2026-12-29-everton-mancity",
