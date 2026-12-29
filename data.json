@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-30 01:25 IST",
+ "updated": "2026-12-30 02:28 IST",
  "prematch_updated": "2026-12-30 01:25 IST",
  "date": "2026-12-29",
  "day_title": "Tuesday 29 Dec: Premier League and the Lisbon derby",
@@ -191,7 +191,14 @@
      ]
     }
    },
-   "refreshed": "2026-12-29 23:25 IST"
+   "refreshed": "2026-12-29 23:25 IST",
+   "live": {
+    "status": "FT",
+    "minute": "90+",
+    "score": "2-2",
+    "updated": "2026-12-30 02:28 IST",
+    "note": "Aranda 4', M. Salah 27' (Casa Pia), Koutsias 53' pen, Pauwels 90+5' (Casa Pia). Sources: Dia de Jogo, SpaceMoney"
+   }
   },
   {
    "id": "2026-12-29-hull-leeds",
@@ -376,7 +383,14 @@
      ]
     }
    },
-   "refreshed": "2026-12-30 00:35 IST"
+   "refreshed": "2026-12-30 00:35 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": "",
+    "score": "0-3",
+    "updated": "2026-12-30 02:28 IST",
+    "note": "Leeds: Calvert-Lewin 5' pen, Justin 37', Elvedi 40' (ESPN, VAVEL). Second half; minute not confirmed."
+   }
   },
   {
    "id": "2026-12-29-spurs-brighton",
@@ -545,9 +559,9 @@
    "live": {
     "status": "LIVE",
     "minute": "",
-    "score": "1-0",
-    "updated": "2026-12-30 01:25 IST",
-    "note": "Marmoush early goal for Spurs (TNT Sports, VAVEL headlines); minute not confirmed."
+    "score": "1-1",
+    "updated": "2026-12-30 02:28 IST",
+    "note": "Marmoush 4' (Spurs), Kostoulas 33' (Brighton) (ESPN, VAVEL). Second half; minute not confirmed."
    }
   },
   {
@@ -709,7 +723,14 @@
      ]
     }
    },
-   "refreshed": "2026-12-30 01:25 IST"
+   "refreshed": "2026-12-30 01:25 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": "",
+    "score": "0-0",
+    "updated": "2026-12-30 02:28 IST",
+    "note": "No goals reported yet (ESPN, VAVEL); minute not confirmed."
+   }
   },
   {
    "id": "2026-12-29-benfica-sporting",
@@ -819,7 +840,14 @@
      ]
     }
    },
-   "refreshed": "2026-12-30 01:25 IST"
+   "refreshed": "2026-12-30 01:25 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": "",
+    "score": "0-0",
+    "updated": "2026-12-30 02:28 IST",
+    "note": "Kicked off 2:15 AM IST; early stages, no goals reported."
+   }
   }
  ],
  "fan_note": "Views are from Squawka, KickOff, Oddslot, footballpredictions.ai and Portuguese press (DNoticias, Noticias ao Minuto). Reddit, X and YouTube were not read this run.",
@@ -2344,6 +2372,15 @@
    "score": "3-1",
    "status": "FT",
    "note": "First half Samu 12', Njoya 20' (Nacional), Borja Sainz 33'; one more Porto goal after the break. Sources: Renascença, 112.ua, Flashscore"
+  },
+  "2026-12-29-casapia-famalicao": {
+   "home": "Casa Pia",
+   "away": "Famalicao",
+   "comp": "Primeira Liga, matchday 16",
+   "date": "2026-12-29",
+   "score": "2-2",
+   "status": "FT",
+   "note": "Aranda 4', M. Salah 27', Koutsias 53' pen, Pauwels 90+5'. Sources: Dia de Jogo, SpaceMoney"
   }
  }
 }
