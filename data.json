@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-29 09:00 IST",
- "prematch_updated": "2026-12-29 09:00 IST",
+ "updated": "2026-12-29 23:25 IST",
+ "prematch_updated": "2026-12-29 23:25 IST",
  "date": "2026-12-29",
  "day_title": "Tuesday 29 Dec: Premier League and the Lisbon derby",
  "day_note": "Five games in the next 24 hours, all late tonight IST: Casa Pia v Famalicao 12:15 AM, Hull v Leeds and Tottenham v Brighton 1:00 AM, Everton v Man City 1:45 AM, and Benfica v Sporting 2:15 AM (all on Wednesday 30 Dec, IST). La Liga, Serie A, the Bundesliga, Ligue 1, the Eredivisie and the Belgian league are on their winter break. Yesterday's three Portuguese games are final and in the results. Lineups are probable ones from previews; confirmed XIs are added about an hour before kickoff.",
@@ -24,8 +24,8 @@
     "away": "10th, 17 pts from 15. Last 5: 2W 1D 2L, goals 9:11 (incl. 3-4 v Porto)."
    },
    "injuries": {
-    "home": "Not checked in detail.",
-    "away": "Not checked in detail."
+    "home": "No absences listed (FotMob, YSScores). Coach Filipe Coelho said Patrick Sequeira stays in goal.",
+    "away": "Out: Finn van Breemen (ankle), Leny Meyer (hip) (FotMob, YSScores); Mamageishvili also listed out (SportsGambler)."
    },
    "style": {
     "home": "Short entry: no shot data gathered.",
@@ -41,12 +41,157 @@
     {
      "name": "Football Web Pages fixtures",
      "url": "https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/december"
+    },
+    {
+     "name": "FotMob",
+     "url": "https://www.fotmob.com/matches/famalicao-vs-casa-pia-ac/akb3nvd"
     }
    ],
    "lineups": {
-    "status": "not_available",
-    "source": "No probable XIs gathered; added about an hour before kickoff."
-   }
+    "status": "probable",
+    "source": "FotMob and YSScores predicted XIs, checked 11:20 PM IST 29 Dec; official XIs not yet published",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Patrick Sequeira",
+        "pos": "GK",
+        "n": 1
+       }
+      ],
+      [
+       {
+        "name": "Geraldes",
+        "pos": "RB",
+        "n": 18
+       },
+       {
+        "name": "Khaly",
+        "pos": "CB",
+        "n": 3
+       },
+       {
+        "name": "David Sousa",
+        "pos": "CB",
+        "n": 43
+       },
+       {
+        "name": "Pedro Silva Rosas",
+        "pos": "LB",
+        "n": 75
+       }
+      ],
+      [
+       {
+        "name": "Selvi Clua",
+        "pos": "DM",
+        "n": 16
+       },
+       {
+        "name": "Ofori",
+        "pos": "DM",
+        "n": 80
+       }
+      ],
+      [
+       {
+        "name": "Livolant",
+        "pos": "RW",
+        "n": 29
+       },
+       {
+        "name": "Joao Rego",
+        "pos": "AM",
+        "n": 70
+       },
+       {
+        "name": "El Boukammiri",
+        "pos": "LW",
+        "n": 11
+       }
+      ],
+      [
+       {
+        "name": "Cassiano",
+        "pos": "ST",
+        "n": 90
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Carevic",
+        "pos": "GK",
+        "n": 25
+       }
+      ],
+      [
+       {
+        "name": "Rodrigo Pinheiro",
+        "pos": "RB",
+        "n": 17
+       },
+       {
+        "name": "Rofino",
+        "pos": "CB",
+        "n": 15
+       },
+       {
+        "name": "Realpe",
+        "pos": "CB",
+        "n": 3
+       },
+       {
+        "name": "Bondo",
+        "pos": "LB",
+        "n": 28
+       }
+      ],
+      [
+       {
+        "name": "van de Looi",
+        "pos": "DM",
+        "n": 6
+       },
+       {
+        "name": "De Amorim",
+        "pos": "DM",
+        "n": 14
+       }
+      ],
+      [
+       {
+        "name": "Gil Dias",
+        "pos": "RW",
+        "n": 23
+       },
+       {
+        "name": "Pedro Santos",
+        "pos": "AM",
+        "n": 10
+       },
+       {
+        "name": "Aranda",
+        "pos": "LW",
+        "n": 11
+       }
+      ],
+      [
+       {
+        "name": "Koutsias",
+        "pos": "ST",
+        "n": 70
+       }
+      ]
+     ]
+    }
+   },
+   "refreshed": "2026-12-29 23:25 IST"
   },
   {
    "id": "2026-12-29-hull-leeds",
