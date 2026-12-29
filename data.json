@@ -1,233 +1,27 @@
 {
  "schema": 1,
- "updated": "2026-12-29 03:25 IST",
- "prematch_updated": "2026-12-29 01:25 IST",
- "date": "2026-12-28",
- "day_title": "Monday 28 Dec: Primeira Liga",
- "day_note": "Only three games in the covered leagues today, all in Portugal: Maritimo v Braga 11:30 PM IST, Gil Vicente v Arouca 12:15 AM and Porto v Nacional 2:15 AM. The Premier League is back on Tuesday 29 Dec (games kick off from 1:00 AM IST on Wednesday); the other top leagues and the Belgian league are on their winter break. Yesterday's 8 games are all final and in the results. These are short entries; probable lineups were not found and are added about an hour before kickoff.",
+ "updated": "2026-12-29 09:00 IST",
+ "prematch_updated": "2026-12-29 09:00 IST",
+ "date": "2026-12-29",
+ "day_title": "Tuesday 29 Dec: Premier League and the Lisbon derby",
+ "day_note": "Five games in the next 24 hours, all late tonight IST: Casa Pia v Famalicao 12:15 AM, Hull v Leeds and Tottenham v Brighton 1:00 AM, Everton v Man City 1:45 AM, and Benfica v Sporting 2:15 AM (all on Wednesday 30 Dec, IST). La Liga, Serie A, the Bundesliga, Ligue 1, the Eredivisie and the Belgian league are on their winter break. Yesterday's three Portuguese games are final and in the results. Lineups are probable ones from previews; confirmed XIs are added about an hour before kickoff.",
  "matches": [
   {
-   "id": "2026-12-28-maritimo-braga",
+   "id": "2026-12-29-casapia-famalicao",
    "league": "primeira",
    "comp": "Primeira Liga, matchday 16",
-   "home": "Maritimo",
-   "away": "SC Braga",
-   "kickoff_ist": "2026-12-28 23:30",
+   "home": "Casa Pia",
+   "away": "Famalicao",
+   "kickoff_ist": "2026-12-30 00:15",
    "odds": {
-    "home": 5.0,
-    "draw": 3.9,
-    "away": 1.7,
-    "where": "Oddslot bookmaker prices, 28 Dec (Braga 1.59 to 1.72); earlier 1.65 at footballpredictions.ai, 27 Dec; Betfair Exchange best prices 28 Dec morning: 5.70 / 4.00 / 1.72 (OddAlerts)"
+    "home": 2.9,
+    "draw": 3.25,
+    "away": 2.25,
+    "where": "footballpredictions.ai, 28 Dec"
    },
    "form": {
-    "home": "17th, 9 pts (2W 3D 9L), goals 14:29. Last 5: D L L L L. Home record 1W 1D 5L.",
-    "away": "5th, 24 pts (7W 3D 5L), goals 22:19. Last 5: W L W D W. Away record 2W 3D 3L."
-   },
-   "injuries": {
-    "home": "Out: Jesus Santiago Perez (knee, since August). Doubts: Ibrahim Alani and Raphael Guzzo. Rodrigo Andrade is back from suspension (Sports Mole). Starts with Igor Julião and Paulo Henrique at full back (Tomás Tavares and Nilton Varela on the bench or out).",
-    "away": "Out: Jonas Wind, Sikou Niakate, Gustaf Lagerbielke, Adrian Barisic (injured) and Tommy Marques (Sports Mole). Pau Víctor starts up front in place of Fran Navarro (ysscores, 365scores)."
-   },
-   "style": {
-    "home": "Concedes about 2 a game (29 in 14); scores 1 a game.",
-    "away": "Scored 12 in the last 5 but conceded 10; open games. No xG figure found."
-   },
-   "attack": "Braga: much stronger attack and Maritimo leak goals. Braga's away form is patchy (3 draws in 8), so a draw is the main risk.",
-   "crowd": "footballpredictions.ai and Total Football Analysis both lean Braga (TFA 'best bet' Braga to win); TFA's own model gives a 45% draw chance. Head-to-head: Braga won 6 of the last 8, no draws.",
-   "sources": [
-    {
-     "name": "Total Football Analysis",
-     "url": "https://totalfootballanalysis.com/predictions/maritimo-vs-sc-braga-1575586"
-    },
-    {
-     "name": "footballpredictions.ai",
-     "url": "https://footballpredictions.ai/football-predictions/maritimo-vs-sc-braga-predictions-tips-28-dec-2026/"
-    },
-    {
-     "name": "Football Web Pages fixtures",
-     "url": "https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/december"
-    },
-    {
-     "name": "Sports Mole (team news)",
-     "url": "https://www.sportsmole.co.uk/football/maritimo/preview/maritimo-vs-braga-prediction-team-news-lineups_611849.html"
-    },
-    {
-     "name": "FotMob (predicted lineups)",
-     "url": "https://www.fotmob.com/matches/maritimo-vs-braga/3gtlwe"
-    },
-    {
-     "name": "Oddslot (odds)",
-     "url": "https://oddslot.com/football/match/primeira-liga/maritimo/sc-braga/28-dec-2026/"
-    }
-   ],
-   "lineups": {
-    "status": "confirmed",
-    "source": "Starting XIs from ysscores and 365scores, Marítimo XI also DNoticias (28 Dec, 11:30 PM IST)",
-    "home": {
-     "formation": "4-2-3-1",
-     "rows": [
-      [
-       {
-        "name": "Gonçalo Tabuaco",
-        "n": 1,
-        "pos": "GK"
-       }
-      ],
-      [
-       {
-        "name": "Igor Julião",
-        "n": 2,
-        "pos": "RB"
-       },
-       {
-        "name": "Rafael Fernandes",
-        "n": 4,
-        "pos": "CB"
-       },
-       {
-        "name": "Romain Correia",
-        "n": 44,
-        "pos": "CB"
-       },
-       {
-        "name": "Paulo Henrique",
-        "n": 23,
-        "pos": "LB"
-       }
-      ],
-      [
-       {
-        "name": "Vladan Danilović",
-        "n": 18,
-        "pos": "DM"
-       },
-       {
-        "name": "Maxime Domínguez",
-        "n": 8,
-        "pos": "DM"
-       }
-      ],
-      [
-       {
-        "name": "Simo Bouzaidi",
-        "n": 11,
-        "pos": "RW"
-       },
-       {
-        "name": "Martín Tejón",
-        "n": 10,
-        "pos": "AM"
-       },
-       {
-        "name": "Samuel Bamba",
-        "n": 27,
-        "pos": "LW"
-       }
-      ],
-      [
-       {
-        "name": "Adrián Butzke",
-        "n": 17,
-        "pos": "ST"
-       }
-      ]
-     ]
-    },
-    "away": {
-     "formation": "4-2-3-1",
-     "rows": [
-      [
-       {
-        "name": "Bernardo Fontes",
-        "n": 31,
-        "pos": "GK"
-       }
-      ],
-      [
-       {
-        "name": "Víctor Gómez",
-        "n": 2,
-        "pos": "RB"
-       },
-       {
-        "name": "Sergio Barcia",
-        "n": 22,
-        "pos": "CB"
-       },
-       {
-        "name": "Adrian Bajrami",
-        "n": 44,
-        "pos": "CB"
-       },
-       {
-        "name": "Diogo Travassos",
-        "n": 7,
-        "pos": "LB"
-       }
-      ],
-      [
-       {
-        "name": "Jean-Baptiste Gorby",
-        "n": 29,
-        "pos": "DM"
-       },
-       {
-        "name": "João Moutinho",
-        "n": 8,
-        "pos": "DM"
-       }
-      ],
-      [
-       {
-        "name": "Gabri Martínez",
-        "n": 77,
-        "pos": "RW"
-       },
-       {
-        "name": "Ricardo Horta",
-        "n": 21,
-        "pos": "AM"
-       },
-       {
-        "name": "Gabriel Silva",
-        "n": 11,
-        "pos": "LW"
-       }
-      ],
-      [
-       {
-        "name": "Pau Víctor",
-        "n": 10,
-        "pos": "ST"
-       }
-      ]
-     ]
-    }
-   },
-   "lineups_checked": "2026-12-28 23:30 IST",
-   "live": {
-    "status": "FT",
-    "minute": 90,
-    "score": "0-2",
-    "updated": "2026-12-29 02:30 IST",
-    "source": "Mais Futebol, goal.mu, Flashscore"
-   }
-  },
-  {
-   "id": "2026-12-29-gilvicente-arouca",
-   "league": "primeira",
-   "comp": "Primeira Liga, matchday 16",
-   "home": "Gil Vicente",
-   "away": "Arouca",
-   "kickoff_ist": "2026-12-29 00:15",
-   "odds": {
-    "home": 2.05,
-    "draw": 3.2,
-    "away": 3.5,
-    "where": "footballpredictions.ai, 27 Dec"
-   },
-   "form": {
-    "home": "6th, 24 pts (7W 3D 5L), goals 15:14. Better away (4W) than at home (3W 2D 3L).",
-    "away": "7th, 23 pts (6W 5D 4L), goals 17:13. No win in the last 5 (3D 2L)."
+    "home": "16th, 11 pts from 15. Last 5: 0W 3D 2L, goals 4:6. Worst home record in the league (1 point from 7).",
+    "away": "10th, 17 pts from 15. Last 5: 2W 1D 2L, goals 9:11 (incl. 3-4 v Porto)."
    },
    "injuries": {
     "home": "Not checked in detail.",
@@ -237,16 +31,12 @@
     "home": "Short entry: no shot data gathered.",
     "away": "Short entry: no shot data gathered."
    },
-   "attack": "Even sides. Five of the last 8 meetings were draws and both scored in 7 of 8.",
-   "crowd": "Total Football Analysis model: Gil Vicente 45%, draw 45%; draw flagged as value. High draw risk, so no pick.",
+   "attack": "Famalicao won 5 of the last 8 meetings (2 draws). Both sides' recent games have been open.",
+   "crowd": "footballpredictions.ai leans Famalicao (main tip Famalicao or draw). Close odds and a draw-friendly fixture, so no pick.",
    "sources": [
     {
-     "name": "Total Football Analysis",
-     "url": "https://totalfootballanalysis.com/predictions/gil-vicente-vs-arouca-1575585"
-    },
-    {
      "name": "footballpredictions.ai",
-     "url": "https://footballpredictions.ai/football-predictions/gil-vicente-vs-arouca-predictions-tips-28-dec-2026/"
+     "url": "https://footballpredictions.ai/football-predictions/casa-pia-vs-famalicao-predictions-tips-29-dec-2026/"
     },
     {
      "name": "Football Web Pages fixtures",
@@ -254,331 +44,552 @@
     }
    ],
    "lineups": {
-    "status": "confirmed",
-    "source": "A Bola live blog (official XIs, 28 Dec); shirt numbers not given",
-    "home": {
-     "formation": "4-2-3-1",
-     "rows": [
-      [
-       {
-        "name": "Lucão",
-        "pos": "GK"
-       }
-      ],
-      [
-       {
-        "name": "José Silva",
-        "pos": "RB"
-       },
-       {
-        "name": "Ricardo Esgaio",
-        "pos": "CB"
-       },
-       {
-        "name": "Buatu",
-        "pos": "CB"
-       },
-       {
-        "name": "David Moreira",
-        "pos": "LB"
-       }
-      ],
-      [
-       {
-        "name": "Zé Carlos",
-        "pos": "DM"
-       },
-       {
-        "name": "Andreas Lausen",
-        "pos": "DM"
-       }
-      ],
-      [
-       {
-        "name": "Murilo",
-        "pos": "RW"
-       },
-       {
-        "name": "Santi García",
-        "pos": "AM"
-       },
-       {
-        "name": "Agustín",
-        "pos": "LW"
-       }
-      ],
-      [
-       {
-        "name": "Walace França",
-        "pos": "ST"
-       }
-      ]
-     ]
-    },
-    "away": {
-     "formation": "4-2-3-1",
-     "rows": [
-      [
-       {
-        "name": "Ignacio de Arruabarrena",
-        "pos": "GK"
-       }
-      ],
-      [
-       {
-        "name": "Leo Shahar",
-        "pos": "RB"
-       },
-       {
-        "name": "Javi Sánchez",
-        "pos": "CB"
-       },
-       {
-        "name": "José Fontán",
-        "pos": "CB"
-       },
-       {
-        "name": "Orest Lebedenko",
-        "pos": "LB"
-       }
-      ],
-      [
-       {
-        "name": "Taichi Fukui",
-        "pos": "DM"
-       },
-       {
-        "name": "Espen van Ee",
-        "pos": "DM"
-       }
-      ],
-      [
-       {
-        "name": "Alfonso Trezza",
-        "pos": "RW"
-       },
-       {
-        "name": "Lee Hyun-ju",
-        "pos": "AM"
-       },
-       {
-        "name": "Nais Djouahra",
-        "pos": "LW"
-       }
-      ],
-      [
-       {
-        "name": "Barbero",
-        "pos": "ST"
-       }
-      ]
-     ]
-    }
-   },
-   "lineups_checked": "2026-12-29 01:25 IST",
-   "live": {
-    "status": "FT",
-    "minute": 90,
-    "score": "1-1",
-    "updated": "2026-12-29 02:30 IST",
-    "source": "Dia de Jogo, goal.mu"
+    "status": "not_available",
+    "source": "No probable XIs gathered; added about an hour before kickoff."
    }
   },
   {
-   "id": "2026-12-29-porto-nacional",
-   "league": "primeira",
-   "comp": "Primeira Liga, matchday 16",
-   "home": "FC Porto",
-   "away": "Nacional",
-   "kickoff_ist": "2026-12-29 02:15",
+   "id": "2026-12-29-hull-leeds",
+   "league": "epl",
+   "comp": "Premier League, matchday 18",
+   "home": "Hull City",
+   "away": "Leeds United",
+   "kickoff_ist": "2026-12-30 01:00",
    "odds": {
-    "home": 1.1,
-    "draw": 9.0,
-    "away": 29.0,
-    "where": "footballpredictions.ai, 27 Dec"
+    "home": 4.75,
+    "draw": 3.6,
+    "away": 1.8,
+    "where": "bet365 via Squawka (Hull +375); Oddslot comparison 28 Dec, best 4.82 / 3.74 / 1.85 (BetWinner)"
    },
    "form": {
-    "home": "1st, 43 pts (14W 1D 0L), goals 38:12. 4W 1D in the last 5. At home 2.8 scored, 0.8 conceded a game.",
-    "away": "11th, 17 pts (5W 2D 8L), goals 15:25. 3W 1D 1L in the last 5."
+    "home": "9th, 25 pts (6W 7D 4L), goals 23:17. Last 5: W D W W L (beat Spurs 2-0, lost 2-1 at Man City).",
+    "away": "6th, 27 pts (7W 6D 4L), goals 22:14. Last 5: L W D W L (lost 2-0 at Villa on 26 Dec)."
    },
    "injuries": {
-    "home": "Martim Fernandes and Santiago Gimenez injured (A Bola, 25 Dec). Same XI as the 4-3 win at Famalicão; Bednarek starts one booking from a ban (Mais Futebol).",
-    "away": "Two changes from the 1-1 v Moreirense: José Gomes and Miguel Baeza in for William Kokolo and Matchoi Djaló (Mais Futebol)."
+    "home": "Out: Iroegbunam, Matazo, McBurnie (top scorer), Morita, Targett, Stroud, Coyle. Doubt: Giles (Squawka).",
+    "away": "Out: Aaronson, Mateo Joseph (injured), Ampadu (suspended). Doubts: Gudmundsson, Stach (Squawka)."
    },
    "style": {
-    "home": "Best attack in the league, 2.5 goals a game.",
-    "away": "Scores 1 a game away."
+    "home": "Draws a lot (7 of 17). Belloumi 4 goals from 40 shots.",
+    "away": "Calvert-Lewin 10 goals from 39 shots. Solid defence (14 conceded)."
    },
-   "attack": "Porto by a distance; Porto have won 7 of the last 8 meetings.",
-   "crowd": "Everyone backs Porto, but at 1.10 it is below the 1.5 minimum, so no pick.",
+   "attack": "Even on chances; both sides tight. Hull miss their top scorer, Leeds miss Ampadu in midfield.",
+   "crowd": "Squawka tips Hull 1-0 and under 2.5; Oddslot's model lists Leeds or draw. Split views and high draw risk, so no pick.",
    "sources": [
     {
-     "name": "footballpredictions.ai",
-     "url": "https://footballpredictions.ai/football-predictions/fc-porto-vs-nacional-predictions-tips-28-dec-2026/"
+     "name": "Squawka preview",
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-hull-city-vs-leeds-29-12-26-premier-league/"
     },
     {
-     "name": "A Bola (team news)",
-     "url": "https://www.abola.pt/noticias/vote-qual-deve-ser-o-onze-do-fc-porto-frente-ao-nacional-2026122515582966208"
+     "name": "Oddslot (odds)",
+     "url": "https://oddslot.com/football/match/premier-league/hull-city/leeds/29-dec-2026/"
     },
     {
-     "name": "Football Web Pages fixtures",
-     "url": "https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/december"
+     "name": "Football Web Pages",
+     "url": "https://www.footballwebpages.co.uk/premier-league/20261229"
     }
    ],
    "lineups": {
-    "status": "confirmed",
-    "source": "Official XIs via Mais Futebol, Bola na Rede; shirt numbers VAVEL (28 Dec, about 1:15 AM IST)",
+    "status": "probable",
+    "source": "Squawka predicted XIs, 28 Dec",
     "home": {
      "formation": "4-3-3",
      "rows": [
       [
        {
-        "name": "Diogo Costa",
-        "pos": "GK",
-        "n": 99
+        "name": "Tzolakis",
+        "pos": "GK"
        }
       ],
       [
        {
-        "name": "Alberto Costa",
-        "pos": "RB",
-        "n": 20
+        "name": "Mendy",
+        "pos": "RB"
        },
        {
-        "name": "Jan Bednarek",
-        "pos": "CB",
-        "n": 5
+        "name": "Egan",
+        "pos": "CB"
        },
        {
-        "name": "Jakub Kiwior",
-        "pos": "CB",
-        "n": 4
+        "name": "Ajayi",
+        "pos": "CB"
        },
        {
-        "name": "Zaidu Sanusi",
-        "pos": "LB",
-        "n": 12
+        "name": "Norton-Cuffy",
+        "pos": "LB"
        }
       ],
       [
        {
-        "name": "Victor Froholdt",
-        "pos": "CM",
-        "n": 8
+        "name": "Slater",
+        "pos": "CM"
        },
        {
-        "name": "Pablo Rosario",
-        "pos": "DM",
-        "n": 13
+        "name": "Gourna-Douath",
+        "pos": "CM"
        },
        {
-        "name": "Gabri Veiga",
-        "pos": "CM",
-        "n": 10
+        "name": "Crooks",
+        "pos": "CM"
        }
       ],
       [
        {
-        "name": "Pepê",
-        "pos": "RW",
-        "n": 11
+        "name": "S. Thomas",
+        "pos": "RW"
        },
        {
-        "name": "Samu Aghehowa",
-        "pos": "ST",
-        "n": 9
+        "name": "Ansah",
+        "pos": "ST"
        },
        {
-        "name": "Borja Sainz",
-        "pos": "LW",
-        "n": 17
+        "name": "Belloumi",
+        "pos": "LW"
        }
       ]
      ]
     },
     "away": {
-     "formation": "4-1-4-1",
+     "formation": "3-4-2-1",
      "rows": [
       [
        {
-        "name": "Renato Marin",
-        "pos": "GK",
-        "n": 1
+        "name": "Trafford",
+        "pos": "GK"
        }
       ],
       [
        {
-        "name": "Deivison",
-        "pos": "RB",
-        "n": 88
+        "name": "Muharemovic",
+        "pos": "CB"
        },
        {
-        "name": "Chico Gonçalves",
-        "pos": "CB",
-        "n": 33
+        "name": "Elvedi",
+        "pos": "CB"
        },
        {
-        "name": "Zé Vitor",
-        "pos": "CB",
-        "n": 38
-       },
-       {
-        "name": "José Gomes",
-        "pos": "LB",
-        "n": 5
+        "name": "Justin",
+        "pos": "CB"
        }
       ],
       [
        {
-        "name": "Matheus Dias",
-        "pos": "DM",
-        "n": 6
+        "name": "Bard",
+        "pos": "RWB"
+       },
+       {
+        "name": "Tanaka",
+        "pos": "CM"
+       },
+       {
+        "name": "Gruev",
+        "pos": "CM"
+       },
+       {
+        "name": "Bogle",
+        "pos": "LWB"
        }
       ],
       [
        {
-        "name": "Song Min-kyu",
-        "pos": "RW",
-        "n": 12
+        "name": "H. Wilson",
+        "pos": "AM"
        },
        {
-        "name": "Chiheb Labidi",
-        "pos": "CM",
-        "n": 15
-       },
-       {
-        "name": "Miguel Baeza",
-        "pos": "CM",
-        "n": 8
-       },
-       {
-        "name": "Markus Jensen",
-        "pos": "LW",
-        "n": 7
+        "name": "Longstaff",
+        "pos": "AM"
        }
       ],
       [
        {
-        "name": "Njoya Abdel",
-        "pos": "ST",
-        "n": 29
+        "name": "Calvert-Lewin",
+        "pos": "ST"
        }
       ]
      ]
     }
+   }
+  },
+  {
+   "id": "2026-12-29-spurs-brighton",
+   "league": "epl",
+   "comp": "Premier League, matchday 18",
+   "home": "Tottenham Hotspur",
+   "away": "Brighton",
+   "kickoff_ist": "2026-12-30 01:00",
+   "odds": {
+    "home": 2.9,
+    "draw": 3.3,
+    "away": 2.4,
+    "where": "bet365 via KickOff, 28 Dec; Oddslot best 2.88 / 3.58 / 2.57 (BetWinner)"
    },
-   "lineups_checked": "2026-12-29 01:25 IST",
-   "refreshed": "2026-12-29 01:25 IST",
-   "live": {
-    "status": "LIVE",
-    "minute": 46,
-    "score": "2-1",
-    "updated": "2026-12-29 03:25 IST",
-    "source": "Mais Futebol, Observador (2-1 at half-time): Samu 12', Njoya 20', Borja Sainz 33'"
+   "form": {
+    "home": "11th, 23 pts, goals 18:17. Last 5: D D L L W (1-0 v Bournemouth).",
+    "away": "2nd/3rd, 33 pts, goals 36:11, best defence. Last 5: D D W W W (4-0 at Fulham, 4-0 v Ipswich)."
+   },
+   "injuries": {
+    "home": "Out: Xavi Simons, Odobert, Savio, Adarabioyo, Mudryk (Squawka).",
+    "away": "Out: Yalcouye, Dunk, Ferguson, Mitoma, Yohanna. Doubt: Tzimas (Squawka)."
+   },
+   "style": {
+    "home": "xG 1.5 for, 1.2 against; 10 shots for, 9 against a game (KickOff).",
+    "away": "xG 2.1 for, 1.3 against; 13 shots for, 8 against a game (KickOff). Diego Gomez 30 chances created."
+   },
+   "attack": "Brighton create clearly more (xG 2.1 v 1.5, 13 shots v 10) and Spurs are without Simons and Odobert. Brighton's away games are often tight (0-0 at Forest and Bournemouth), so a draw is the main risk.",
+   "crowd": "Squawka tips Brighton 0-1; KickOff model Brighton 40%, draw 27%, Spurs 33%; Oddslot's factors favour Brighton.",
+   "sources": [
+    {
+     "name": "Squawka preview",
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-tottenham-vs-brighton-29-12-26-premier-league/"
+    },
+    {
+     "name": "KickOff stats",
+     "url": "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/tottenham-vs-brighton/"
+    },
+    {
+     "name": "Oddslot (odds)",
+     "url": "https://oddslot.com/football/match/premier-league/tottenham/brighton/29-dec-2026/"
+    }
+   ],
+   "lineups": {
+    "status": "probable",
+    "source": "Squawka predicted XIs, 28 Dec",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Kinsky",
+        "pos": "GK"
+       }
+      ],
+      [
+       {
+        "name": "Porro",
+        "pos": "RB"
+       },
+       {
+        "name": "van Hecke",
+        "pos": "CB"
+       },
+       {
+        "name": "van de Ven",
+        "pos": "CB"
+       },
+       {
+        "name": "Udogie",
+        "pos": "LB"
+       }
+      ],
+      [
+       {
+        "name": "Mateus Fernandes",
+        "pos": "DM"
+       },
+       {
+        "name": "Tonali",
+        "pos": "DM"
+       }
+      ],
+      [
+       {
+        "name": "Williams-Barnett",
+        "pos": "RW"
+       },
+       {
+        "name": "Maddison",
+        "pos": "AM"
+       },
+       {
+        "name": "Kudus",
+        "pos": "LW"
+       }
+      ],
+      [
+       {
+        "name": "Solanke",
+        "pos": "ST"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Verbruggen",
+        "pos": "GK"
+       }
+      ],
+      [
+       {
+        "name": "Boscagli",
+        "pos": "RB"
+       },
+       {
+        "name": "Vuskovic",
+        "pos": "CB"
+       },
+       {
+        "name": "Struijk",
+        "pos": "CB"
+       },
+       {
+        "name": "Kadioglu",
+        "pos": "LB"
+       }
+      ],
+      [
+       {
+        "name": "Gross",
+        "pos": "DM"
+       },
+       {
+        "name": "Chema Andres",
+        "pos": "DM"
+       }
+      ],
+      [
+       {
+        "name": "De Cuyper",
+        "pos": "RW"
+       },
+       {
+        "name": "Hinshelwood",
+        "pos": "AM"
+       },
+       {
+        "name": "Diego Gomez",
+        "pos": "LW"
+       }
+      ],
+      [
+       {
+        "name": "Kostoulas",
+        "pos": "ST"
+       }
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "2026-12-29-everton-mancity",
+   "league": "epl",
+   "comp": "Premier League, matchday 18",
+   "home": "Everton",
+   "away": "Manchester City",
+   "kickoff_ist": "2026-12-30 01:45",
+   "odds": {
+    "home": 5.0,
+    "draw": 4.33,
+    "away": 1.57,
+    "where": "bet365 via KickOff (4/1, 10/3, 4/7); Oddslot best 5.08 / 4.36 / 1.70 (BetWinner), 28 Dec"
+   },
+   "form": {
+    "home": "14th, 18 pts (4W 6D 7L), goals 18:25. Last 5: L D L L L.",
+    "away": "2nd, 37 pts (11W 4D 3L), goals 36:23. Last 5: D W D D W."
+   },
+   "injuries": {
+    "home": "Out: Norgaard (injured), Garner (suspended) (Squawka).",
+    "away": "No new absences reported (Squawka)."
+   },
+   "style": {
+    "home": "xG 1.4 for, 1.7 against; 9 shots for, 10 against a game (KickOff).",
+    "away": "xG 2.0 for, 1.1 against; 10 shots for, 8 against a game. Haaland 16 goals."
+   },
+   "attack": "City create more and Everton are on a bad run, but City have drawn 3 of their last 5.",
+   "crowd": "Squawka tips City 0-1; KickOff model City 50%, draw 24%; Oddslot bookmaker tip away win. City's price is close to the minimum and their draw run is a worry, so no pick.",
+   "sources": [
+    {
+     "name": "Squawka preview",
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-everton-vs-manchester-city-29-12-26-premier-league/"
+    },
+    {
+     "name": "KickOff stats",
+     "url": "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/everton-vs-man-city/"
+    },
+    {
+     "name": "Oddslot (odds)",
+     "url": "https://oddslot.com/football/match/premier-league/everton/manchester-city/29-dec-2026/"
+    }
+   ],
+   "lineups": {
+    "status": "probable",
+    "source": "Squawka predicted XIs, 28 Dec",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Pickford",
+        "pos": "GK"
+       }
+      ],
+      [
+       {
+        "name": "Rohl",
+        "pos": "RB"
+       },
+       {
+        "name": "Tarkowski",
+        "pos": "CB"
+       },
+       {
+        "name": "Branthwaite",
+        "pos": "CB"
+       },
+       {
+        "name": "Mykolenko",
+        "pos": "LB"
+       }
+      ],
+      [
+       {
+        "name": "Hackney",
+        "pos": "DM"
+       },
+       {
+        "name": "Armstrong",
+        "pos": "DM"
+       }
+      ],
+      [
+       {
+        "name": "Dibling",
+        "pos": "RW"
+       },
+       {
+        "name": "Dewsbury-Hall",
+        "pos": "AM"
+       },
+       {
+        "name": "Grealish",
+        "pos": "LW"
+       }
+      ],
+      [
+       {
+        "name": "Barry",
+        "pos": "ST"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Donnarumma",
+        "pos": "GK"
+       }
+      ],
+      [
+       {
+        "name": "Khusanov",
+        "pos": "RB"
+       },
+       {
+        "name": "Dias",
+        "pos": "CB"
+       },
+       {
+        "name": "Guehi",
+        "pos": "CB"
+       },
+       {
+        "name": "Gvardiol",
+        "pos": "LB"
+       }
+      ],
+      [
+       {
+        "name": "Anderson",
+        "pos": "DM"
+       },
+       {
+        "name": "Bouaddi",
+        "pos": "DM"
+       }
+      ],
+      [
+       {
+        "name": "Semenyo",
+        "pos": "RW"
+       },
+       {
+        "name": "Fernandez",
+        "pos": "AM"
+       },
+       {
+        "name": "Doku",
+        "pos": "LW"
+       }
+      ],
+      [
+       {
+        "name": "Haaland",
+        "pos": "ST"
+       }
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "2026-12-29-benfica-sporting",
+   "league": "primeira",
+   "comp": "Primeira Liga, matchday 16",
+   "home": "Benfica",
+   "away": "Sporting CP",
+   "kickoff_ist": "2026-12-30 02:15",
+   "odds": {
+    "home": 1.62,
+    "draw": 4.0,
+    "away": 4.75,
+    "where": "footballpredictions.ai, 29 Dec; bet365 via KickOff 1.56 / 4.20 / 5.00"
+   },
+   "form": {
+    "home": "2nd, 40 pts from 15, goals 46:14. Nine league wins in a row; last 5 scored 21, conceded 6. Home 6W 1D.",
+    "away": "3rd, 33 pts from 15, goals 34:16. Last 5: 4W 1D. Away 4W 2D 1L."
+   },
+   "injuries": {
+    "home": "No absences reported in the previews read. Pavlidis has 18 league goals (DNoticias).",
+    "away": "Out: Debast, Nuno Santos, Daniel Braganca, Ioannidis. Pedro Goncalves back and expected to start (Noticias ao Minuto)."
+   },
+   "style": {
+    "home": "xG 2.4 for, 0.8 against; 14 shots for, 7 against a game (KickOff).",
+    "away": "xG 1.9 for, 1.1 against; 12 shots for, 7 against a game (KickOff)."
+   },
+   "attack": "Benfica create more (xG 2.4 v 1.9, 14 shots v 12) and Sporting miss four players. It is a derby: 3 of the last 8 were draws, which is the main risk.",
+   "crowd": "footballpredictions.ai: Benfica to win (main tip Benfica or draw); KickOff model Benfica 47%, draw 23%, Sporting 31%.",
+   "sources": [
+    {
+     "name": "footballpredictions.ai",
+     "url": "https://footballpredictions.ai/football-predictions/benfica-vs-sporting-cp-predictions-tips-29-dec-2026/"
+    },
+    {
+     "name": "KickOff stats",
+     "url": "https://www.kickoff.co.uk/portuguese-primeira-liga-predictions-stats-odds/benfica-vs-sporting-lisbon/"
+    },
+    {
+     "name": "DNoticias preview",
+     "url": "https://www.dnoticias.pt/2026/12/26/517450-despedida-de-2026-com-um-benfica-sporting-e-o-fc-porto-atento-a-luz/"
+    },
+    {
+     "name": "Noticias ao Minuto (Sporting news)",
+     "url": "https://www.noticiasaominuto.com/desporto/2898835/sporting-prepara-benfica-com-quatro-baixas-mas-contara-com-peso-pesado"
+    }
+   ],
+   "lineups": {
+    "status": "not_available",
+    "source": "No probable XIs gathered; added about an hour before kickoff."
    }
   }
  ],
- "fan_note": "Views are from model and tipster sites (Total Football Analysis, footballpredictions.ai) and A Bola. Reddit, X and YouTube were not read this run.",
+ "fan_note": "Views are from Squawka, KickOff, Oddslot, footballpredictions.ai and Portuguese press (DNoticias, Noticias ao Minuto). Reddit, X and YouTube were not read this run.",
  "picks": [
   {
    "id": "s-2026-12-16-liverpool",
@@ -745,8 +756,34 @@
    "pick": "SC Braga to win",
    "odds": 1.65,
    "stake": 100,
-   "status": "pending",
+   "status": "won",
    "note": "Braga have scored 22 and sit 5th; Maritimo are 17th with 2 wins in 14, have lost 4 of the last 5 and concede about 2 a game. Braga won 6 of the last 8 meetings with no draws. Braga's away form (3 draws in 8) is the main risk. Odds 1.65, footballpredictions.ai, 27 Dec.",
+   "result": "Braga won 0-2 (Mais Futebol, goal.mu)"
+  },
+  {
+   "id": "s-2026-12-29-brighton",
+   "kind": "suggestion",
+   "date": "2026-12-29",
+   "match": "Tottenham v Brighton",
+   "match_id": "2026-12-29-spurs-brighton",
+   "pick": "Brighton to win",
+   "odds": 2.4,
+   "stake": 100,
+   "status": "pending",
+   "note": "Brighton create more (xG 2.1 and 13 shots a game v Spurs 1.5 and 10), have the best defence and are unbeaten in 5; Spurs miss Simons and Odobert. Brighton's tight away games make a draw the main risk. Odds bet365 2.40, 28 Dec.",
+   "result": ""
+  },
+  {
+   "id": "s-2026-12-29-benfica",
+   "kind": "suggestion",
+   "date": "2026-12-29",
+   "match": "Benfica v Sporting CP",
+   "match_id": "2026-12-29-benfica-sporting",
+   "pick": "Benfica to win",
+   "odds": 1.62,
+   "stake": 100,
+   "status": "pending",
+   "note": "Benfica have won 9 league games in a row and create more (xG 2.4 and 14 shots a game v 1.9 and 12); Sporting miss Debast, Braganca, Nuno Santos and Ioannidis. Derbies are often drawn, so this is the riskier one. Odds 1.62, footballpredictions.ai, 29 Dec.",
    "result": ""
   }
  ],
@@ -2065,6 +2102,15 @@
    "score": "1-1",
    "status": "FT",
    "note": "Trezza 13' (Arouca), Lausen 29' (Gil Vicente). Sources: Dia de Jogo, goal.mu"
+  },
+  "2026-12-29-porto-nacional": {
+   "home": "FC Porto",
+   "away": "Nacional",
+   "comp": "Primeira Liga, matchday 16",
+   "date": "2026-12-28",
+   "score": "3-1",
+   "status": "FT",
+   "note": "First half Samu 12', Njoya 20' (Nacional), Borja Sainz 33'; one more Porto goal after the break. Sources: Renascença, 112.ua, Flashscore"
   }
  }
 }
