@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-30 00:35 IST",
- "prematch_updated": "2026-12-30 00:35 IST",
+ "updated": "2026-12-30 01:25 IST",
+ "prematch_updated": "2026-12-30 01:25 IST",
  "date": "2026-12-29",
  "day_title": "Tuesday 29 Dec: Premier League and the Lisbon derby",
  "day_note": "Five games in the next 24 hours, all late tonight IST: Casa Pia v Famalicao 12:15 AM, Hull v Leeds and Tottenham v Brighton 1:00 AM, Everton v Man City 1:45 AM, and Benfica v Sporting 2:15 AM (all on Wednesday 30 Dec, IST). La Liga, Serie A, the Bundesliga, Ligue 1, the Eredivisie and the Belgian league are on their winter break. Yesterday's three Portuguese games are final and in the results. Lineups are probable ones from previews; confirmed XIs are added about an hour before kickoff.",
@@ -541,7 +541,14 @@
      ]
     }
    },
-   "refreshed": "2026-12-30 00:35 IST"
+   "refreshed": "2026-12-30 00:35 IST",
+   "live": {
+    "status": "LIVE",
+    "minute": "",
+    "score": "1-0",
+    "updated": "2026-12-30 01:25 IST",
+    "note": "Marmoush early goal for Spurs (TNT Sports, VAVEL headlines); minute not confirmed."
+   }
   },
   {
    "id": "2026-12-29-everton-mancity",
@@ -561,8 +568,8 @@
     "away": "2nd, 37 pts (11W 4D 3L), goals 36:23. Last 5: D W D D W."
    },
    "injuries": {
-    "home": "Out: Norgaard (injured), Garner (suspended) (Squawka).",
-    "away": "No new absences reported (Squawka)."
+    "home": "Out: Norgaard (Achilles, back about April), Grealish ruled out (City Xtra). Garner back from suspension and starts; Barry, Dibling, Hackney and Rohl on the bench.",
+    "away": "Out: Kovacic. Rotation: Rulli, Nunes, O'Reilly and Cherki start; Donnarumma, Gvardiol, Khusanov, Fernandez and Foden on the bench."
    },
    "style": {
     "home": "xG 1.4 for, 1.7 against; 9 shots for, 10 against a game (KickOff).",
@@ -585,10 +592,10 @@
     }
    ],
    "lineups": {
-    "status": "probable",
-    "source": "Squawka predicted XIs, 28 Dec",
+    "status": "confirmed",
+    "source": "Official XIs via ToffeeWeb and Inside Futbol (Everton), ToffeeWeb and City Xtra (City), checked 1:25 AM IST 30 Dec. Shirt numbers and formations not given; positions are from the listed order.",
     "home": {
-     "formation": "4-2-3-1",
+     "formation": "4-4-2",
      "rows": [
       [
        {
@@ -598,7 +605,7 @@
       ],
       [
        {
-        "name": "Rohl",
+        "name": "O'Brien",
         "pos": "RB"
        },
        {
@@ -616,48 +623,46 @@
       ],
       [
        {
-        "name": "Hackney",
-        "pos": "DM"
+        "name": "Armstrong",
+        "pos": "M"
        },
        {
-        "name": "Armstrong",
-        "pos": "DM"
-       }
-      ],
-      [
-       {
-        "name": "Dibling",
-        "pos": "RW"
+        "name": "Garner",
+        "pos": "M"
        },
        {
         "name": "Dewsbury-Hall",
-        "pos": "AM"
+        "pos": "M"
        },
        {
-        "name": "Grealish",
-        "pos": "LW"
+        "name": "Alcaraz",
+        "pos": "M"
        }
       ],
       [
        {
-        "name": "Barry",
-        "pos": "ST"
+        "name": "George",
+        "pos": "F"
+       },
+       {
+        "name": "Johnson",
+        "pos": "F"
        }
       ]
      ]
     },
     "away": {
-     "formation": "4-2-3-1",
+     "formation": "4-3-3",
      "rows": [
       [
        {
-        "name": "Donnarumma",
+        "name": "Rulli",
         "pos": "GK"
        }
       ],
       [
        {
-        "name": "Khusanov",
+        "name": "Nunes",
         "pos": "RB"
        },
        {
@@ -669,18 +674,22 @@
         "pos": "CB"
        },
        {
-        "name": "Gvardiol",
+        "name": "O'Reilly",
         "pos": "LB"
        }
       ],
       [
        {
-        "name": "Anderson",
-        "pos": "DM"
+        "name": "Bouaddi",
+        "pos": "CM"
        },
        {
-        "name": "Bouaddi",
-        "pos": "DM"
+        "name": "Anderson",
+        "pos": "CM"
+       },
+       {
+        "name": "Cherki",
+        "pos": "CM"
        }
       ],
       [
@@ -689,23 +698,18 @@
         "pos": "RW"
        },
        {
-        "name": "Fernandez",
-        "pos": "AM"
+        "name": "Haaland",
+        "pos": "ST"
        },
        {
         "name": "Doku",
         "pos": "LW"
        }
-      ],
-      [
-       {
-        "name": "Haaland",
-        "pos": "ST"
-       }
       ]
      ]
     }
-   }
+   },
+   "refreshed": "2026-12-30 01:25 IST"
   },
   {
    "id": "2026-12-29-benfica-sporting",
@@ -725,7 +729,7 @@
     "away": "3rd, 33 pts from 15, goals 34:16. Last 5: 4W 1D. Away 4W 2D 1L."
    },
    "injuries": {
-    "home": "No absences reported in the previews read. Pavlidis has 18 league goals (DNoticias).",
+    "home": "No absences reported; unchanged XI from the 5-2 win over Rio Ave (A Bola). Pavlidis has 18 league goals (DNoticias).",
     "away": "Out: Debast, Nuno Santos, Daniel Braganca, Ioannidis. Pedro Goncalves back and expected to start (Noticias ao Minuto)."
    },
    "style": {
@@ -753,9 +757,69 @@
     }
    ],
    "lineups": {
-    "status": "not_available",
-    "source": "No probable XIs gathered; added about an hour before kickoff."
-   }
+    "status": "probable",
+    "source": "Benfica XI confirmed by A Bola (7:35 PM Lisbon, 1:05 AM IST 30 Dec), same XI that beat Rio Ave 5-2; formation inferred. Sporting XI not yet published at 1:25 AM IST.",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Trubin",
+        "pos": "GK"
+       }
+      ],
+      [
+       {
+        "name": "Bah",
+        "pos": "RB"
+       },
+       {
+        "name": "Tomas Araujo",
+        "pos": "CB"
+       },
+       {
+        "name": "Lenglet",
+        "pos": "CB"
+       },
+       {
+        "name": "Dahl",
+        "pos": "LB"
+       }
+      ],
+      [
+       {
+        "name": "Aursnes",
+        "pos": "DM"
+       },
+       {
+        "name": "Joao Palhinha",
+        "pos": "DM"
+       }
+      ],
+      [
+       {
+        "name": "Schjelderup",
+        "pos": "RW"
+       },
+       {
+        "name": "Echeverri",
+        "pos": "AM"
+       },
+       {
+        "name": "Prestianni",
+        "pos": "LW"
+       }
+      ],
+      [
+       {
+        "name": "Pavlidis",
+        "pos": "ST"
+       }
+      ]
+     ]
+    }
+   },
+   "refreshed": "2026-12-30 01:25 IST"
   }
  ],
  "fan_note": "Views are from Squawka, KickOff, Oddslot, footballpredictions.ai and Portuguese press (DNoticias, Noticias ao Minuto). Reddit, X and YouTube were not read this run.",
