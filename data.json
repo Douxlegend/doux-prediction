@@ -1,121 +1,106 @@
 {
  "schema": 1,
- "updated": "2026-12-30 02:28 IST",
- "prematch_updated": "2026-12-30 01:25 IST",
- "date": "2026-12-29",
- "day_title": "Tuesday 29 Dec: Premier League and the Lisbon derby",
- "day_note": "Five games in the next 24 hours, all late tonight IST: Casa Pia v Famalicao 12:15 AM, Hull v Leeds and Tottenham v Brighton 1:00 AM, Everton v Man City 1:45 AM, and Benfica v Sporting 2:15 AM (all on Wednesday 30 Dec, IST). La Liga, Serie A, the Bundesliga, Ligue 1, the Eredivisie and the Belgian league are on their winter break. Yesterday's three Portuguese games are final and in the results. Lineups are probable ones from previews; confirmed XIs are added about an hour before kickoff.",
+ "updated": "2026-12-30 09:15 IST",
+ "prematch_updated": "2026-12-30 09:15 IST",
+ "date": "2026-12-30",
+ "day_title": "Wednesday 30 Dec: seven Premier League games",
+ "day_note": "Eight games in the next 24 hours, all late tonight IST (early Thursday 31 Dec): five Premier League games at 1:00 AM, then Aston Villa v Liverpool, Ipswich v Chelsea and Estoril v Alverca at 1:45 AM. La Liga, Serie A, the Bundesliga, Ligue 1, the Eredivisie and the Belgian league are on their winter break. Yesterday's five games are final and in the results. Lineups are probable ones from previews; confirmed XIs are added about an hour before kickoff.",
  "matches": [
   {
-   "id": "2026-12-29-casapia-famalicao",
-   "league": "primeira",
-   "comp": "Primeira Liga, matchday 16",
-   "home": "Casa Pia",
-   "away": "Famalicao",
-   "kickoff_ist": "2026-12-30 00:15",
+   "id": "2026-12-30-ipswich-chelsea",
+   "league": "epl",
+   "comp": "Premier League, matchday 18",
+   "home": "Ipswich Town",
+   "away": "Chelsea",
+   "kickoff_ist": "2026-12-31 01:45",
    "odds": {
-    "home": 2.9,
-    "draw": 3.25,
-    "away": 2.25,
-    "where": "footballpredictions.ai, 28 Dec"
+    "home": 4.75,
+    "draw": 4.2,
+    "away": 1.67,
+    "where": "bet365 via KickOff, 29 Dec"
    },
    "form": {
-    "home": "16th, 11 pts from 15. Last 5: 0W 3D 2L, goals 4:6. Worst home record in the league (1 point from 7).",
-    "away": "10th, 17 pts from 15. Last 5: 2W 1D 2L, goals 9:11 (incl. 3-4 v Porto)."
+    "home": "18th, 13 pts from 17 (3W 4D 10L, goals 18:35). Last 5: L L L L D; no goal in 3 league games.",
+    "away": "8th, 26 pts from 17 (8W 2D 7L, goals 33:30). Last 5: W W D L W, latest 3-1 at Coventry."
    },
    "injuries": {
-    "home": "No absences listed (FotMob, YSScores). Coach Filipe Coelho said Patrick Sequeira stays in goal.",
-    "away": "Out: Finn van Breemen (ankle), Leny Meyer (hip) (FotMob, YSScores); Mamageishvili also listed out (SportsGambler)."
+    "home": "Out: Palacios (thigh). Doubtful: Emersonn, Furlong (knee).",
+    "away": "Out: Anselmino, Emegha, Reece James, Hato. Suspended: Colwill."
    },
    "style": {
-    "home": "Short entry: no shot data gathered.",
-    "away": "Short entry: no shot data gathered."
+    "home": "xG 1.1 for, 1.9 against; 8 shots for, 12 against a game.",
+    "away": "xG 1.5 for, 1.5 against; 10 shots for, 9 against a game."
    },
-   "attack": "Famalicao won 5 of the last 8 meetings (2 draws). Both sides' recent games have been open.",
-   "crowd": "footballpredictions.ai leans Famalicao (main tip Famalicao or draw). Close odds and a draw-friendly fixture, so no pick.",
+   "attack": "Chelsea create clearly more and Ipswich are struggling to score. Chelsea's defence lets in chances, so an Ipswich goal is possible.",
+   "crowd": "Squawka model: Ipswich 1-2 Chelsea. KickOff model: Chelsea 47%, draw 23%, Ipswich 29%.",
    "sources": [
     {
-     "name": "footballpredictions.ai",
-     "url": "https://footballpredictions.ai/football-predictions/casa-pia-vs-famalicao-predictions-tips-29-dec-2026/"
+     "name": "Squawka preview",
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-ipswich-town-vs-chelsea-30-12-26-premier-league/"
     },
     {
-     "name": "Football Web Pages fixtures",
-     "url": "https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/december"
-    },
-    {
-     "name": "FotMob",
-     "url": "https://www.fotmob.com/matches/famalicao-vs-casa-pia-ac/akb3nvd"
+     "name": "KickOff stats",
+     "url": "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/ipswich-vs-chelsea/"
     }
    ],
    "lineups": {
     "status": "probable",
-    "source": "FotMob and YSScores predicted XIs, checked 11:20 PM IST 29 Dec; official XIs not yet published",
+    "source": "Squawka predicted XI, 29 Dec; official XIs come about an hour before kickoff",
     "home": {
      "formation": "4-2-3-1",
      "rows": [
       [
        {
-        "name": "Patrick Sequeira",
-        "pos": "GK",
-        "n": 1
+        "name": "C. Walton",
+        "pos": "GK"
        }
       ],
       [
        {
-        "name": "Geraldes",
-        "pos": "RB",
-        "n": 18
+        "name": "L. Davis",
+        "pos": "LB"
        },
        {
-        "name": "Khaly",
-        "pos": "CB",
-        "n": 3
+        "name": "D. O'Shea",
+        "pos": "CB"
        },
        {
-        "name": "David Sousa",
-        "pos": "CB",
-        "n": 43
+        "name": "I. Diop",
+        "pos": "CB"
        },
        {
-        "name": "Pedro Silva Rosas",
-        "pos": "LB",
-        "n": 75
+        "name": "A. Ouattara",
+        "pos": "RB"
        }
       ],
       [
        {
-        "name": "Selvi Clua",
-        "pos": "DM",
-        "n": 16
+        "name": "S. Lukic",
+        "pos": "DM"
        },
        {
-        "name": "Ofori",
-        "pos": "DM",
-        "n": 80
+        "name": "A. Matusiwa",
+        "pos": "DM"
        }
       ],
       [
        {
-        "name": "Livolant",
-        "pos": "RW",
-        "n": 29
+        "name": "J. Clarke",
+        "pos": "LW"
        },
        {
-        "name": "Joao Rego",
-        "pos": "AM",
-        "n": 70
+        "name": "Florentino",
+        "pos": "AM"
        },
        {
-        "name": "El Boukammiri",
-        "pos": "LW",
-        "n": 11
+        "name": "A. Fatawu",
+        "pos": "RW"
        }
       ],
       [
        {
-        "name": "Cassiano",
-        "pos": "ST",
-        "n": 90
+        "name": "Z. Flemming",
+        "pos": "ST"
        }
       ]
      ]
@@ -125,189 +110,789 @@
      "rows": [
       [
        {
-        "name": "Carevic",
-        "pos": "GK",
-        "n": 25
+        "name": "E. Martinez",
+        "pos": "GK"
        }
       ],
       [
        {
-        "name": "Rodrigo Pinheiro",
-        "pos": "RB",
-        "n": 17
+        "name": "Pep Chavarria",
+        "pos": "LB"
        },
        {
-        "name": "Rofino",
-        "pos": "CB",
-        "n": 15
+        "name": "M. Lacroix",
+        "pos": "CB"
        },
        {
-        "name": "Realpe",
-        "pos": "CB",
-        "n": 3
+        "name": "J. Acheampong",
+        "pos": "CB"
        },
        {
-        "name": "Bondo",
-        "pos": "LB",
-        "n": 28
+        "name": "M. Gusto",
+        "pos": "RB"
        }
       ],
       [
        {
-        "name": "van de Looi",
-        "pos": "DM",
-        "n": 6
+        "name": "M. Caicedo",
+        "pos": "DM"
        },
        {
-        "name": "De Amorim",
-        "pos": "DM",
-        "n": 14
+        "name": "J. Henderson",
+        "pos": "DM"
        }
       ],
       [
        {
-        "name": "Gil Dias",
-        "pos": "RW",
-        "n": 23
+        "name": "Pedro Neto",
+        "pos": "LW"
        },
        {
-        "name": "Pedro Santos",
-        "pos": "AM",
-        "n": 10
+        "name": "M. Rogers",
+        "pos": "AM"
        },
        {
-        "name": "Aranda",
-        "pos": "LW",
-        "n": 11
+        "name": "C. Palmer",
+        "pos": "RW"
        }
       ],
       [
        {
-        "name": "Koutsias",
-        "pos": "ST",
-        "n": 70
+        "name": "Joao Pedro",
+        "pos": "ST"
        }
       ]
      ]
     }
-   },
-   "refreshed": "2026-12-29 23:25 IST",
-   "live": {
-    "status": "FT",
-    "minute": "90+",
-    "score": "2-2",
-    "updated": "2026-12-30 02:28 IST",
-    "note": "Aranda 4', M. Salah 27' (Casa Pia), Koutsias 53' pen, Pauwels 90+5' (Casa Pia). Sources: Dia de Jogo, SpaceMoney"
    }
   },
   {
-   "id": "2026-12-29-hull-leeds",
+   "id": "2026-12-30-palace-bournemouth",
    "league": "epl",
    "comp": "Premier League, matchday 18",
-   "home": "Hull City",
-   "away": "Leeds United",
-   "kickoff_ist": "2026-12-30 01:00",
+   "home": "Crystal Palace",
+   "away": "Bournemouth",
+   "kickoff_ist": "2026-12-31 01:00",
    "odds": {
-    "home": 4.75,
-    "draw": 3.6,
-    "away": 1.8,
-    "where": "bet365 via Squawka (Hull +375); Oddslot comparison 28 Dec, best 4.82 / 3.74 / 1.85 (BetWinner)"
+    "home": 3.7,
+    "draw": 3.8,
+    "away": 1.95,
+    "where": "bet365 via KickOff, 29 Dec"
    },
    "form": {
-    "home": "9th, 25 pts (6W 7D 4L), goals 23:17. Last 5: W D W W L (beat Spurs 2-0, lost 2-1 at Man City).",
-    "away": "6th, 27 pts (7W 6D 4L), goals 22:14. Last 5: L W D W L (lost 2-0 at Villa on 26 Dec)."
+    "home": "19th, 13 pts from 17 (3W 4D 10L, goals 23:39). Last 5: L L D W D.",
+    "away": "12th, 23 pts from 17 (6W 5D 6L, goals 22:23). Last 5: D L L D L."
    },
    "injuries": {
-    "home": "Out: Iroegbunam, Matazo, McBurnie (top scorer), Morita, Targett, Stroud, Coyle. Doubt: Giles (Squawka). Confirmed XI: three changes from the Liverpool draw (Gelhardt, Giles, McNair in for Norton-Cuffy, Mendy, Gourna-Douath).",
-    "away": "Out: Aaronson, Mateo Joseph (injured), Ampadu (suspended). Doubts: Gudmundsson, Stach (Squawka). Confirmed XI: three changes from the Villa defeat (Okafor, Ampadu, Rodon in for Wilson, Gruev, Bard)."
+    "home": "Out: Mateta, Chilwell, Sarr, Q. Timber, Ahanor, Riad, Tomiyasu, Doucoure.",
+    "away": "Suspended: Truffert. Out: Juanlu Sanchez, Toth."
    },
    "style": {
-    "home": "Draws a lot (7 of 17). Belloumi 4 goals from 40 shots.",
-    "away": "Calvert-Lewin 10 goals from 39 shots. Solid defence (14 conceded)."
+    "home": "xG 1.2 for, 2.1 against; 8 shots for, 13 against a game.",
+    "away": "xG 1.7 for, 1.4 against; 11 shots for, 8 against a game."
    },
-   "attack": "Even on chances; both sides tight. Hull miss their top scorer, Leeds miss Ampadu in midfield.",
-   "crowd": "Squawka tips Hull 1-0 and under 2.5; Oddslot's model lists Leeds or draw. Split views and high draw risk, so no pick.",
+   "attack": "Bournemouth create more and Palace concede the most chances of these sides, with a long injury list. Bournemouth's poor recent results are the worry.",
+   "crowd": "Squawka model: Palace 1-2 Bournemouth. KickOff model: Bournemouth 44%, Palace 34%; best tip both teams to score.",
    "sources": [
     {
      "name": "Squawka preview",
-     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-hull-city-vs-leeds-29-12-26-premier-league/"
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-bournemouth-30-12-26-premier-league/"
     },
     {
-     "name": "Oddslot (odds)",
-     "url": "https://oddslot.com/football/match/premier-league/hull-city/leeds/29-dec-2026/"
-    },
-    {
-     "name": "Football Web Pages",
-     "url": "https://www.footballwebpages.co.uk/premier-league/20261229"
+     "name": "KickOff stats",
+     "url": "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/crystal-palace-vs-bournemouth/"
     }
    ],
    "lineups": {
-    "status": "confirmed",
-    "source": "Official XIs: bet365 News and VAVEL (formations, shirt numbers), checked 12:35 AM IST 30 Dec.",
+    "status": "probable",
+    "source": "Squawka predicted XI, 29 Dec; official XIs come about an hour before kickoff (Squawka listed the suspended Truffert; he will not play)",
+    "home": {
+     "formation": "3-4-2-1",
+     "rows": [
+      [
+       {
+        "name": "Henderson",
+        "pos": "GK"
+       }
+      ],
+      [
+       {
+        "name": "Canvot",
+        "pos": "CB"
+       },
+       {
+        "name": "Disasi",
+        "pos": "CB"
+       },
+       {
+        "name": "Richards",
+        "pos": "CB"
+       }
+      ],
+      [
+       {
+        "name": "Mitchell",
+        "pos": "LWB"
+       },
+       {
+        "name": "Kamada",
+        "pos": "CM"
+       },
+       {
+        "name": "Wharton",
+        "pos": "CM"
+       },
+       {
+        "name": "Khalaili",
+        "pos": "RWB"
+       }
+      ],
+      [
+       {
+        "name": "Pino",
+        "pos": "AM"
+       },
+       {
+        "name": "Osorio",
+        "pos": "AM"
+       }
+      ],
+      [
+       {
+        "name": "Nketiah",
+        "pos": "ST"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Petrovic",
+        "pos": "GK"
+       }
+      ],
+      [
+       {
+        "name": "Truffert",
+        "pos": "LB"
+       },
+       {
+        "name": "Silva",
+        "pos": "CB"
+       },
+       {
+        "name": "Hill",
+        "pos": "CB"
+       },
+       {
+        "name": "Smith",
+        "pos": "RB"
+       }
+      ],
+      [
+       {
+        "name": "Scott",
+        "pos": "DM"
+       },
+       {
+        "name": "Adams",
+        "pos": "DM"
+       }
+      ],
+      [
+       {
+        "name": "Kluivert",
+        "pos": "LW"
+       },
+       {
+        "name": "Rayan",
+        "pos": "AM"
+       },
+       {
+        "name": "Tavernier",
+        "pos": "RW"
+       }
+      ],
+      [
+       {
+        "name": "Kroupi",
+        "pos": "ST"
+       }
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "2026-12-30-villa-liverpool",
+   "league": "epl",
+   "comp": "Premier League, matchday 18",
+   "home": "Aston Villa",
+   "away": "Liverpool",
+   "kickoff_ist": "2026-12-31 01:45",
+   "odds": {
+    "home": 2.55,
+    "draw": 3.9,
+    "away": 2.5,
+    "where": "22Bet via Oddslot, 29 Dec (bet365 Villa +162)"
+   },
+   "form": {
+    "home": "5th, 28 pts from 17 (goals 31:23). Last 5: W D W W W, incl. 6-0 at Coventry and 2-0 v Leeds.",
+    "away": "4th, 30 pts from 17 (goals 24:17). Last 5: D W L D W, incl. 0-3 at Chelsea."
+   },
+   "injuries": {
+    "home": "Out: Onana, Goretzka; Joao Gomes suspended. Doubtful: Lindelof, Alysson.",
+    "away": "Out: Ekitike, Van Dijk, Bradley, Endo; Araujo suspended. Doubtful: Gakpo, Barcola, Gravenberch."
+   },
+   "style": {
+    "home": "Jackson has 10 league goals; McGinn 39 chances created. Team xG not gathered.",
+    "away": "Isak 7 goals; Wirtz 53 chances created. Team xG not gathered."
+   },
+   "attack": "Even match between two in-form sides; Liverpool have big absences in defence. Close odds, so no pick.",
+   "crowd": "Squawka model: Villa 2-1. Oddslot model 45-45, 'draw expected'.",
+   "sources": [
+    {
+     "name": "Squawka preview",
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-aston-villa-vs-liverpool-30-12-26-premier-league/"
+    },
+    {
+     "name": "Oddslot",
+     "url": "https://oddslot.com/football/match/premier-league/aston-villa/liverpool/30-dec-2026/"
+    }
+   ],
+   "lineups": {
+    "status": "probable",
+    "source": "Squawka predicted XI, 29 Dec; official XIs come about an hour before kickoff",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Suzuki",
+        "pos": "GK"
+       }
+      ],
+      [
+       {
+        "name": "Maatsen",
+        "pos": "LB"
+       },
+       {
+        "name": "Mings",
+        "pos": "CB"
+       },
+       {
+        "name": "Harwood-Bellis",
+        "pos": "CB"
+       },
+       {
+        "name": "Cash",
+        "pos": "RB"
+       }
+      ],
+      [
+       {
+        "name": "Barkley",
+        "pos": "DM"
+       },
+       {
+        "name": "Kamara",
+        "pos": "DM"
+       }
+      ],
+      [
+       {
+        "name": "Manzambi",
+        "pos": "LW"
+       },
+       {
+        "name": "Buendia",
+        "pos": "AM"
+       },
+       {
+        "name": "McGinn",
+        "pos": "RW"
+       }
+      ],
+      [
+       {
+        "name": "Jackson",
+        "pos": "ST"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-3-3",
+     "rows": [
+      [
+       {
+        "name": "Alisson",
+        "pos": "GK"
+       }
+      ],
+      [
+       {
+        "name": "Kerkez",
+        "pos": "LB"
+       },
+       {
+        "name": "Jacquet",
+        "pos": "CB"
+       },
+       {
+        "name": "Gomez",
+        "pos": "CB"
+       },
+       {
+        "name": "Frimpong",
+        "pos": "RB"
+       }
+      ],
+      [
+       {
+        "name": "Mac Allister",
+        "pos": "CM"
+       },
+       {
+        "name": "Nyoni",
+        "pos": "CM"
+       },
+       {
+        "name": "Szoboszlai",
+        "pos": "CM"
+       }
+      ],
+      [
+       {
+        "name": "Munoz",
+        "pos": "RW"
+       },
+       {
+        "name": "Isak",
+        "pos": "ST"
+       },
+       {
+        "name": "Ngumoha",
+        "pos": "LW"
+       }
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "2026-12-30-fulham-arsenal",
+   "league": "epl",
+   "comp": "Premier League, matchday 18",
+   "home": "Fulham",
+   "away": "Arsenal",
+   "kickoff_ist": "2026-12-31 01:00",
+   "odds": {
+    "home": 7.0,
+    "draw": 4.33,
+    "away": 1.48,
+    "where": "bet365 via KickOff, 29 Dec"
+   },
+   "form": {
+    "home": "18th, 13 pts from 17 (goals 15:27). Last 5: L L L D D, incl. 0-4 v Brighton.",
+    "away": "1st, 38 pts from 17 (goals 29:15). Last 5: W W D D D, latest 3-2 v Man Utd."
+   },
+   "injuries": {
+    "home": "Suspended: Robinson, Charles. Out: Sessegnon, Bobb, King, Lecomte.",
+    "away": "Out: Saka. Doubtful: Kepa."
+   },
+   "style": {
+    "home": "xG 1.4 for, 1.7 against; 9 shots for, 9 against a game.",
+    "away": "xG 1.9 for, 1.2 against; 9 shots for, 8 against a game."
+   },
+   "attack": "Arsenal are the better side, but the price is under 1.5 and they have drawn 4 straight away games, so no pick.",
+   "crowd": "Squawka model: Fulham 0-1 Arsenal. KickOff model: Arsenal 56%.",
+   "sources": [
+    {
+     "name": "Squawka preview",
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-fulham-vs-arsenal-30-12-26-premier-league/"
+    },
+    {
+     "name": "KickOff stats",
+     "url": "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/fulham-vs-arsenal/"
+    }
+   ],
+   "lineups": {
+    "status": "probable",
+    "source": "Squawka predicted XI, 29 Dec; official XIs come about an hour before kickoff",
     "home": {
      "formation": "4-3-3",
      "rows": [
       [
        {
-        "name": "Tzolakis",
-        "pos": "GK",
-        "n": 19
+        "name": "Leno",
+        "pos": "GK"
        }
       ],
       [
        {
-        "name": "McNair",
-        "pos": "RB",
-        "n": 17
+        "name": "Castagne",
+        "pos": "RB"
        },
        {
-        "name": "Ajayi",
-        "pos": "CB",
-        "n": 6
+        "name": "Bassey",
+        "pos": "CB"
        },
        {
-        "name": "Egan",
-        "pos": "CB",
-        "n": 15
+        "name": "Affengruber",
+        "pos": "CB"
        },
        {
-        "name": "Giles",
-        "pos": "LB",
-        "n": 3
+        "name": "Tete",
+        "pos": "LB"
        }
       ],
       [
        {
-        "name": "Crooks",
-        "pos": "CM",
-        "n": 25
+        "name": "Reed",
+        "pos": "CM"
        },
        {
-        "name": "Slater",
-        "pos": "CM",
-        "n": 27
+        "name": "Berge",
+        "pos": "CM"
        },
        {
-        "name": "Belloumi",
-        "pos": "CM",
-        "n": 10
+        "name": "Manuel Angel",
+        "pos": "CM"
        }
       ],
       [
        {
-        "name": "Sorba Thomas",
-        "pos": "RW",
-        "n": 7
+        "name": "Iwobi",
+        "pos": "RW"
        },
        {
-        "name": "Ansah",
-        "pos": "ST",
-        "n": 28
+        "name": "Muniz",
+        "pos": "ST"
        },
        {
-        "name": "Gelhardt",
-        "pos": "LW",
-        "n": 11
+        "name": "Zepa",
+        "pos": "LW"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-3-3",
+     "rows": [
+      [
+       {
+        "name": "Raya",
+        "pos": "GK"
+       }
+      ],
+      [
+       {
+        "name": "Calafiori",
+        "pos": "LB"
+       },
+       {
+        "name": "Gabriel",
+        "pos": "CB"
+       },
+       {
+        "name": "Saliba",
+        "pos": "CB"
+       },
+       {
+        "name": "White",
+        "pos": "RB"
+       }
+      ],
+      [
+       {
+        "name": "Merino",
+        "pos": "CM"
+       },
+       {
+        "name": "Rice",
+        "pos": "CM"
+       },
+       {
+        "name": "Odegaard",
+        "pos": "CM"
+       }
+      ],
+      [
+       {
+        "name": "Tzolis",
+        "pos": "LW"
+       },
+       {
+        "name": "Havertz",
+        "pos": "ST"
+       },
+       {
+        "name": "Dowman",
+        "pos": "RW"
+       }
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "2026-12-30-manutd-sunderland",
+   "league": "epl",
+   "comp": "Premier League, matchday 18",
+   "home": "Manchester United",
+   "away": "Sunderland",
+   "kickoff_ist": "2026-12-31 01:00",
+   "odds": {
+    "home": 1.57,
+    "draw": 4.33,
+    "away": 5.5,
+    "where": "bet365 via KickOff, 29 Dec"
+   },
+   "form": {
+    "home": "17th, 14 pts from 17 (goals 23:35). Last 5: L L W L L.",
+    "away": "15th, 17 pts from 17 (goals 16:25). Last 5: W D D W L, incl. wins at Everton and Newcastle."
+   },
+   "injuries": {
+    "home": "No new fitness concerns reported.",
+    "away": "Suspended: Angulo. Out: Xhaka, Brobbey, Meunier, Talbi, Browne. Doubtful: Le Fee, Alderete, Mundle, Rigg."
+   },
+   "style": {
+    "home": "xG 1.8 for, 1.7 against; 13 shots for, 10 against a game.",
+    "away": "xG 1.4 for, 1.6 against; 8 shots for, 11 against a game."
+   },
+   "attack": "United create more and Sunderland miss several regulars, but United have won 1 of their last 5 and Sunderland are hard to beat away. Not picked.",
+   "crowd": "Squawka model: United 1-0 (46%); market 63%. KickOff model: United 49%.",
+   "sources": [
+    {
+     "name": "Squawka preview",
+     "url": "https://www.squawka.com/us/news/premier-league/match-preview-manchester-united-vs-sunderland-30-12-26-premier-league/"
+    },
+    {
+     "name": "KickOff stats",
+     "url": "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/man-united-vs-sunderland/"
+    }
+   ],
+   "lineups": {
+    "status": "probable",
+    "source": "Squawka predicted XI, 29 Dec; official XIs come about an hour before kickoff",
+    "home": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Lammens",
+        "pos": "GK"
+       }
+      ],
+      [
+       {
+        "name": "Dorgu",
+        "pos": "LB"
+       },
+       {
+        "name": "Shaw",
+        "pos": "CB"
+       },
+       {
+        "name": "Maguire",
+        "pos": "CB"
+       },
+       {
+        "name": "Mazraoui",
+        "pos": "RB"
+       }
+      ],
+      [
+       {
+        "name": "Mainoo",
+        "pos": "DM"
+       },
+       {
+        "name": "Tielemans",
+        "pos": "DM"
+       }
+      ],
+      [
+       {
+        "name": "Mount",
+        "pos": "LW"
+       },
+       {
+        "name": "Bruno Fernandes",
+        "pos": "AM"
+       },
+       {
+        "name": "Mbeumo",
+        "pos": "RW"
+       }
+      ],
+      [
+       {
+        "name": "Rashford",
+        "pos": "ST"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "5-3-2",
+     "rows": [
+      [
+       {
+        "name": "Roefs",
+        "pos": "GK"
+       }
+      ],
+      [
+       {
+        "name": "Mandava",
+        "pos": "LWB"
+       },
+       {
+        "name": "O'Nien",
+        "pos": "CB"
+       },
+       {
+        "name": "Danso",
+        "pos": "CB"
+       },
+       {
+        "name": "Mukiele",
+        "pos": "CB"
+       },
+       {
+        "name": "Hume",
+        "pos": "RWB"
+       }
+      ],
+      [
+       {
+        "name": "Sadiki",
+        "pos": "CM"
+       },
+       {
+        "name": "Ahoka",
+        "pos": "CM"
+       },
+       {
+        "name": "Diarra",
+        "pos": "CM"
+       }
+      ],
+      [
+       {
+        "name": "Isidor",
+        "pos": "ST"
+       },
+       {
+        "name": "Tutierov",
+        "pos": "ST"
+       }
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "2026-12-30-newcastle-forest",
+   "league": "epl",
+   "comp": "Premier League, matchday 18",
+   "home": "Newcastle United",
+   "away": "Nottingham Forest",
+   "kickoff_ist": "2026-12-31 01:00",
+   "odds": {
+    "home": 2.05,
+    "draw": 3.5,
+    "away": 3.5,
+    "where": "bet365 via KickOff, 29 Dec"
+   },
+   "form": {
+    "home": "9th, 25 pts from 17 (goals 26:23). Last 5: L W W L W.",
+    "away": "13th, 18 pts from 17 (goals 17:23). Last 5: W D D D W."
+   },
+   "injuries": {
+    "home": "Out: Jaouen, Livramento; Wissa suspended. Doubtful: Thiaw.",
+    "away": "Out: Savona, Chris Wood. Doubtful: Dominguez."
+   },
+   "style": {
+    "home": "xG 1.4 for, 1.7 against; 9 shots for, 10 against a game.",
+    "away": "xG 1.6 for, 1.3 against; 11 shots for, 8 against a game."
+   },
+   "attack": "Forest actually create more on the numbers and draw often; no clear edge, so no pick.",
+   "crowd": "Squawka model: Newcastle 1-0. KickOff model: Newcastle 45%, most likely score 1-1.",
+   "sources": [
+    {
+     "name": "Squawka preview",
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-newcastle-vs-nottingham-forest-30-12-26-premier-league/"
+    },
+    {
+     "name": "KickOff stats",
+     "url": "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/newcastle-vs-nottingham-forest/"
+    }
+   ],
+   "lineups": {
+    "status": "probable",
+    "source": "Squawka predicted XI, 29 Dec; official XIs come about an hour before kickoff",
+    "home": {
+     "formation": "4-1-4-1",
+     "rows": [
+      [
+       {
+        "name": "Hornicek",
+        "pos": "GK"
+       }
+      ],
+      [
+       {
+        "name": "Hall",
+        "pos": "LB"
+       },
+       {
+        "name": "Burn",
+        "pos": "CB"
+       },
+       {
+        "name": "Thiaw",
+        "pos": "CB"
+       },
+       {
+        "name": "Miley",
+        "pos": "RB"
+       }
+      ],
+      [
+       {
+        "name": "Gonzalez",
+        "pos": "DM"
+       }
+      ],
+      [
+       {
+        "name": "Barnes",
+        "pos": "LW"
+       },
+       {
+        "name": "Ramsey",
+        "pos": "CM"
+       },
+       {
+        "name": "Joelinton",
+        "pos": "CM"
+       },
+       {
+        "name": "Murphy",
+        "pos": "RW"
+       }
+      ],
+      [
+       {
+        "name": "Fernandez-Pardo",
+        "pos": "ST"
        }
       ]
      ]
@@ -317,540 +902,258 @@
      "rows": [
       [
        {
-        "name": "Trafford",
-        "pos": "GK",
-        "n": 1
-       }
-      ],
-      [
-       {
-        "name": "Rodon",
-        "pos": "CB",
-        "n": 6
-       },
-       {
-        "name": "Elvedi",
-        "pos": "CB",
-        "n": 30
-       },
-       {
-        "name": "Muharemovic",
-        "pos": "CB",
-        "n": 5
-       }
-      ],
-      [
-       {
-        "name": "Bogle",
-        "pos": "RWB",
-        "n": 2
-       },
-       {
-        "name": "Ampadu",
-        "pos": "CM",
-        "n": 4
-       },
-       {
-        "name": "Tanaka",
-        "pos": "CM",
-        "n": 22
-       },
-       {
-        "name": "Justin",
-        "pos": "LWB",
-        "n": 24
-       }
-      ],
-      [
-       {
-        "name": "Longstaff",
-        "pos": "AM",
-        "n": 8
-       },
-       {
-        "name": "Okafor",
-        "pos": "AM",
-        "n": 19
-       }
-      ],
-      [
-       {
-        "name": "Calvert-Lewin",
-        "pos": "ST",
-        "n": 9
-       }
-      ]
-     ]
-    }
-   },
-   "refreshed": "2026-12-30 00:35 IST",
-   "live": {
-    "status": "LIVE",
-    "minute": "",
-    "score": "0-3",
-    "updated": "2026-12-30 02:28 IST",
-    "note": "Leeds: Calvert-Lewin 5' pen, Justin 37', Elvedi 40' (ESPN, VAVEL). Second half; minute not confirmed."
-   }
-  },
-  {
-   "id": "2026-12-29-spurs-brighton",
-   "league": "epl",
-   "comp": "Premier League, matchday 18",
-   "home": "Tottenham Hotspur",
-   "away": "Brighton",
-   "kickoff_ist": "2026-12-30 01:00",
-   "odds": {
-    "home": 2.9,
-    "draw": 3.3,
-    "away": 2.4,
-    "where": "bet365 via KickOff, 28 Dec; Oddslot best 2.88 / 3.58 / 2.57 (BetWinner)"
-   },
-   "form": {
-    "home": "11th, 23 pts, goals 18:17. Last 5: D D L L W (1-0 v Bournemouth).",
-    "away": "2nd/3rd, 33 pts, goals 36:11, best defence. Last 5: D D W W W (4-0 at Fulham, 4-0 v Ipswich)."
-   },
-   "injuries": {
-    "home": "Out: Xavi Simons, Odobert, Savio, Adarabioyo, Mudryk, Dubravka (101 Great Goals). Six changes from Boxing Day: Maddison, Solanke, Udogie and Williams-Barnett on the bench; Marmoush back and starts up front (tottenhamhotspur.com).",
-    "away": "Out: Yalcouye, Dunk, Ferguson, Mitoma, Yohanna (Squawka; Mitoma a few weeks away). Confirmed XI as expected except Hadjam in for Boscagli."
-   },
-   "style": {
-    "home": "xG 1.5 for, 1.2 against; 10 shots for, 9 against a game (KickOff).",
-    "away": "xG 2.1 for, 1.3 against; 13 shots for, 8 against a game (KickOff). Diego Gomez 30 chances created."
-   },
-   "attack": "Brighton create clearly more (xG 2.1 v 1.5, 13 shots v 10) and Spurs are without Simons and Odobert. Brighton's away games are often tight (0-0 at Forest and Bournemouth), so a draw is the main risk.",
-   "crowd": "Squawka tips Brighton 0-1; KickOff model Brighton 40%, draw 27%, Spurs 33%; Oddslot's factors favour Brighton.",
-   "sources": [
-    {
-     "name": "Squawka preview",
-     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-tottenham-vs-brighton-29-12-26-premier-league/"
-    },
-    {
-     "name": "KickOff stats",
-     "url": "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/tottenham-vs-brighton/"
-    },
-    {
-     "name": "Oddslot (odds)",
-     "url": "https://oddslot.com/football/match/premier-league/tottenham/brighton/29-dec-2026/"
-    }
-   ],
-   "lineups": {
-    "status": "confirmed",
-    "source": "Official XIs: tottenhamhotspur.com, 101 Great Goals and WhoScored (formations), checked 12:35 AM IST 30 Dec. Shirt numbers not listed by these sources.",
-    "home": {
-     "formation": "4-2-3-1",
-     "rows": [
-      [
-       {
-        "name": "Kinsky",
+        "name": "Sels",
         "pos": "GK"
        }
       ],
       [
        {
-        "name": "Porro",
-        "pos": "RB"
-       },
-       {
-        "name": "van Hecke",
+        "name": "Murillo",
         "pos": "CB"
        },
        {
-        "name": "van de Ven",
+        "name": "Diomande",
         "pos": "CB"
        },
        {
-        "name": "Robertson",
-        "pos": "LB"
+        "name": "Jair Cunha",
+        "pos": "CB"
        }
       ],
       [
        {
-        "name": "Gallagher",
-        "pos": "DM"
+        "name": "Netz",
+        "pos": "LWB"
        },
        {
-        "name": "Mateus Fernandes",
-        "pos": "DM"
+        "name": "Schlager",
+        "pos": "CM"
+       },
+       {
+        "name": "Sangare",
+        "pos": "CM"
+       },
+       {
+        "name": "Munoz",
+        "pos": "RWB"
        }
       ],
       [
        {
-        "name": "Gray",
-        "pos": "RW"
-       },
-       {
-        "name": "Bergvall",
+        "name": "Gibbs-White",
         "pos": "AM"
        },
        {
-        "name": "Tel",
-        "pos": "LW"
-       }
-      ],
-      [
-       {
-        "name": "Marmoush",
-        "pos": "ST"
-       }
-      ]
-     ]
-    },
-    "away": {
-     "formation": "4-2-3-1",
-     "rows": [
-      [
-       {
-        "name": "Verbruggen",
-        "pos": "GK"
-       }
-      ],
-      [
-       {
-        "name": "Kadioglu",
-        "pos": "RB"
-       },
-       {
-        "name": "Vuskovic",
-        "pos": "CB"
-       },
-       {
-        "name": "Struijk",
-        "pos": "CB"
-       },
-       {
-        "name": "Hadjam",
-        "pos": "LB"
-       }
-      ],
-      [
-       {
-        "name": "Gross",
-        "pos": "DM"
-       },
-       {
-        "name": "Chema Andres",
-        "pos": "DM"
-       }
-      ],
-      [
-       {
-        "name": "De Cuyper",
-        "pos": "RW"
-       },
-       {
-        "name": "Hinshelwood",
+        "name": "Ndoye",
         "pos": "AM"
-       },
-       {
-        "name": "Diego Gomez",
-        "pos": "LW"
        }
       ],
       [
        {
-        "name": "Kostoulas",
+        "name": "Delap",
         "pos": "ST"
        }
       ]
      ]
     }
-   },
-   "refreshed": "2026-12-30 00:35 IST",
-   "live": {
-    "status": "LIVE",
-    "minute": "",
-    "score": "1-1",
-    "updated": "2026-12-30 02:28 IST",
-    "note": "Marmoush 4' (Spurs), Kostoulas 33' (Brighton) (ESPN, VAVEL). Second half; minute not confirmed."
    }
   },
   {
-   "id": "2026-12-29-everton-mancity",
+   "id": "2026-12-30-coventry-brentford",
    "league": "epl",
    "comp": "Premier League, matchday 18",
-   "home": "Everton",
-   "away": "Manchester City",
-   "kickoff_ist": "2026-12-30 01:45",
+   "home": "Coventry City",
+   "away": "Brentford",
+   "kickoff_ist": "2026-12-31 01:00",
    "odds": {
-    "home": 5.0,
-    "draw": 4.33,
-    "away": 1.57,
-    "where": "bet365 via KickOff (4/1, 10/3, 4/7); Oddslot best 5.08 / 4.36 / 1.70 (BetWinner), 28 Dec"
+    "home": 4.33,
+    "draw": 4.1,
+    "away": 1.73,
+    "where": "bet365 via KickOff, 29 Dec"
    },
    "form": {
-    "home": "14th, 18 pts (4W 6D 7L), goals 18:25. Last 5: L D L L L.",
-    "away": "2nd, 37 pts (11W 4D 3L), goals 36:23. Last 5: D W D D W."
+    "home": "16th, 16 pts from 17 (goals 18:37). Last 5: L D L L W, incl. 0-6 v Villa.",
+    "away": "7th, 26 pts from 17 (6W 8D 3L, goals 29:17). Last 5: D L W D D."
    },
    "injuries": {
-    "home": "Out: Norgaard (Achilles, back about April), Grealish ruled out (City Xtra). Garner back from suspension and starts; Barry, Dibling, Hackney and Rohl on the bench.",
-    "away": "Out: Kovacic. Rotation: Rulli, Nunes, O'Reilly and Cherki start; Donnarumma, Gvardiol, Khusanov, Fernandez and Foden on the bench."
+    "home": "Out: Awoniyi, Haji Wright, Eccles; Yirenkyi suspended.",
+    "away": "Out: Collins, Hickey, Wilson, Henry; keeper Kelleher suspended."
    },
    "style": {
-    "home": "xG 1.4 for, 1.7 against; 9 shots for, 10 against a game (KickOff).",
-    "away": "xG 2.0 for, 1.1 against; 10 shots for, 8 against a game. Haaland 16 goals."
+    "home": "xG 1.1 for, 1.8 against; 8 shots for, 12 against a game.",
+    "away": "xG 1.7 for, 1.8 against; 9 shots for, 11 against a game."
    },
-   "attack": "City create more and Everton are on a bad run, but City have drawn 3 of their last 5.",
-   "crowd": "Squawka tips City 0-1; KickOff model City 50%, draw 24%; Oddslot bookmaker tip away win. City's price is close to the minimum and their draw run is a worry, so no pick.",
+   "attack": "Brentford are stronger, but they have drawn 8 of 17 and lose Kelleher and Collins. Not picked.",
+   "crowd": "Squawka: Brentford to win late. KickOff model: Brentford 53%.",
    "sources": [
     {
      "name": "Squawka preview",
-     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-everton-vs-manchester-city-29-12-26-premier-league/"
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-coventry-city-vs-brentford-30-12-26-premier-league/"
     },
     {
      "name": "KickOff stats",
-     "url": "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/everton-vs-man-city/"
-    },
-    {
-     "name": "Oddslot (odds)",
-     "url": "https://oddslot.com/football/match/premier-league/everton/manchester-city/29-dec-2026/"
-    }
-   ],
-   "lineups": {
-    "status": "confirmed",
-    "source": "Official XIs via ToffeeWeb and Inside Futbol (Everton), ToffeeWeb and City Xtra (City), checked 1:25 AM IST 30 Dec. Shirt numbers and formations not given; positions are from the listed order.",
-    "home": {
-     "formation": "4-4-2",
-     "rows": [
-      [
-       {
-        "name": "Pickford",
-        "pos": "GK"
-       }
-      ],
-      [
-       {
-        "name": "O'Brien",
-        "pos": "RB"
-       },
-       {
-        "name": "Tarkowski",
-        "pos": "CB"
-       },
-       {
-        "name": "Branthwaite",
-        "pos": "CB"
-       },
-       {
-        "name": "Mykolenko",
-        "pos": "LB"
-       }
-      ],
-      [
-       {
-        "name": "Armstrong",
-        "pos": "M"
-       },
-       {
-        "name": "Garner",
-        "pos": "M"
-       },
-       {
-        "name": "Dewsbury-Hall",
-        "pos": "M"
-       },
-       {
-        "name": "Alcaraz",
-        "pos": "M"
-       }
-      ],
-      [
-       {
-        "name": "George",
-        "pos": "F"
-       },
-       {
-        "name": "Johnson",
-        "pos": "F"
-       }
-      ]
-     ]
-    },
-    "away": {
-     "formation": "4-3-3",
-     "rows": [
-      [
-       {
-        "name": "Rulli",
-        "pos": "GK"
-       }
-      ],
-      [
-       {
-        "name": "Nunes",
-        "pos": "RB"
-       },
-       {
-        "name": "Dias",
-        "pos": "CB"
-       },
-       {
-        "name": "Guehi",
-        "pos": "CB"
-       },
-       {
-        "name": "O'Reilly",
-        "pos": "LB"
-       }
-      ],
-      [
-       {
-        "name": "Bouaddi",
-        "pos": "CM"
-       },
-       {
-        "name": "Anderson",
-        "pos": "CM"
-       },
-       {
-        "name": "Cherki",
-        "pos": "CM"
-       }
-      ],
-      [
-       {
-        "name": "Semenyo",
-        "pos": "RW"
-       },
-       {
-        "name": "Haaland",
-        "pos": "ST"
-       },
-       {
-        "name": "Doku",
-        "pos": "LW"
-       }
-      ]
-     ]
-    }
-   },
-   "refreshed": "2026-12-30 01:25 IST",
-   "live": {
-    "status": "LIVE",
-    "minute": "",
-    "score": "0-0",
-    "updated": "2026-12-30 02:28 IST",
-    "note": "No goals reported yet (ESPN, VAVEL); minute not confirmed."
-   }
-  },
-  {
-   "id": "2026-12-29-benfica-sporting",
-   "league": "primeira",
-   "comp": "Primeira Liga, matchday 16",
-   "home": "Benfica",
-   "away": "Sporting CP",
-   "kickoff_ist": "2026-12-30 02:15",
-   "odds": {
-    "home": 1.62,
-    "draw": 4.0,
-    "away": 4.75,
-    "where": "footballpredictions.ai, 29 Dec; bet365 via KickOff 1.56 / 4.20 / 5.00"
-   },
-   "form": {
-    "home": "2nd, 40 pts from 15, goals 46:14. Nine league wins in a row; last 5 scored 21, conceded 6. Home 6W 1D.",
-    "away": "3rd, 33 pts from 15, goals 34:16. Last 5: 4W 1D. Away 4W 2D 1L."
-   },
-   "injuries": {
-    "home": "No absences reported; unchanged XI from the 5-2 win over Rio Ave (A Bola). Pavlidis has 18 league goals (DNoticias).",
-    "away": "Out: Debast, Nuno Santos, Daniel Braganca, Ioannidis. Pedro Goncalves back and expected to start (Noticias ao Minuto)."
-   },
-   "style": {
-    "home": "xG 2.4 for, 0.8 against; 14 shots for, 7 against a game (KickOff).",
-    "away": "xG 1.9 for, 1.1 against; 12 shots for, 7 against a game (KickOff)."
-   },
-   "attack": "Benfica create more (xG 2.4 v 1.9, 14 shots v 12) and Sporting miss four players. It is a derby: 3 of the last 8 were draws, which is the main risk.",
-   "crowd": "footballpredictions.ai: Benfica to win (main tip Benfica or draw); KickOff model Benfica 47%, draw 23%, Sporting 31%.",
-   "sources": [
-    {
-     "name": "footballpredictions.ai",
-     "url": "https://footballpredictions.ai/football-predictions/benfica-vs-sporting-cp-predictions-tips-29-dec-2026/"
-    },
-    {
-     "name": "KickOff stats",
-     "url": "https://www.kickoff.co.uk/portuguese-primeira-liga-predictions-stats-odds/benfica-vs-sporting-lisbon/"
-    },
-    {
-     "name": "DNoticias preview",
-     "url": "https://www.dnoticias.pt/2026/12/26/517450-despedida-de-2026-com-um-benfica-sporting-e-o-fc-porto-atento-a-luz/"
-    },
-    {
-     "name": "Noticias ao Minuto (Sporting news)",
-     "url": "https://www.noticiasaominuto.com/desporto/2898835/sporting-prepara-benfica-com-quatro-baixas-mas-contara-com-peso-pesado"
+     "url": "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/coventry-vs-brentford/"
     }
    ],
    "lineups": {
     "status": "probable",
-    "source": "Benfica XI confirmed by A Bola (7:35 PM Lisbon, 1:05 AM IST 30 Dec), same XI that beat Rio Ave 5-2; formation inferred. Sporting XI not yet published at 1:25 AM IST.",
+    "source": "Squawka predicted XI, 29 Dec; official XIs come about an hour before kickoff",
     "home": {
-     "formation": "4-2-3-1",
+     "formation": "3-4-2-1",
      "rows": [
       [
        {
-        "name": "Trubin",
+        "name": "Rushworth",
         "pos": "GK"
        }
       ],
       [
        {
-        "name": "Bah",
-        "pos": "RB"
-       },
-       {
-        "name": "Tomas Araujo",
+        "name": "Pinnock",
         "pos": "CB"
        },
        {
-        "name": "Lenglet",
+        "name": "B. Thomas",
         "pos": "CB"
        },
        {
-        "name": "Dahl",
-        "pos": "LB"
+        "name": "Amenda",
+        "pos": "CB"
        }
       ],
       [
        {
-        "name": "Aursnes",
-        "pos": "DM"
+        "name": "Mfuni",
+        "pos": "LWB"
        },
        {
-        "name": "Joao Palhinha",
-        "pos": "DM"
+        "name": "Hamer",
+        "pos": "CM"
+       },
+       {
+        "name": "Torp",
+        "pos": "CM"
+       },
+       {
+        "name": "van Ewijk",
+        "pos": "RWB"
        }
       ],
       [
        {
-        "name": "Schjelderup",
-        "pos": "RW"
-       },
-       {
-        "name": "Echeverri",
+        "name": "Gboho",
         "pos": "AM"
        },
        {
-        "name": "Prestianni",
-        "pos": "LW"
+        "name": "Sakamoto",
+        "pos": "AM"
        }
       ],
       [
        {
-        "name": "Pavlidis",
+        "name": "Cherif",
+        "pos": "ST"
+       }
+      ]
+     ]
+    },
+    "away": {
+     "formation": "4-2-3-1",
+     "rows": [
+      [
+       {
+        "name": "Balcombe",
+        "pos": "GK"
+       }
+      ],
+      [
+       {
+        "name": "Lewis-Potter",
+        "pos": "LB"
+       },
+       {
+        "name": "van den Berg",
+        "pos": "CB"
+       },
+       {
+        "name": "Ajer",
+        "pos": "CB"
+       },
+       {
+        "name": "Kayode",
+        "pos": "RB"
+       }
+      ],
+      [
+       {
+        "name": "Janelt",
+        "pos": "DM"
+       },
+       {
+        "name": "Yarmoliuk",
+        "pos": "DM"
+       }
+      ],
+      [
+       {
+        "name": "Anthony",
+        "pos": "LW"
+       },
+       {
+        "name": "Damsgaard",
+        "pos": "AM"
+       },
+       {
+        "name": "Ouattara",
+        "pos": "RW"
+       }
+      ],
+      [
+       {
+        "name": "Igor Thiago",
         "pos": "ST"
        }
       ]
      ]
     }
-   },
-   "refreshed": "2026-12-30 01:25 IST",
-   "live": {
-    "status": "LIVE",
-    "minute": "",
-    "score": "0-0",
-    "updated": "2026-12-30 02:28 IST",
-    "note": "Kicked off 2:15 AM IST; early stages, no goals reported."
    }
+  },
+  {
+   "id": "2026-12-30-estoril-alverca",
+   "league": "primeira",
+   "comp": "Primeira Liga, matchday 16",
+   "home": "Estoril",
+   "away": "Alverca",
+   "kickoff_ist": "2026-12-31 01:45",
+   "odds": {
+    "home": 2.5,
+    "draw": 3.25,
+    "away": 2.62,
+    "where": "footballpredictions.ai, 29 Dec"
+   },
+   "form": {
+    "home": "18th, 6 pts from 14 (goals 9:26). Last 5: L W D L L.",
+    "away": "9th, 18 pts from 15 (goals 21:21). Last 5: L L W W D."
+   },
+   "injuries": {
+    "home": "Short entry: not gathered.",
+    "away": "Short entry: not gathered."
+   },
+   "style": {
+    "home": "Short entry: no shot data gathered.",
+    "away": "Short entry: no shot data gathered."
+   },
+   "attack": "Close odds and a draw-friendly fixture, so no pick.",
+   "crowd": "footballpredictions.ai leans Alverca (main tip Alverca or draw).",
+   "sources": [
+    {
+     "name": "footballpredictions.ai",
+     "url": "https://footballpredictions.ai/football-predictions/estoril-vs-alverca-predictions-tips-30-dec-2026/"
+    }
+   ]
   }
  ],
- "fan_note": "Views are from Squawka, KickOff, Oddslot, footballpredictions.ai and Portuguese press (DNoticias, Noticias ao Minuto). Reddit, X and YouTube were not read this run.",
+ "fan_note": "Views are from Squawka, KickOff, Oddslot and footballpredictions.ai. Reddit, X and YouTube were not read this run.",
  "picks": [
   {
    "id": "s-2026-12-16-liverpool",
@@ -1030,9 +1333,9 @@
    "pick": "Brighton to win",
    "odds": 2.4,
    "stake": 100,
-   "status": "pending",
+   "status": "lost",
    "note": "Brighton create more (xG 2.1 and 13 shots a game v Spurs 1.5 and 10), have the best defence and are unbeaten in 5; Spurs miss Simons and Odobert. Brighton's tight away games make a draw the main risk. Odds bet365 2.40, 28 Dec.",
-   "result": ""
+   "result": "Draw 1-1 (Sky Sports, MySportsTab)"
   },
   {
    "id": "s-2026-12-29-benfica",
@@ -1043,8 +1346,34 @@
    "pick": "Benfica to win",
    "odds": 1.62,
    "stake": 100,
-   "status": "pending",
+   "status": "won",
    "note": "Benfica have won 9 league games in a row and create more (xG 2.4 and 14 shots a game v 1.9 and 12); Sporting miss Debast, Braganca, Nuno Santos and Ioannidis. Derbies are often drawn, so this is the riskier one. Odds 1.62, footballpredictions.ai, 29 Dec.",
+   "result": "Benfica won 3-1 (SAPO, Diario de Noticias)"
+  },
+  {
+   "id": "s-2026-12-30-chelsea",
+   "kind": "suggestion",
+   "date": "2026-12-30",
+   "match": "Ipswich v Chelsea",
+   "match_id": "2026-12-30-ipswich-chelsea",
+   "pick": "Chelsea to win",
+   "odds": 1.67,
+   "stake": 100,
+   "status": "pending",
+   "note": "Chelsea create more (xG 1.5 v 1.1) and Ipswich have lost 4 in a row, failed to score in 3 straight and concede xG 1.9 a game; Palacios out. Chelsea's leaky defence (30 conceded, Colwill suspended) is the main risk. Odds bet365 4/6, 29 Dec.",
+   "result": ""
+  },
+  {
+   "id": "s-2026-12-30-bournemouth",
+   "kind": "suggestion",
+   "date": "2026-12-30",
+   "match": "Crystal Palace v Bournemouth",
+   "match_id": "2026-12-30-palace-bournemouth",
+   "pick": "Bournemouth to win",
+   "odds": 1.95,
+   "stake": 100,
+   "status": "pending",
+   "note": "Bournemouth create more (xG 1.7 and 11 shots a game v Palace 1.2 and 8) and Palace concede xG 2.1 and 13 shots a game, with Mateta, Sarr, Doucoure and Chilwell out. Bournemouth are winless in 5, so this is the riskier one. Odds bet365 19/20, 29 Dec.",
    "result": ""
   }
  ],
@@ -1179,68 +1508,6 @@
    "date": "2026-12-16",
    "score": "2-0",
    "status": "FT"
-  },
-  "2026-12-15-europa-malaga": {
-   "home": "CE Europa",
-   "away": "Malaga",
-   "comp": "Copa del Rey, round of 32",
-   "date": "2026-12-15",
-   "score": "1-0",
-   "status": "FT"
-  },
-  "2026-12-15-zamora-betis": {
-   "home": "Zamora",
-   "away": "Real Betis",
-   "comp": "Copa del Rey, round of 32",
-   "date": "2026-12-15",
-   "score": "0-3",
-   "status": "FT"
-  },
-  "2026-12-16-mancity-bradford": {
-   "home": "Man City",
-   "away": "Bradford City",
-   "comp": "EFL Cup, quarter-final",
-   "date": "2026-12-15",
-   "score": "5-0",
-   "status": "FT"
-  },
-  "2026-12-16-zaragoza-barcelona": {
-   "home": "Real Zaragoza",
-   "away": "Barcelona",
-   "comp": "Copa del Rey, round of 32",
-   "date": "2026-12-15",
-   "score": "0-3",
-   "status": "FT"
-  },
-  "2026-12-16-cartagena-sevilla": {
-   "home": "Cartagena",
-   "away": "Sevilla",
-   "comp": "Copa del Rey, round of 32",
-   "date": "2026-12-15",
-   "score": "1-1",
-   "status": "PEN",
-   "score90": "1-1",
-   "note": "1-1 after extra time; Sevilla won on penalties"
-  },
-  "2026-12-16-antequera-villarreal": {
-   "home": "Antequera",
-   "away": "Villarreal",
-   "comp": "Copa del Rey, round of 32",
-   "date": "2026-12-15",
-   "score": "1-1",
-   "status": "PEN",
-   "score90": "1-1",
-   "note": "1-1 after extra time; Antequera won 4-2 on penalties"
-  },
-  "2026-12-16-bologna-palermo": {
-   "home": "Bologna",
-   "away": "Palermo",
-   "comp": "Coppa Italia, last 16",
-   "date": "2026-12-15",
-   "score": "1-1",
-   "status": "PEN",
-   "score90": "1-1",
-   "note": "No extra time; Bologna won 2-1 on penalties"
   },
   "2026-12-17-liverpool-bournemouth": {
    "home": "Liverpool",
@@ -2380,7 +2647,43 @@
    "date": "2026-12-29",
    "score": "2-2",
    "status": "FT",
-   "note": "Aranda 4', M. Salah 27', Koutsias 53' pen, Pauwels 90+5'. Sources: Dia de Jogo, SpaceMoney"
+   "note": "Pauwels equalised at 90+5 for Casa Pia. Sources: Dia de Jogo, SpaceMoney"
+  },
+  "2026-12-29-hull-leeds": {
+   "home": "Hull City",
+   "away": "Leeds United",
+   "comp": "Premier League, matchday 18",
+   "date": "2026-12-29",
+   "score": "0-5",
+   "status": "FT",
+   "note": "Leeds move up to 4th. Sources: ESPN, Sky Sports"
+  },
+  "2026-12-29-spurs-brighton": {
+   "home": "Tottenham Hotspur",
+   "away": "Brighton",
+   "comp": "Premier League, matchday 18",
+   "date": "2026-12-29",
+   "score": "1-1",
+   "status": "FT",
+   "note": "Marmoush 4', Kostoulas 33'. Sources: Sky Sports, MySportsTab"
+  },
+  "2026-12-29-everton-mancity": {
+   "home": "Everton",
+   "away": "Manchester City",
+   "comp": "Premier League, matchday 18",
+   "date": "2026-12-29",
+   "score": "0-0",
+   "status": "FT",
+   "note": "Sources: Sky Sports, VAVEL"
+  },
+  "2026-12-29-benfica-sporting": {
+   "home": "Benfica",
+   "away": "Sporting CP",
+   "comp": "Primeira Liga, matchday 16",
+   "date": "2026-12-29",
+   "score": "3-1",
+   "status": "FT",
+   "note": "Benfica came from behind; Pavlidis scored. Sources: SAPO, Diario de Noticias, JN"
   }
  }
 }
