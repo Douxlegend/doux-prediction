@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-31 00:35 IST",
- "prematch_updated": "2026-12-31 00:35 IST",
+ "updated": "2026-12-31 01:30 IST",
+ "prematch_updated": "2026-12-31 01:30 IST",
  "date": "2026-12-30",
  "day_title": "Wednesday 30 Dec: seven Premier League games",
  "day_note": "Eight games in the next 24 hours, all late tonight IST (early Thursday 31 Dec): five Premier League games at 1:00 AM, then Aston Villa v Liverpool, Ipswich v Chelsea and Estoril v Alverca at 1:45 AM. La Liga, Serie A, the Bundesliga, Ligue 1, the Eredivisie and the Belgian league are on their winter break. Yesterday's five games are final and in the results. Lineups are probable ones from previews; confirmed XIs are added about an hour before kickoff.",
@@ -44,62 +44,62 @@
     }
    ],
    "lineups": {
-    "status": "probable",
-    "source": "Squawka predicted XI, 29 Dec; official XIs come about an hour before kickoff",
+    "status": "confirmed",
+    "source": "Official XIs via WhoScored, 30 Dec; refreshed 2026-12-31 01:30 IST (positions in each line are approximate)",
     "home": {
      "formation": "4-2-3-1",
      "rows": [
       [
        {
-        "name": "C. Walton",
+        "name": "Walton",
         "pos": "GK"
        }
       ],
       [
        {
-        "name": "L. Davis",
+        "name": "Davis",
         "pos": "LB"
        },
        {
-        "name": "D. O'Shea",
+        "name": "Diop",
         "pos": "CB"
        },
        {
-        "name": "I. Diop",
+        "name": "O'Shea",
         "pos": "CB"
        },
        {
-        "name": "A. Ouattara",
+        "name": "Ouattara",
         "pos": "RB"
        }
       ],
       [
        {
-        "name": "S. Lukic",
+        "name": "Lukic",
         "pos": "DM"
        },
        {
-        "name": "A. Matusiwa",
+        "name": "Matusiwa",
         "pos": "DM"
        }
       ],
       [
        {
-        "name": "J. Clarke",
+        "name": "Clarke",
         "pos": "LW"
        },
        {
-        "name": "Florentino",
+        "name": "Enciso",
         "pos": "AM"
        },
        {
-        "name": "A. Fatawu",
+        "name": "Maeda",
         "pos": "RW"
        }
       ],
       [
        {
-        "name": "Z. Flemming",
+        "name": "Akpom",
         "pos": "ST"
        }
       ]
@@ -116,55 +116,56 @@
       ],
       [
        {
-        "name": "Pep Chavarria",
+        "name": "Chavarria",
         "pos": "LB"
        },
        {
-        "name": "M. Lacroix",
+        "name": "Colwill",
         "pos": "CB"
        },
        {
-        "name": "J. Acheampong",
+        "name": "Lacroix",
         "pos": "CB"
        },
        {
-        "name": "M. Gusto",
+        "name": "Gusto",
         "pos": "RB"
        }
       ],
       [
        {
-        "name": "M. Caicedo",
+        "name": "Caicedo",
         "pos": "DM"
        },
        {
-        "name": "J. Henderson",
+        "name": "Lavia",
         "pos": "DM"
        }
       ],
       [
        {
-        "name": "Pedro Neto",
+        "name": "Neto",
         "pos": "LW"
        },
        {
-        "name": "M. Rogers",
+        "name": "Rogers",
         "pos": "AM"
        },
        {
-        "name": "C. Palmer",
+        "name": "Palmer",
         "pos": "RW"
        }
       ],
       [
        {
-        "name": "Joao Pedro",
+        "name": "Ezenwata",
         "pos": "ST"
        }
       ]
      ]
     }
-   }
+   },
+   "late_news": "Chelsea: young striker Ezenwata starts, with Joao Pedro, Gittens and Fofana on the bench; Colwill starts. Ipswich: Akpom, Enciso and Maeda start; Flemming, Florentino and Fatawu on the bench. (pre-match refresh 2026-12-31 01:30 IST)"
   },
   {
    "id": "2026-12-30-palace-bournemouth",
@@ -365,10 +366,10 @@
     }
    ],
    "lineups": {
-    "status": "probable",
-    "source": "Squawka predicted XI, 29 Dec; official XIs come about an hour before kickoff",
+    "status": "confirmed",
+    "source": "Official XIs via WhoScored, 30 Dec; refreshed 2026-12-31 01:30 IST (positions in each line are approximate)",
     "home": {
-     "formation": "4-2-3-1",
+     "formation": "3-4-2-1",
      "rows": [
       [
        {
@@ -378,44 +379,44 @@
       ],
       [
        {
-        "name": "Maatsen",
-        "pos": "LB"
+        "name": "Mings",
+        "pos": "CB"
        },
        {
-        "name": "Mings",
+        "name": "Pau Torres",
         "pos": "CB"
        },
        {
         "name": "Harwood-Bellis",
         "pos": "CB"
-       },
-       {
-        "name": "Cash",
-        "pos": "RB"
        }
       ],
       [
        {
-        "name": "Barkley",
-        "pos": "DM"
+        "name": "Maatsen",
+        "pos": "LWB"
        },
        {
         "name": "Kamara",
-        "pos": "DM"
+        "pos": "CM"
+       },
+       {
+        "name": "McGinn",
+        "pos": "CM"
+       },
+       {
+        "name": "Cash",
+        "pos": "RWB"
        }
       ],
       [
        {
         "name": "Manzambi",
-        "pos": "LW"
-       },
-       {
-        "name": "Buendia",
         "pos": "AM"
        },
        {
-        "name": "McGinn",
-        "pos": "RW"
+        "name": "Mbaye",
+        "pos": "AM"
        }
       ],
       [
@@ -427,7 +428,7 @@
      ]
     },
     "away": {
-     "formation": "4-3-3",
+     "formation": "4-2-3-1",
      "rows": [
       [
        {
@@ -437,7 +438,7 @@
       ],
       [
        {
-        "name": "Kerkez",
+        "name": "Tsimikas",
         "pos": "LB"
        },
        {
@@ -445,7 +446,7 @@
         "pos": "CB"
        },
        {
-        "name": "Gomez",
+        "name": "Araujo",
         "pos": "CB"
        },
        {
@@ -456,34 +457,37 @@
       [
        {
         "name": "Mac Allister",
-        "pos": "CM"
+        "pos": "DM"
        },
        {
         "name": "Nyoni",
-        "pos": "CM"
-       },
-       {
-        "name": "Szoboszlai",
-        "pos": "CM"
+        "pos": "DM"
        }
       ],
       [
        {
-        "name": "Munoz",
-        "pos": "RW"
+        "name": "Barcola",
+        "pos": "LW"
        },
+       {
+        "name": "Wirtz",
+        "pos": "AM"
+       },
+       {
+        "name": "Szoboszlai",
+        "pos": "RW"
+       }
+      ],
+      [
        {
         "name": "Isak",
         "pos": "ST"
-       },
-       {
-        "name": "Ngumoha",
-        "pos": "LW"
        }
       ]
      ]
     }
-   }
+   },
+   "late_news": "Villa switch to a back three; Buendia and Barkley on the bench. Liverpool: Barcola, Wirtz and Tsimikas start; Ngumoha, Chiesa and Gomez on the bench. (pre-match refresh 2026-12-31 01:30 IST)"
   },
   {
    "id": "2026-12-30-fulham-arsenal",
