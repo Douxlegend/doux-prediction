@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-30 09:15 IST",
- "prematch_updated": "2026-12-30 09:15 IST",
+ "updated": "2026-12-31 00:35 IST",
+ "prematch_updated": "2026-12-31 00:35 IST",
  "date": "2026-12-30",
  "day_title": "Wednesday 30 Dec: seven Premier League games",
  "day_note": "Eight games in the next 24 hours, all late tonight IST (early Thursday 31 Dec): five Premier League games at 1:00 AM, then Aston Villa v Liverpool, Ipswich v Chelsea and Estoril v Alverca at 1:45 AM. La Liga, Serie A, the Bundesliga, Ligue 1, the Eredivisie and the Belgian league are on their winter break. Yesterday's five games are final and in the results. Lineups are probable ones from previews; confirmed XIs are added about an hour before kickoff.",
@@ -184,7 +184,7 @@
     "away": "12th, 23 pts from 17 (6W 5D 6L, goals 22:23). Last 5: D L L D L."
    },
    "injuries": {
-    "home": "Out: Mateta, Chilwell, Sarr, Q. Timber, Ahanor, Riad, Tomiyasu, Doucoure.",
+    "home": "Out: Mateta, Chilwell, Sarr, Q. Timber, Ahanor, Riad, Tomiyasu, Doucoure. No new concerns.",
     "away": "Suspended: Truffert. Out: Juanlu Sanchez, Toth."
    },
    "style": {
@@ -204,8 +204,8 @@
     }
    ],
    "lineups": {
-    "status": "probable",
-    "source": "Squawka predicted XI, 29 Dec; official XIs come about an hour before kickoff (Squawka listed the suspended Truffert; he will not play)",
+    "status": "confirmed",
+    "source": "Official XIs: cpfc.co.uk and WhoScored, 30 Dec; refreshed 2026-12-31 00:35 IST (positions in each line are approximate)",
     "home": {
      "formation": "3-4-2-1",
      "rows": [
@@ -231,7 +231,7 @@
       ],
       [
        {
-        "name": "Mitchell",
+        "name": "McNeil",
         "pos": "LWB"
        },
        {
@@ -259,7 +259,7 @@
       ],
       [
        {
-        "name": "Nketiah",
+        "name": "Strand Larsen",
         "pos": "ST"
        }
       ]
@@ -276,7 +276,7 @@
       ],
       [
        {
-        "name": "Truffert",
+        "name": "Soler",
         "pos": "LB"
        },
        {
@@ -288,13 +288,13 @@
         "pos": "CB"
        },
        {
-        "name": "Smith",
+        "name": "Cook",
         "pos": "RB"
        }
       ],
       [
        {
-        "name": "Scott",
+        "name": "Christie",
         "pos": "DM"
        },
        {
@@ -308,23 +308,24 @@
         "pos": "LW"
        },
        {
-        "name": "Rayan",
+        "name": "Kroupi",
         "pos": "AM"
        },
        {
-        "name": "Tavernier",
+        "name": "Rayan",
         "pos": "RW"
        }
       ],
       [
        {
-        "name": "Kroupi",
+        "name": "Evanilson",
         "pos": "ST"
        }
       ]
      ]
     }
-   }
+   },
+   "late_news": "Palace: McNeil, Khalaili and Strand Larsen come in; Mitchell and Nketiah on the bench. Bournemouth: Evanilson returns up front, Soler starts at left-back for the suspended Truffert, Christie and Cook start, Tavernier and Scott on the bench. (pre-match refresh 2026-12-31 00:35 IST)"
   },
   {
    "id": "2026-12-30-villa-liverpool",
@@ -522,10 +523,10 @@
     }
    ],
    "lineups": {
-    "status": "probable",
-    "source": "Squawka predicted XI, 29 Dec; official XIs come about an hour before kickoff",
+    "status": "confirmed",
+    "source": "Official XIs via WhoScored, 30 Dec; refreshed 2026-12-31 00:35 IST (positions in each line are approximate)",
     "home": {
-     "formation": "4-3-3",
+     "formation": "4-2-3-1",
      "rows": [
       [
        {
@@ -535,8 +536,8 @@
       ],
       [
        {
-        "name": "Castagne",
-        "pos": "RB"
+        "name": "Robinson",
+        "pos": "LB"
        },
        {
         "name": "Bassey",
@@ -548,41 +549,43 @@
        },
        {
         "name": "Tete",
-        "pos": "LB"
+        "pos": "RB"
        }
       ],
       [
        {
-        "name": "Reed",
-        "pos": "CM"
-       },
-       {
         "name": "Berge",
-        "pos": "CM"
+        "pos": "DM"
        },
        {
-        "name": "Manuel Angel",
-        "pos": "CM"
+        "name": "Charles",
+        "pos": "DM"
        }
       ],
       [
        {
         "name": "Iwobi",
-        "pos": "RW"
+        "pos": "LW"
        },
+       {
+        "name": "Cairney",
+        "pos": "AM"
+       },
+       {
+        "name": "Castagne",
+        "pos": "RW"
+       }
+      ],
+      [
        {
         "name": "Muniz",
         "pos": "ST"
-       },
-       {
-        "name": "Zepa",
-        "pos": "LW"
        }
       ]
      ]
     },
     "away": {
-     "formation": "4-3-3",
+     "formation": "4-2-3-1",
      "rows": [
       [
        {
@@ -592,7 +595,7 @@
       ],
       [
        {
-        "name": "Calafiori",
+        "name": "Hincapie",
         "pos": "LB"
        },
        {
@@ -604,22 +607,18 @@
         "pos": "CB"
        },
        {
-        "name": "White",
+        "name": "Timber",
         "pos": "RB"
        }
       ],
       [
        {
-        "name": "Merino",
-        "pos": "CM"
-       },
-       {
         "name": "Rice",
-        "pos": "CM"
+        "pos": "DM"
        },
        {
-        "name": "Odegaard",
-        "pos": "CM"
+        "name": "Bruno Guimaraes",
+        "pos": "DM"
        }
       ],
       [
@@ -628,17 +627,24 @@
         "pos": "LW"
        },
        {
-        "name": "Havertz",
-        "pos": "ST"
+        "name": "Odegaard",
+        "pos": "AM"
        },
        {
-        "name": "Dowman",
+        "name": "Madueke",
         "pos": "RW"
+       }
+      ],
+      [
+       {
+        "name": "Havertz",
+        "pos": "ST"
        }
       ]
      ]
     }
-   }
+   },
+   "late_news": "Arsenal: Havertz leads the line with Gyokeres, Eze, Zubimendi and Merino on the bench. (pre-match refresh 2026-12-31 00:35 IST)"
   },
   {
    "id": "2026-12-30-manutd-sunderland",
@@ -658,7 +664,7 @@
     "away": "15th, 17 pts from 17 (goals 16:25). Last 5: W D D W L, incl. wins at Everton and Newcastle."
    },
    "injuries": {
-    "home": "No new fitness concerns reported.",
+    "home": "No new fitness concerns reported. Cunha injured (club reports, 30 Dec).",
     "away": "Suspended: Angulo. Out: Xhaka, Brobbey, Meunier, Talbi, Browne. Doubtful: Le Fee, Alderete, Mundle, Rigg."
    },
    "style": {
@@ -678,8 +684,8 @@
     }
    ],
    "lineups": {
-    "status": "probable",
-    "source": "Squawka predicted XI, 29 Dec; official XIs come about an hour before kickoff",
+    "status": "confirmed",
+    "source": "Official XIs via WhoScored, 30 Dec; refreshed 2026-12-31 00:35 IST (positions in each line are approximate)",
     "home": {
      "formation": "4-2-3-1",
      "rows": [
@@ -691,15 +697,15 @@
       ],
       [
        {
-        "name": "Dorgu",
+        "name": "Shaw",
         "pos": "LB"
        },
        {
-        "name": "Shaw",
+        "name": "Maguire",
         "pos": "CB"
        },
        {
-        "name": "Maguire",
+        "name": "Dorgu",
         "pos": "CB"
        },
        {
@@ -713,17 +719,17 @@
         "pos": "DM"
        },
        {
-        "name": "Tielemans",
+        "name": "Andrey Santos",
         "pos": "DM"
        }
       ],
       [
        {
-        "name": "Mount",
+        "name": "Tielemans",
         "pos": "LW"
        },
        {
-        "name": "Bruno Fernandes",
+        "name": "Fernandes",
         "pos": "AM"
        },
        {
@@ -740,7 +746,7 @@
      ]
     },
     "away": {
-     "formation": "5-3-2",
+     "formation": "3-4-2-1",
      "rows": [
       [
        {
@@ -750,14 +756,6 @@
       ],
       [
        {
-        "name": "Mandava",
-        "pos": "LWB"
-       },
-       {
-        "name": "O'Nien",
-        "pos": "CB"
-       },
-       {
         "name": "Danso",
         "pos": "CB"
        },
@@ -766,11 +764,15 @@
         "pos": "CB"
        },
        {
-        "name": "Hume",
-        "pos": "RWB"
+        "name": "O'Nien",
+        "pos": "CB"
        }
       ],
       [
+       {
+        "name": "Reinildo",
+        "pos": "LWB"
+       },
        {
         "name": "Sadiki",
         "pos": "CM"
@@ -780,23 +782,30 @@
         "pos": "CM"
        },
        {
-        "name": "Diarra",
-        "pos": "CM"
+        "name": "Hume",
+        "pos": "RWB"
+       }
+      ],
+      [
+       {
+        "name": "Ta Bi",
+        "pos": "AM"
+       },
+       {
+        "name": "Tutierov",
+        "pos": "AM"
        }
       ],
       [
        {
         "name": "Isidor",
         "pos": "ST"
-       },
-       {
-        "name": "Tutierov",
-        "pos": "ST"
        }
       ]
      ]
     }
-   }
+   },
+   "late_news": "Man United: Cunha reported injured; Zirkzee and Amad on the bench. Sunderland: Le Fee and Ballard on the bench. (pre-match refresh 2026-12-31 00:35 IST)"
   },
   {
    "id": "2026-12-30-newcastle-forest",
@@ -836,10 +845,10 @@
     }
    ],
    "lineups": {
-    "status": "probable",
-    "source": "Squawka predicted XI, 29 Dec; official XIs come about an hour before kickoff",
+    "status": "confirmed",
+    "source": "Official XIs via WhoScored and The Mag, 30 Dec; refreshed 2026-12-31 00:35 IST (positions in each line are approximate)",
     "home": {
-     "formation": "4-1-4-1",
+     "formation": "4-2-3-1",
      "rows": [
       [
        {
@@ -867,7 +876,11 @@
       ],
       [
        {
-        "name": "Gonzalez",
+        "name": "Ramsey",
+        "pos": "DM"
+       },
+       {
+        "name": "Nico Gonzalez",
         "pos": "DM"
        }
       ],
@@ -877,12 +890,8 @@
         "pos": "LW"
        },
        {
-        "name": "Ramsey",
-        "pos": "CM"
-       },
-       {
-        "name": "Joelinton",
-        "pos": "CM"
+        "name": "Willock",
+        "pos": "AM"
        },
        {
         "name": "Murphy",
@@ -912,11 +921,11 @@
         "pos": "CB"
        },
        {
-        "name": "Diomande",
+        "name": "Cunha",
         "pos": "CB"
        },
        {
-        "name": "Jair Cunha",
+        "name": "Milenkovic",
         "pos": "CB"
        }
       ],
@@ -926,15 +935,15 @@
         "pos": "LWB"
        },
        {
-        "name": "Schlager",
-        "pos": "CM"
-       },
-       {
         "name": "Sangare",
         "pos": "CM"
        },
        {
-        "name": "Munoz",
+        "name": "McAtee",
+        "pos": "CM"
+       },
+       {
+        "name": "N. Williams",
         "pos": "RWB"
        }
       ],
@@ -956,7 +965,8 @@
       ]
      ]
     }
-   }
+   },
+   "late_news": "Newcastle: Wissa, Joelinton, Elanga, Botman and Pope on the bench; Hornicek in goal. Forest: Wood and Hudson-Odoi on the bench. (pre-match refresh 2026-12-31 00:35 IST)"
   },
   {
    "id": "2026-12-30-coventry-brentford",
@@ -996,10 +1006,10 @@
     }
    ],
    "lineups": {
-    "status": "probable",
-    "source": "Squawka predicted XI, 29 Dec; official XIs come about an hour before kickoff",
+    "status": "confirmed",
+    "source": "Official XIs via WhoScored, 30 Dec; refreshed 2026-12-31 00:35 IST (positions in each line are approximate)",
     "home": {
-     "formation": "3-4-2-1",
+     "formation": "4-3-3",
      "rows": [
       [
        {
@@ -1009,50 +1019,48 @@
       ],
       [
        {
-        "name": "Pinnock",
-        "pos": "CB"
+        "name": "Mfuni",
+        "pos": "LB"
        },
        {
         "name": "B. Thomas",
         "pos": "CB"
        },
        {
-        "name": "Amenda",
+        "name": "Pinnock",
         "pos": "CB"
+       },
+       {
+        "name": "van Ewijk",
+        "pos": "RB"
        }
       ],
       [
        {
-        "name": "Mfuni",
-        "pos": "LWB"
-       },
-       {
-        "name": "Hamer",
+        "name": "Onyeka",
         "pos": "CM"
        },
        {
-        "name": "Torp",
+        "name": "Grimes",
         "pos": "CM"
        },
        {
-        "name": "van Ewijk",
-        "pos": "RWB"
+        "name": "Rudoni",
+        "pos": "CM"
        }
       ],
       [
        {
         "name": "Gboho",
-        "pos": "AM"
+        "pos": "LW"
+       },
+       {
+        "name": "Thomas-Asante",
+        "pos": "ST"
        },
        {
         "name": "Sakamoto",
-        "pos": "AM"
-       }
-      ],
-      [
-       {
-        "name": "Cherif",
-        "pos": "ST"
+        "pos": "RW"
        }
       ]
      ]
@@ -1062,7 +1070,7 @@
      "rows": [
       [
        {
-        "name": "Balcombe",
+        "name": "Kelleher",
         "pos": "GK"
        }
       ],
@@ -1096,7 +1104,7 @@
       ],
       [
        {
-        "name": "Anthony",
+        "name": "Schade",
         "pos": "LW"
        },
        {
@@ -1104,7 +1112,7 @@
         "pos": "AM"
        },
        {
-        "name": "Ouattara",
+        "name": "Anthony",
         "pos": "RW"
        }
       ],
@@ -1116,7 +1124,8 @@
       ]
      ]
     }
-   }
+   },
+   "late_news": "Coventry: Hamer and Simms on the bench. Brentford: Lewis-Potter at left-back; Ouattara and Carvalho on the bench. (pre-match refresh 2026-12-31 00:35 IST)"
   },
   {
    "id": "2026-12-30-estoril-alverca",
