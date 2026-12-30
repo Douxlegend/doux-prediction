@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-31 01:30 IST",
+ "updated": "2026-12-31 02:25 IST",
  "prematch_updated": "2026-12-31 01:30 IST",
  "date": "2026-12-30",
  "day_title": "Wednesday 30 Dec: seven Premier League games",
@@ -165,7 +165,14 @@
      ]
     }
    },
-   "late_news": "Chelsea: young striker Ezenwata starts, with Joao Pedro, Gittens and Fofana on the bench; Colwill starts. Ipswich: Akpom, Enciso and Maeda start; Flemming, Florentino and Fatawu on the bench. (pre-match refresh 2026-12-31 01:30 IST)"
+   "late_news": "Chelsea: young striker Ezenwata starts, with Joao Pedro, Gittens and Fofana on the bench; Colwill starts. Ipswich: Akpom, Enciso and Maeda start; Flemming, Florentino and Fatawu on the bench. (pre-match refresh 2026-12-31 01:30 IST)",
+   "live": {
+    "status": "LIVE",
+    "minute": "1st half",
+    "score": "0-0",
+    "updated": "2026-12-31 02:25 IST",
+    "sources": "ESPN (one source)"
+   }
   },
   {
    "id": "2026-12-30-palace-bournemouth",
@@ -326,7 +333,14 @@
      ]
     }
    },
-   "late_news": "Palace: McNeil, Khalaili and Strand Larsen come in; Mitchell and Nketiah on the bench. Bournemouth: Evanilson returns up front, Soler starts at left-back for the suspended Truffert, Christie and Cook start, Tavernier and Scott on the bench. (pre-match refresh 2026-12-31 00:35 IST)"
+   "late_news": "Palace: McNeil, Khalaili and Strand Larsen come in; Mitchell and Nketiah on the bench. Bournemouth: Evanilson returns up front, Soler starts at left-back for the suspended Truffert, Christie and Cook start, Tavernier and Scott on the bench. (pre-match refresh 2026-12-31 00:35 IST)",
+   "live": {
+    "status": "LIVE",
+    "minute": "2nd half",
+    "score": "0-0",
+    "updated": "2026-12-31 02:25 IST",
+    "sources": "ESPN (one source)"
+   }
   },
   {
    "id": "2026-12-30-villa-liverpool",
@@ -487,7 +501,14 @@
      ]
     }
    },
-   "late_news": "Villa switch to a back three; Buendia and Barkley on the bench. Liverpool: Barcola, Wirtz and Tsimikas start; Ngumoha, Chiesa and Gomez on the bench. (pre-match refresh 2026-12-31 01:30 IST)"
+   "late_news": "Villa switch to a back three; Buendia and Barkley on the bench. Liverpool: Barcola, Wirtz and Tsimikas start; Ngumoha, Chiesa and Gomez on the bench. (pre-match refresh 2026-12-31 01:30 IST)",
+   "live": {
+    "status": "LIVE",
+    "minute": "1st half",
+    "score": "2-0",
+    "updated": "2026-12-31 02:25 IST",
+    "sources": "ESPN, VAVEL"
+   }
   },
   {
    "id": "2026-12-30-fulham-arsenal",
@@ -648,7 +669,14 @@
      ]
     }
    },
-   "late_news": "Arsenal: Havertz leads the line with Gyokeres, Eze, Zubimendi and Merino on the bench. (pre-match refresh 2026-12-31 00:35 IST)"
+   "late_news": "Arsenal: Havertz leads the line with Gyokeres, Eze, Zubimendi and Merino on the bench. (pre-match refresh 2026-12-31 00:35 IST)",
+   "live": {
+    "status": "LIVE",
+    "minute": "2nd half",
+    "score": "1-2",
+    "updated": "2026-12-31 02:25 IST",
+    "sources": "ESPN, VAVEL"
+   }
   },
   {
    "id": "2026-12-30-manutd-sunderland",
@@ -809,7 +837,14 @@
      ]
     }
    },
-   "late_news": "Man United: Cunha reported injured; Zirkzee and Amad on the bench. Sunderland: Le Fee and Ballard on the bench. (pre-match refresh 2026-12-31 00:35 IST)"
+   "late_news": "Man United: Cunha reported injured; Zirkzee and Amad on the bench. Sunderland: Le Fee and Ballard on the bench. (pre-match refresh 2026-12-31 00:35 IST)",
+   "live": {
+    "status": "LIVE",
+    "minute": "2nd half",
+    "score": "1-0",
+    "updated": "2026-12-31 02:25 IST",
+    "sources": "ESPN (one source)"
+   }
   },
   {
    "id": "2026-12-30-newcastle-forest",
@@ -970,7 +1005,14 @@
      ]
     }
    },
-   "late_news": "Newcastle: Wissa, Joelinton, Elanga, Botman and Pope on the bench; Hornicek in goal. Forest: Wood and Hudson-Odoi on the bench. (pre-match refresh 2026-12-31 00:35 IST)"
+   "late_news": "Newcastle: Wissa, Joelinton, Elanga, Botman and Pope on the bench; Hornicek in goal. Forest: Wood and Hudson-Odoi on the bench. (pre-match refresh 2026-12-31 00:35 IST)",
+   "live": {
+    "status": "LIVE",
+    "minute": "2nd half",
+    "score": "2-2",
+    "updated": "2026-12-31 02:25 IST",
+    "sources": "ESPN, Sky Sports"
+   }
   },
   {
    "id": "2026-12-30-coventry-brentford",
@@ -1129,7 +1171,14 @@
      ]
     }
    },
-   "late_news": "Coventry: Hamer and Simms on the bench. Brentford: Lewis-Potter at left-back; Ouattara and Carvalho on the bench. (pre-match refresh 2026-12-31 00:35 IST)"
+   "late_news": "Coventry: Hamer and Simms on the bench. Brentford: Lewis-Potter at left-back; Ouattara and Carvalho on the bench. (pre-match refresh 2026-12-31 00:35 IST)",
+   "live": {
+    "status": "LIVE",
+    "minute": "2nd half",
+    "score": "1-2",
+    "updated": "2026-12-31 02:25 IST",
+    "sources": "ESPN, theScore"
+   }
   },
   {
    "id": "2026-12-30-estoril-alverca",
